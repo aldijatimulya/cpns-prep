@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Compass, Download, ExternalLink, Sparkles, Trash2, Upload } from 'lucide-react'
 import PageHero from '../components/ui/PageHero'
@@ -9,8 +9,11 @@ import { askAI, loadTutorConfig, hasAI } from '../services/tutor'
 import { AGENT_SYSTEM, agentBrief, recommend, strategy, untriedIndicators, weakIndicators } from '../utils/agent'
 import { TEMPLATE_CSV, parseVacancyFile } from '../utils/vacancies'
 import { moduleKey } from '../utils/skb'
+import PdfImport from '../components/PdfImport'
+import PdfFolderImport from '../components/PdfFolderImport'
+import { loadOfficialFormasi } from '../services/formasi'
 
-const DEGREES = ['D3', 'S1', 'S2', 'S3']
+const DEGREES = ['SMA', 'D3', 'D4', 'S1', 'S2', 'S3', 'Profesi']
 const summary = (items, skipped, pppk, truncated) => `${items.length} formasi CPNS dibaca${pppk ? `, ${pppk} formasi PPPK dilewati` : ''}${skipped ? `, ${skipped} baris dilewati (tidak lengkap atau ganda)` : ''}${truncated ? '. Hanya 2000 baris pertama yang dibaca; saring dulu datanya' : ''}.`
 
 function download(name, text, type) {
@@ -24,7 +27,18 @@ function download(name, text, type) {
 export default function Agent() {
   const { state, setAgent, importVacancies, removeVacancy, clearVacancies, setSkbTarget } = useStore()
   const agent = state.agent ?? { major: '', degree: 'S1', location: '' }
-  const vacancies = state.vacancies ?? []
+  const own = state.vacancies ?? []
+  const [official, setOfficial] = useState({ status: 'loading', vacancies: [], sources: [], generatedAt: '' })
+  const [useOfficial, setUseOfficial] = useState(true)
+  const [instFilter, setInstFilter] = useState('semua')
+  useEffect(() => { let alive = true; loadOfficialFormasi().then((o) => { if (alive) setOfficial(o) }); return () => { alive = false } }, [])
+  const vacancies = useMemo(() => {
+    if (!useOfficial || !official.vacancies.length) return own
+    const ids = new Set(official.vacancies.map((v) => v.id))
+    return [...official.vacancies, ...own.filter((v) => !ids.has(v.id))]
+  }, [own, official, useOfficial])
+  const ownIds = useMemo(() => new Set(own.map((v) => v.id)), [own])
+  const instansiList = useMemo(() => [...new Set(vacancies.map((v) => v.instansi))].sort((a, b) => a.localeCompare(b, 'id')), [vacancies])
   const fileRef = useRef(null)
   const [msg, setMsg] = useState('')
   const [ai, setAi] = useState('')
@@ -36,12 +50,13 @@ export default function Agent() {
   const [url, setUrl] = useState('')
   const [loadingUrl, setLoadingUrl] = useState(false)
   const target = state.skbTarget
+  const [pdfFile, setPdfFile] = useState(null)
 
   const weak = useMemo(() => weakIndicators(state.attempts), [state.attempts])
   const untried = useMemo(() => untriedIndicators(state.attempts), [state.attempts])
   const result = useMemo(() => recommend(vacancies, agent, state.attempts), [vacancies, agent, state.attempts])
   const { rd, excluded } = result
-  const eligible = useMemo(() => result.eligible.filter((e) => (jenisFilter === 'semua' || (e.v.jenis_key ?? 'umum') === jenisFilter) && (!q.trim() || `${e.v.jabatan} ${e.v.instansi} ${e.v.lokasi}`.toLowerCase().includes(q.trim().toLowerCase()))), [result.eligible, jenisFilter, q])
+  const eligible = useMemo(() => result.eligible.filter((e) => (jenisFilter === 'semua' || (e.v.jenis_key ?? 'umum') === jenisFilter) && (instFilter === 'semua' || e.v.instansi === instFilter) && (!q.trim() || `${e.v.jabatan} ${e.v.instansi} ${e.v.lokasi}`.toLowerCase().includes(q.trim().toLowerCase()))), [result.eligible, jenisFilter, instFilter, q])
   const steps = useMemo(() => strategy({ rd, weak, untried, plan: state.plan, top: eligible[0] }), [rd, weak, untried, state.plan, eligible])
   const hasKey = hasAI()
 
@@ -49,10 +64,11 @@ export default function Agent() {
     const f = e.target.files?.[0]
     e.target.value = ''
     if (!f) return
+    if (/\.pdf$/i.test(f.name) || f.type === 'application/pdf') { setMsg(''); setPdfFile(f); return }
     try {
       const { items, skipped, pppk, truncated } = parseVacancyFile(await f.text(), f.name)
       if (!items.length) throw new Error('Tidak ada baris lowongan yang valid (instansi dan jabatan wajib).')
-      const replace = vacancies.length > 0 && window.confirm(`Sudah ada ${vacancies.length} lowongan. OK = ganti semuanya dengan isi file ini. Batal = gabungkan (lowongan yang sama dilewati).`)
+      const replace = own.length > 0 && window.confirm(`Sudah ada ${own.length} lowongan buatan Anda. OK = ganti semuanya dengan isi file ini. Batal = gabungkan (lowongan yang sama dilewati).`)
       importVacancies(items, replace)
       setMsg(summary(items, skipped, pppk, truncated))
     } catch (er) { setMsg(er.message) }
@@ -114,12 +130,21 @@ export default function Agent() {
 
       <section className="card">
         <h2>2. Data lowongan ({vacancies.length})</h2>
-        <p className="muted">Unggah file CSV atau JSON. Nama kolom SSCASN dikenali: nama jabatan, instansi, lokasi formasi, jenis formasi, nama pendidikan (jenjang diambil otomatis dari "S-1 ...", "D-IV ..."), kebutuhan. Pisahkan beberapa jurusan dengan titik koma. Formasi PPPK dilewati. Jenis formasi (umum, cum laude, disabilitas, Papua, diaspora) menentukan ambang batas SKD yang dipakai.</p>
+        {official.status === 'ok' && (
+          <div className="banner" role="note">
+            <p>
+              <b>Formasi resmi dari PDF instansi: {official.vacancies.length} formasi dari {new Set(official.vacancies.map((v) => v.instansi)).size} instansi</b>, dibaca {official.generatedAt ? new Date(official.generatedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : ''}.{' '}
+              Instansi: {[...new Set(official.vacancies.map((v) => v.instansi))].join('; ')}. Hasil baca PDF dicek terhadap jumlah yang tertulis di dokumen; tetap cocokkan dengan pengumuman resmi dan SSCASN.
+            </p>
+            <label className="check"><input type="checkbox" checked={useOfficial} onChange={(e) => setUseOfficial(e.target.checked)} /> Pakai formasi resmi ini</label>
+          </div>
+        )}
+        <p className="muted">Unggah PDF formasi (berteks, bukan hasil scan), CSV, atau JSON. Untuk PDF, Anda meninjau dan memetakan kolom sebelum impor. Nama kolom SSCASN dikenali: nama jabatan, instansi, lokasi formasi, jenis formasi, nama pendidikan (jenjang diambil otomatis dari "S-1 ...", "D-IV ..."), kebutuhan. Pisahkan beberapa jurusan dengan titik koma. Formasi PPPK dilewati. Jenis formasi (umum, cum laude, disabilitas, Papua, diaspora) menentukan ambang batas SKD yang dipakai.</p>
         <div className="row actions">
-          <input ref={fileRef} type="file" accept=".csv,.json,text/csv,application/json" className="sr-only" aria-label="Unggah file lowongan" onChange={onFile} />
-          <button className="btn" onClick={() => fileRef.current?.click()}><Upload size={16} aria-hidden="true" /> Unggah file lowongan</button>
+          <input ref={fileRef} type="file" accept=".pdf,.csv,.json,application/pdf,text/csv,application/json" className="sr-only" aria-label="Unggah file formasi" onChange={onFile} />
+          <button className="btn" onClick={() => fileRef.current?.click()}><Upload size={16} aria-hidden="true" /> Unggah PDF / CSV / JSON</button>
           <button className="btn ghost" onClick={() => download('templat-lowongan.csv', TEMPLATE_CSV, 'text/csv')}><Download size={16} aria-hidden="true" /> Unduh templat CSV</button>
-          {vacancies.length > 0 && <button className="btn ghost" onClick={() => window.confirm('Hapus semua lowongan?') && clearVacancies()}><Trash2 size={16} aria-hidden="true" /> Hapus semua</button>}
+          {own.length > 0 && <button className="btn ghost" onClick={() => window.confirm('Hapus semua lowongan buatan/impor Anda? (Formasi resmi dari folder tidak ikut terhapus.)') && clearVacancies()}><Trash2 size={16} aria-hidden="true" /> Hapus semua</button>}
         </div>
         <div className="row actions">
           <label className="grow">Atau muat dari alamat (JSON/CSV)
@@ -129,6 +154,18 @@ export default function Agent() {
         </div>
         {msg && <p role="status">{msg}</p>}
       </section>
+      <section className="card">
+        <h3>Impor beberapa PDF sekaligus</h3>
+        <p className="muted">Pilih semua PDF pengumuman instansi sekaligus (di jendela pilih berkas, tekan Ctrl+A). PDF dibaca di browser Anda, tidak diunggah. Untuk formasi yang tetap tersedia untuk semua pengguna situs, taruh PDF di folder <code>formasi-pdf/</code> proyek lalu build ulang.</p>
+        <PdfFolderImport onImport={(items) => { importVacancies(items, false); setMsg(`${items.length} formasi dari PDF diimpor.`) }} />
+      </section>
+      {pdfFile && (
+        <PdfImport
+          file={pdfFile}
+          onCancel={() => setPdfFile(null)}
+          onImport={(items, replace, skipped) => { importVacancies(items, replace); setMsg(`${items.length} formasi dari PDF diimpor${skipped ? `, ${skipped} baris dilewati` : ''}.`); setPdfFile(null) }}
+        />
+      )}
 
       <section className="card">
         <h2>3. Kesiapan SKD Anda</h2>
@@ -167,6 +204,12 @@ export default function Agent() {
                         {Object.entries(needTypes).map(([k, n]) => <option key={k} value={k}>{n.label.replace(/^Khusus: /, '')}</option>)}
                       </select>
                     </label>
+                    <label>Instansi
+                      <select value={instFilter} onChange={(e) => setInstFilter(e.target.value)}>
+                        <option value="semua">Semua instansi</option>
+                        {instansiList.map((i) => <option key={i} value={i}>{i}</option>)}
+                      </select>
+                    </label>
                     <label>Cari jabatan / instansi / lokasi
                       <input value={q} onChange={(e) => setQ(e.target.value.slice(0, 60))} placeholder="mis. analis, BSSN, Palembang" />
                     </label>
@@ -189,7 +232,7 @@ export default function Agent() {
                       <div className="row actions">
                         {e.v.tautan && <a className="btn small ghost" href={e.v.tautan} target="_blank" rel="noreferrer noopener"><ExternalLink size={14} aria-hidden="true" /> Pengumuman</a>}
                         <button className={target?.vacancyId === e.v.id ? 'btn small' : 'btn small ghost'} onClick={() => pickTarget(e.v)}>{target?.vacancyId === e.v.id ? 'Formasi target ✓' : 'Jadikan formasi target'}</button>
-                        <button className="btn small ghost" onClick={() => window.confirm('Hapus lowongan ini dari daftar?') && removeVacancy(e.v.id)}>Hapus</button>
+                        {ownIds.has(e.v.id) && <button className="btn small ghost" onClick={() => window.confirm('Hapus lowongan ini dari daftar?') && removeVacancy(e.v.id)}>Hapus</button>}
                       </div>
                     </li>
                   ))}

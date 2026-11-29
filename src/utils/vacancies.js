@@ -107,7 +107,7 @@ export function normalizeVacancy(raw, cmap = columnMap(Object.keys(raw))) {
     instansi, jabatan,
     lokasi: String(g('lokasi') ?? '').trim().slice(0, 100),
     jenjang,
-    jurusan: pendidikanRaw.map(stripDegree).filter(Boolean).slice(0, 40),
+    jurusan: [...new Set(pendidikanRaw.map(stripDegree).filter(Boolean))].slice(0, 40),
     kuota: num(g('kuota')),
     pelamar: num(g('pelamar')),
     jenis: jenisText,

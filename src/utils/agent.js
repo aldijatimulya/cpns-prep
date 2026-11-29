@@ -37,9 +37,9 @@ export function linearity(user, vacancy) {
 
 const degreeOk = (userDegree, vacancy) => {
   if (!vacancy.jenjang?.length) return true
-  const u = userDegree.toUpperCase().replace(/\s+/g, '')
-  const eq = (x) => (x === 'D4' ? 'S1' : x)
-  return vacancy.jenjang.some((j) => eq(j) === eq(u))
+  const norm = (x) => String(x).toUpperCase().replace(/[\s-]+/g, '').replace(/^(SMK|SLTA|MA)$/, 'SMA')
+  const eq = (x) => (norm(x) === 'D4' ? 'S1' : norm(x)) // D-IV setara S-1 (pencocokan kasar; aturan resmi mengikuti pengumuman)
+  return vacancy.jenjang.some((j) => eq(j) === eq(userDegree))
 }
 
 /** Kesiapan terhadap ambang jenis kebutuhan: umum = per subtes; khusus = total kumulatif + TIU. Hanya bila ketiga subtes terukur. */

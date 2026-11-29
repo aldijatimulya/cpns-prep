@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: 'Bagaimana memakai formasi SSCASN dan SKB di aplikasi ini?',
-    a: 'Aplikasi belum tersambung otomatis ke SSCASN. Di Agent AI, unggah berkas formasi (CSV/JSON) atau muat dari alamat JSON/CSV, lalu pilih "Jadikan formasi target". Di menu Simulasi SKB, isi kisi-kisi dari pengumuman instansi tujuan dan tambahkan soal sendiri (unggah JSON atau draf AI). Materi SKB tidak disediakan aplikasi karena disusun instansi pembina jabatan.',
+    a: 'Aplikasi belum tersambung otomatis ke SSCASN. Formasi resmi dibaca dari PDF instansi yang ditaruh di folder formasi-pdf/ proyek (dijalankan saat build). Di Agent AI, Anda juga bisa mengunggah berkas formasi (PDF berteks, CSV, atau JSON) atau muat dari alamat JSON/CSV, lalu pilih "Jadikan formasi target". Di menu Simulasi SKB, isi kisi-kisi dari pengumuman instansi tujuan dan tambahkan soal sendiri (unggah JSON atau draf AI). Materi SKB tidak disediakan aplikasi karena disusun instansi pembina jabatan.',
   },
   {
     q: 'Apakah ini aplikasi resmi pemerintah?',

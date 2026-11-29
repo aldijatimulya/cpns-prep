@@ -1,19 +1,23 @@
 {
   "name": "cpns-prep-learning",
   "private": true,
-  "version": "3.6.0",
+  "version": "3.8.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "check:data": "node scripts/check-data.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "formasi:build": "node scripts/build-formasi.mjs",
+    "formasi:check": "node scripts/build-formasi.mjs --strict",
+    "prebuild": "node scripts/build-formasi.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
     "@supabase/supabase-js": "^2.119.2",
     "katex": "^0.19.1",
     "lucide-react": "^1.72.0",
+    "pdfjs-dist": "^6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.5"

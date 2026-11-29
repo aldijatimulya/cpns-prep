@@ -75,3 +75,11 @@ Bank soal SKB (menunggu isi SKB resmi). Login Google/Microsoft (bisa ditambah le
 - Impor formasi mengenali nama kolom SSCASN, memisahkan CPNS/PPPK, membaca jenjang dari nama pendidikan, dan memetakan jenis formasi ke ambang SKD.
 - Agent AI: filter jenis formasi, kuota SKB (3x kebutuhan), kesiapan terhadap ambang jenis formasi, formasi target.
 - Menu baru Simulasi SKB (format resmi, modul per jabatan, soal sendiri/draf AI). Rincian: `docs/10-formasi-dan-skb.md`.
+
+## v3.7: Impor formasi dari PDF
+- Agent AI menerima PDF berteks: dibaca di browser, tinjau dan petakan kolom, lalu impor. Rincian dan batasan: `docs/10-formasi-dan-skb.md`.
+- Dependensi baru: `pdfjs-dist` (dimuat lazy). Jalankan `npm install` setelah menimpa file.
+
+## v3.8: Formasi dari folder PDF
+- Taruh PDF instansi di `formasi-pdf/`, jalankan `npm run formasi:build` (juga otomatis saat `npm run build`). Hasil: `public/formasi/formasi.json`, dimuat Agent AI.
+- Pembaca tabel berbasis garis + pemeriksaan jumlah terhadap angka di dokumen. Rincian dan batasan: `docs/11-formasi-pdf-folder.md`.
