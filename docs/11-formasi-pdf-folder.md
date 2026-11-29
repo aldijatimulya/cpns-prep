@@ -40,3 +40,10 @@ Perintah lain: `npm run formasi:check` (gagal dengan kode 1 bila ada berkas yang
 
 ## Impor lewat browser
 Di Agent AI, "Impor beberapa PDF sekaligus" memakai pembaca yang sama (tanpa konfigurasi `config.json`) dan menyimpan hasilnya di akun Anda. Cocok untuk mencoba cepat; untuk data tetap, gunakan folder `formasi-pdf/`.
+
+## Aturan pencocokan jurusan (v3.8.1)
+- Hanya formasi yang SESUAI dengan jurusan dan jenjang yang Anda isi yang ditampilkan: linear (nama program studi sama), mungkin linear (kata kunci sebagian sama), atau terbuka (syarat "semua jurusan" / "SLTA sederajat").
+- Kata umum seperti "Teknik", "Sistem", "Pendidikan" tidak lagi dihitung cocok sendirian ("Teknik Informatika" tidak cocok dengan "Teknik Sipil"). "Akuntansi" di dalam "Sistem Informasi Akuntansi" hanya dihitung "mungkin", bukan linear.
+- Formasi yang tidak mencantumkan syarat jurusan (mis. BPKP karena Lampiran I belum diunggah) disembunyikan; jumlahnya ditampilkan dengan tombol "Tampilkan juga".
+- Filter "Hanya yang linear" tersedia untuk persiapan yang lebih ketat.
+- Jenjang dicocokkan persis (SMA, D3, D4, S1, S2, S3, Profesi; D4 dianggap setara S1 secara kasar). Pilih S1 untuk lulusan sarjana; jenjang SMA hanya cocok dengan formasi SMA/SLTA.

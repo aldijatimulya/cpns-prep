@@ -4,10 +4,13 @@ import { examConfig, needTypes, questionById, topicById } from '../data'
 import { skbQuota } from './skb'
 
 const STOP = new Set(['dan', 'atau', 'program', 'studi', 'prodi', 'jurusan', 'ilmu', 'ilmu-ilmu', 'bidang', 'dengan', 'untuk', 'pada', 'di', 's1', 's2', 'd3', 'd4', 'sarjana', 'the', 'of'])
-const ALL = /semua\s*(jurusan|prodi|program)|^semua$|seluruh\s*(jurusan|prodi)|^all\b|segala\s*jurusan/i
+const ALL = /semua\s*(jurusan|prodi|program)|^semua$|seluruh\s*(jurusan|prodi)|^all\b|segala\s*jurusan|^(slta|sma|smk|ma)\s*(\/\s*(sma|smk|ma))?\s*sederajat$/i
+// Kata umum yang tidak cukup untuk menyatakan dua program studi sama ("Teknik Informatika" tidak sama dengan "Teknik Sipil")
+const GENERIC = new Set(['teknik', 'sistem', 'studi', 'pendidikan', 'kesehatan', 'sains', 'terapan', 'profesi', 'ahli', 'madya'])
 
 export const norm = (s) => String(s ?? '').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim()
 const tokens = (s) => norm(s).split(' ').filter((w) => w && !STOP.has(w))
+const keyTokens = (s) => tokens(s).filter((w) => !GENERIC.has(w))
 
 /** Skor 0..1 kecocokan satu jurusan pengguna terhadap satu entri jurusan lowongan. */
 export function majorMatch(user, entry) {
@@ -16,13 +19,20 @@ export function majorMatch(user, entry) {
   const a = norm(user)
   const b = norm(entry)
   if (a === b) return 1
-  if (a.includes(b) || b.includes(a)) return 0.9
-  const ta = tokens(user)
-  const tb = tokens(entry)
+  if (a.includes(b) || b.includes(a)) {
+    // satu nama memuat nama lain: linear hanya bila kata kuncinya sama persis ("Ilmu Hukum" = "Hukum"); "Akuntansi" di dalam "Sistem Informasi Akuntansi" hanya mungkin
+    const ka = new Set(keyTokens(user))
+    const kb = new Set(keyTokens(entry))
+    if (!ka.size || !kb.size) return 0.9
+    return [...ka].every((w) => kb.has(w)) && [...kb].every((w) => ka.has(w)) ? 0.9 : 0.75
+  }
+  const ta = keyTokens(user)
+  const tb = keyTokens(entry)
   if (!ta.length || !tb.length) return 0
   const shared = ta.filter((w) => tb.includes(w)).length
+  if (!shared) return 0 // hanya kata umum yang sama (mis. "teknik") tidak dihitung cocok
   const r = shared / Math.min(ta.length, tb.length)
-  return r >= 1 ? 0.75 : r >= 0.5 ? 0.55 : shared > 0 ? 0.25 : 0
+  return r >= 1 ? 0.75 : r >= 0.5 ? 0.55 : 0.25
 }
 
 export function linearity(user, vacancy) {
@@ -129,11 +139,13 @@ export function recommend(vacancies, agent, attempts) {
   const rd = readiness(attempts)
   const eligible = []
   const excluded = []
+  const unknown = []
   for (const v of vacancies) {
     if (!agent.major?.trim()) { excluded.push({ v, reason: 'Isi jurusan terlebih dahulu.' }); continue }
     if (!degreeOk(agent.degree || 'S1', v)) { excluded.push({ v, reason: `Jenjang pendidikan tidak sesuai (butuh ${v.jenjang.join('/')}).` }); continue }
     const lin = linearity(agent.major, v)
-    if (lin.level === 'tidak') { excluded.push({ v, reason: 'Jurusan tidak cocok dengan syarat lowongan.', lin }); continue }
+    if (lin.level === 'unknown' && !agent.includeUnknown) { unknown.push({ v, reason: 'Syarat jurusan tidak tercantum di data formasi.', lin }); continue }
+    if (lin.level === 'tidak' || lin.score < 0.5 && lin.level !== 'unknown' && lin.level !== 'terbuka') { excluded.push({ v, reason: 'Jurusan tidak cocok dengan syarat lowongan.', lin }); continue }
     const comp = competition(v)
     const score = Math.round((lin.score * 0.45 + comp.score * 0.3 + rd.score * 0.25) * 100)
     const reasons = [`Jurusan: ${lin.label}${lin.best && lin.level !== 'terbuka' ? ` (cocok dengan "${lin.best}")` : ''}.`]
@@ -143,11 +155,11 @@ export function recommend(vacancies, agent, attempts) {
     reasons.push(`Ambang SKD (${needInfo.label.toLowerCase()}): ${needInfo.text}`)
     if (agent.location && v.lokasi && norm(v.lokasi).includes(norm(agent.location))) reasons.push('Lokasi sesuai preferensi Anda.')
     const locBonus = agent.location && v.lokasi && norm(v.lokasi).includes(norm(agent.location)) ? 3 : 0
-    const tier = lin.level === 'linear' && comp.score >= 0.4 ? 'Prioritas utama' : lin.level === 'linear' ? 'Linear, persaingan berat' : lin.level === 'mungkin' ? 'Cek kelinearan' : 'Alternatif (jurusan terbuka)'
+    const tier = lin.level === 'linear' && comp.score >= 0.4 ? 'Prioritas utama' : lin.level === 'linear' ? 'Linear, persaingan berat' : lin.level === 'mungkin' ? 'Cek kelinearan' : lin.level === 'terbuka' ? 'Terbuka untuk semua jurusan' : 'Syarat jurusan tidak tercantum'
     eligible.push({ v, lin, comp, score: Math.min(100, score + locBonus), tier, reasons, need: needInfo })
   }
   eligible.sort((a, b) => b.score - a.score)
-  return { rd, eligible, excluded }
+  return { rd, eligible, excluded, unknown }
 }
 
 export const daysUntil = (iso) => {

@@ -31,6 +31,8 @@ export default function Agent() {
   const [official, setOfficial] = useState({ status: 'loading', vacancies: [], sources: [], generatedAt: '' })
   const [useOfficial, setUseOfficial] = useState(true)
   const [instFilter, setInstFilter] = useState('semua')
+  const [matchFilter, setMatchFilter] = useState('semua')
+  const [showUnknown, setShowUnknown] = useState(false)
   useEffect(() => { let alive = true; loadOfficialFormasi().then((o) => { if (alive) setOfficial(o) }); return () => { alive = false } }, [])
   const vacancies = useMemo(() => {
     if (!useOfficial || !official.vacancies.length) return own
@@ -54,9 +56,9 @@ export default function Agent() {
 
   const weak = useMemo(() => weakIndicators(state.attempts), [state.attempts])
   const untried = useMemo(() => untriedIndicators(state.attempts), [state.attempts])
-  const result = useMemo(() => recommend(vacancies, agent, state.attempts), [vacancies, agent, state.attempts])
+  const result = useMemo(() => recommend(vacancies, { ...agent, includeUnknown: showUnknown }, state.attempts), [vacancies, agent, showUnknown, state.attempts])
   const { rd, excluded } = result
-  const eligible = useMemo(() => result.eligible.filter((e) => (jenisFilter === 'semua' || (e.v.jenis_key ?? 'umum') === jenisFilter) && (instFilter === 'semua' || e.v.instansi === instFilter) && (!q.trim() || `${e.v.jabatan} ${e.v.instansi} ${e.v.lokasi}`.toLowerCase().includes(q.trim().toLowerCase()))), [result.eligible, jenisFilter, instFilter, q])
+  const eligible = useMemo(() => result.eligible.filter((e) => (jenisFilter === 'semua' || (e.v.jenis_key ?? 'umum') === jenisFilter) && (instFilter === 'semua' || e.v.instansi === instFilter) && (matchFilter === 'semua' || e.lin.level === 'linear') && (!q.trim() || `${e.v.jabatan} ${e.v.instansi} ${e.v.lokasi}`.toLowerCase().includes(q.trim().toLowerCase()))), [result.eligible, jenisFilter, instFilter, matchFilter, q])
   const steps = useMemo(() => strategy({ rd, weak, untried, plan: state.plan, top: eligible[0] }), [rd, weak, untried, state.plan, eligible])
   const hasKey = hasAI()
 
@@ -194,7 +196,7 @@ export default function Agent() {
         <h2>4. Rekomendasi lowongan</h2>
         {vacancies.length === 0 ? <p className="muted">Unggah data lowongan untuk melihat rekomendasi.</p>
           : !agent.major.trim() ? <p className="muted">Isi jurusan Anda di langkah 1.</p>
-            : eligible.length === 0 ? <p className="muted">Tidak ada lowongan yang cocok dengan jurusan dan jenjang Anda dari {vacancies.length} lowongan yang diunggah.</p>
+            : result.eligible.length === 0 ? <p className="muted">Tidak ada formasi yang sesuai dengan jurusan "{agent.major}" dan jenjang {agent.degree} dari {vacancies.length} formasi{result.unknown.length ? ` (${result.unknown.length} formasi lain tidak mencantumkan syarat jurusan)` : ''}. Coba tulis nama program studi lain, atau ubah jenjang.</p>
               : (
                 <>
                   <div className="agent-form">
@@ -210,11 +212,27 @@ export default function Agent() {
                         {instansiList.map((i) => <option key={i} value={i}>{i}</option>)}
                       </select>
                     </label>
+                    <label>Kecocokan jurusan
+                      <select value={matchFilter} onChange={(e) => setMatchFilter(e.target.value)}>
+                        <option value="semua">Semua yang sesuai (linear, mungkin linear, terbuka)</option>
+                        <option value="linear">Hanya yang linear</option>
+                      </select>
+                    </label>
                     <label>Cari jabatan / instansi / lokasi
                       <input value={q} onChange={(e) => setQ(e.target.value.slice(0, 60))} placeholder="mis. analis, BSSN, Palembang" />
                     </label>
                   </div>
-                  <p className="muted">Menampilkan {eligible.length} dari {result.eligible.length} formasi yang cocok.</p>
+                  <p className="muted">
+                    Menampilkan {eligible.length} formasi yang sesuai dengan jurusan "{agent.major}" ({agent.degree}), dari {vacancies.length} formasi.
+                    {excluded.length > 0 && ` ${excluded.length} formasi disembunyikan karena jenjang atau jurusannya tidak cocok.`}
+                  </p>
+                  {result.unknown.length > 0 && !showUnknown && (
+                    <p className="muted">
+                      {result.unknown.length} formasi disembunyikan karena syarat jurusannya tidak tercantum di data (mis. lampiran kualifikasi belum diunggah).{' '}
+                      <button className="link-btn" onClick={() => setShowUnknown(true)}>Tampilkan juga</button>
+                    </p>
+                  )}
+                  {showUnknown && <p className="muted"><button className="link-btn" onClick={() => setShowUnknown(false)}>Sembunyikan formasi tanpa syarat jurusan</button></p>}
                 <ol className="vac-list">
                   {eligible.map((e, i) => (
                     <li key={e.v.id} className="vac">
