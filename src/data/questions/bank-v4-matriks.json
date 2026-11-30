@@ -1,0 +1,426 @@
+[
+  {
+    "id": "TIU-FIG-MATRIKS-011",
+    "category": "TIU",
+    "topic_id": "TIU-FIG-MATRIKS",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Perhatikan matriks 2 x 2 berikut. Gambar manakah yang tepat menggantikan tanda tanya (?)",
+    "stem_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 165 165\" role=\"img\" aria-label=\"Matriks 2 kali 2 dengan satu sel bertanda tanya\" class=\"fig square\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"40\" r=\"18\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(85 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"23.8\" y=\"23.8\" width=\"32.4\" height=\"32.4\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(0 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"none\"/></g></g><g transform=\"translate(85 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"40\" y=\"52\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"700\" style=\"fill:currentColor\">?</text></g></svg>",
+    "stem_alt": "Matriks 2x2. Baris 1: 1 lingkaran penuh; 1 kotak penuh. Baris 2: 1 lingkaran kosong; ?.",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 kotak kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"2 kotak kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"17.0\" y=\"31.0\" width=\"18.0\" height=\"18.0\" fill=\"none\"/><rect x=\"45.0\" y=\"31.0\" width=\"18.0\" height=\"18.0\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "B",
+        "text": "3 kotak kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"3 kotak kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"31.0\" y=\"15.0\" width=\"18.0\" height=\"18.0\" fill=\"none\"/><rect x=\"15.0\" y=\"47.0\" width=\"18.0\" height=\"18.0\" fill=\"none\"/><rect x=\"47.0\" y=\"47.0\" width=\"18.0\" height=\"18.0\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "C",
+        "text": "1 segitiga kosong, putar 0 derajat searah jarum jam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"1 segitiga kosong, putar 0 derajat searah jarum jam\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"40,22 22,55.3 58,55.3\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "D",
+        "text": "1 kotak kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"1 kotak kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"23.8\" y=\"23.8\" width=\"32.4\" height=\"32.4\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "E",
+        "text": "1 lingkaran kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"1 lingkaran kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"none\"/></g></g></svg>"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Ke kanan, bentuk berganti dari lingkaran ke kotak; ke bawah, isi berganti dari penuh ke kosong. Jawaban: 1 kotak kosong.",
+      "detailed": "1) Bandingkan dua sel sebaris: bentuk berubah, isi tetap. 2) Bandingkan dua sel sekolom: isi berubah, bentuk tetap. 3) Sel kanan-bawah menggabungkan kedua perubahan. Gambar yang hilang: 1 kotak kosong."
+    },
+    "tags": [
+      "figural",
+      "matriks",
+      "2x2_bentuk_isi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "meta": {
+      "type": "matriks",
+      "rule": "2x2_bentuk_isi",
+      "grid": [
+        [
+          {
+            "kind": "shape",
+            "shape": "circle",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "square",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          }
+        ],
+        [
+          {
+            "kind": "shape",
+            "shape": "circle",
+            "fill": "empty",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "square",
+            "fill": "empty",
+            "n": 1,
+            "rot": 0
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "id": "TIU-FIG-MATRIKS-012",
+    "category": "TIU",
+    "topic_id": "TIU-FIG-MATRIKS",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Perhatikan matriks 2 x 2 berikut. Gambar manakah yang tepat menggantikan tanda tanya (?)",
+    "stem_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 165 165\" role=\"img\" aria-label=\"Matriks 2 kali 2 dengan satu sel bertanda tanya\" class=\"fig square\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"40,22 22,55.3 58,55.3\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(85 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"26,30 16,48.5 36,48.5\" style=\"fill:currentColor\"/><polygon points=\"54,30 44,48.5 64,48.5\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(0 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"40,22 22,55.3 58,55.3\" style=\"fill:currentColor\" transform=\"rotate(90 40 40)\"/></g></g><g transform=\"translate(85 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"40\" y=\"52\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"700\" style=\"fill:currentColor\">?</text></g></svg>",
+    "stem_alt": "Matriks 2x2. Baris 1: 1 segitiga penuh, putar 0 derajat searah jarum jam; 2 segitiga penuh, putar 0 derajat searah jarum jam. Baris 2: 1 segitiga penuh, putar 90 derajat searah jarum jam; ?.",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 segitiga kosong, putar 90 derajat searah jarum jam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"2 segitiga kosong, putar 90 derajat searah jarum jam\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"26,30 16,48.5 36,48.5\" fill=\"none\" transform=\"rotate(90 26 40)\"/><polygon points=\"54,30 44,48.5 64,48.5\" fill=\"none\" transform=\"rotate(90 54 40)\"/></g></g></svg>"
+      },
+      {
+        "key": "B",
+        "text": "2 segitiga penuh, putar 180 derajat searah jarum jam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"2 segitiga penuh, putar 180 derajat searah jarum jam\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"26,30 16,48.5 36,48.5\" style=\"fill:currentColor\" transform=\"rotate(180 26 40)\"/><polygon points=\"54,30 44,48.5 64,48.5\" style=\"fill:currentColor\" transform=\"rotate(180 54 40)\"/></g></g></svg>"
+      },
+      {
+        "key": "C",
+        "text": "2 segitiga bertitik, putar 90 derajat searah jarum jam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"2 segitiga bertitik, putar 90 derajat searah jarum jam\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"26,30 16,48.5 36,48.5\" fill=\"none\" transform=\"rotate(90 26 40)\"/><circle cx=\"26\" cy=\"40\" r=\"2.6\" stroke=\"none\" style=\"fill:currentColor\"/><polygon points=\"54,30 44,48.5 64,48.5\" fill=\"none\" transform=\"rotate(90 54 40)\"/><circle cx=\"54\" cy=\"40\" r=\"2.6\" stroke=\"none\" style=\"fill:currentColor\"/></g></g></svg>"
+      },
+      {
+        "key": "D",
+        "text": "2 segitiga penuh, putar 270 derajat searah jarum jam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"2 segitiga penuh, putar 270 derajat searah jarum jam\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"26,30 16,48.5 36,48.5\" style=\"fill:currentColor\" transform=\"rotate(270 26 40)\"/><polygon points=\"54,30 44,48.5 64,48.5\" style=\"fill:currentColor\" transform=\"rotate(270 54 40)\"/></g></g></svg>"
+      },
+      {
+        "key": "E",
+        "text": "2 segitiga penuh, putar 90 derajat searah jarum jam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"2 segitiga penuh, putar 90 derajat searah jarum jam\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"26,30 16,48.5 36,48.5\" style=\"fill:currentColor\" transform=\"rotate(90 26 40)\"/><polygon points=\"54,30 44,48.5 64,48.5\" style=\"fill:currentColor\" transform=\"rotate(90 54 40)\"/></g></g></svg>"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Ke kanan, jumlah bertambah satu; ke bawah, segitiga diputar 90 derajat searah jarum jam. Jawaban: 2 segitiga penuh, putar 90 derajat searah jarum jam.",
+      "detailed": "1) Sebaris: jumlah 1 menjadi 2, arah sama. 2) Sekolom: arah berputar 90 derajat searah jarum jam, jumlah sama. 3) Terapkan keduanya pada sel kosong. Gambar yang hilang: 2 segitiga penuh, putar 90 derajat searah jarum jam."
+    },
+    "tags": [
+      "figural",
+      "matriks",
+      "2x2_jumlah_rotasi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "meta": {
+      "type": "matriks",
+      "rule": "2x2_jumlah_rotasi",
+      "grid": [
+        [
+          {
+            "kind": "shape",
+            "shape": "triangle",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "triangle",
+            "fill": "solid",
+            "n": 2,
+            "rot": 0
+          }
+        ],
+        [
+          {
+            "kind": "shape",
+            "shape": "triangle",
+            "fill": "solid",
+            "n": 1,
+            "rot": 1
+          },
+          {
+            "kind": "shape",
+            "shape": "triangle",
+            "fill": "solid",
+            "n": 2,
+            "rot": 1
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "id": "TIU-FIG-MATRIKS-013",
+    "category": "TIU",
+    "topic_id": "TIU-FIG-MATRIKS",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "Perhatikan matriks 3 x 3 berikut. Gambar manakah yang tepat menggantikan tanda tanya (?)",
+    "stem_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" role=\"img\" aria-label=\"Matriks 3 kali 3 dengan satu sel bertanda tanya\" class=\"fig square\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"40\" r=\"18\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(85 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"23.8\" y=\"23.8\" width=\"32.4\" height=\"32.4\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(170 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"23.8\" y=\"23.8\" width=\"32.4\" height=\"32.4\" fill=\"none\"/></g></g><g transform=\"translate(0 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"23.8\" y=\"23.8\" width=\"32.4\" height=\"32.4\" fill=\"none\"/></g></g><g transform=\"translate(85 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"40,22 22,55.3 58,55.3\" fill=\"none\"/></g></g><g transform=\"translate(170 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"40,22 22,55.3 58,55.3\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(0 170)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"40,22 22,55.3 58,55.3\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(85 170)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"40\" r=\"18\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(170 170)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"40\" y=\"52\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"700\" style=\"fill:currentColor\">?</text></g></svg>",
+    "stem_alt": "Matriks 3x3. Baris 1: 1 lingkaran penuh; 1 kotak penuh; 1 kotak kosong. Baris 2: 1 kotak kosong; 1 segitiga kosong, putar 0 derajat searah jarum jam; 1 segitiga penuh, putar 0 derajat searah jarum jam. Baris 3: 1 segitiga penuh, putar 0 derajat searah jarum jam; 1 lingkaran penuh; ?.",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 lingkaran kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"2 lingkaran kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"26\" cy=\"40\" r=\"10\" fill=\"none\"/><circle cx=\"54\" cy=\"40\" r=\"10\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "B",
+        "text": "1 lingkaran kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"1 lingkaran kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "C",
+        "text": "1 kotak kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"1 kotak kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><rect x=\"23.8\" y=\"23.8\" width=\"32.4\" height=\"32.4\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "D",
+        "text": "3 lingkaran kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"3 lingkaran kosong\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"24\" r=\"10\" fill=\"none\"/><circle cx=\"24\" cy=\"56\" r=\"10\" fill=\"none\"/><circle cx=\"56\" cy=\"56\" r=\"10\" fill=\"none\"/></g></g></svg>"
+      },
+      {
+        "key": "E",
+        "text": "1 lingkaran bertitik",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"1 lingkaran bertitik\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"none\"/><circle cx=\"40\" cy=\"40\" r=\"2.6\" stroke=\"none\" style=\"fill:currentColor\"/></g></g></svg>"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Gambar ketiga memakai bentuk gambar kedua dengan isi kebalikan dari gambar pertama dan kedua (penuh menjadi kosong, kosong menjadi penuh). Jawaban: 1 lingkaran kosong.",
+      "detailed": "1) Uji baris 1: bentuk gambar ketiga = bentuk gambar kedua. 2) Isinya berkebalikan dengan gambar pertama dan kedua. 3) Uji baris 2 untuk memastikan aturan, lalu terapkan pada baris 3. Gambar yang hilang: 1 lingkaran kosong."
+    },
+    "tags": [
+      "figural",
+      "matriks",
+      "inversi_isi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "meta": {
+      "type": "matriks",
+      "rule": "inversi_isi",
+      "grid": [
+        [
+          {
+            "kind": "shape",
+            "shape": "circle",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "square",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "square",
+            "fill": "empty",
+            "n": 1,
+            "rot": 0
+          }
+        ],
+        [
+          {
+            "kind": "shape",
+            "shape": "square",
+            "fill": "empty",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "triangle",
+            "fill": "empty",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "triangle",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          }
+        ],
+        [
+          {
+            "kind": "shape",
+            "shape": "triangle",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "circle",
+            "fill": "solid",
+            "n": 1,
+            "rot": 0
+          },
+          {
+            "kind": "shape",
+            "shape": "circle",
+            "fill": "empty",
+            "n": 1,
+            "rot": 0
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "id": "TIU-FIG-MATRIKS-014",
+    "category": "TIU",
+    "topic_id": "TIU-FIG-MATRIKS",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Perhatikan matriks 3 x 3 berikut. Gambar manakah yang tepat menggantikan tanda tanya (?)",
+    "stem_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" role=\"img\" aria-label=\"Matriks 3 kali 3 dengan satu sel bertanda tanya\" class=\"fig square\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(85 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"56\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(170 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(0 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(85 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(170 85)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"24\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(0 170)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"56\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(85 170)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g><g transform=\"translate(170 170)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"40\" y=\"52\" text-anchor=\"middle\" font-size=\"36\" font-weight=\"700\" style=\"fill:currentColor\">?</text></g></svg>",
+    "stem_alt": "Matriks 3x3. Baris 1: titik di kiri atas; titik di kanan atas; titik di kiri atas, kanan atas. Baris 2: titik di kiri bawah; titik di kiri atas, kanan bawah; titik di kiri atas, kiri bawah, kanan bawah. Baris 3: titik di kanan atas, kanan bawah; titik di kiri bawah; ?.",
+    "options": [
+      {
+        "key": "A",
+        "text": "titik di kanan atas, kanan bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"titik di kanan atas, kanan bawah\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"56\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g></svg>"
+      },
+      {
+        "key": "B",
+        "text": "titik di kanan atas, kiri bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"titik di kanan atas, kiri bawah\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"56\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"24\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g></svg>"
+      },
+      {
+        "key": "C",
+        "text": "titik di kanan atas, kiri bawah, kanan bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"titik di kanan atas, kiri bawah, kanan bawah\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"56\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"24\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g></svg>"
+      },
+      {
+        "key": "D",
+        "text": "titik di kiri bawah, kanan bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"titik di kiri bawah, kanan bawah\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g></svg>"
+      },
+      {
+        "key": "E",
+        "text": "titik di kiri atas, kanan atas, kiri bawah, kanan bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" role=\"img\" aria-label=\"titik di kiri atas, kanan atas, kiri bawah, kanan bawah\" class=\"fig\"><g transform=\"translate(0 0)\"><rect x=\"1.5\" y=\"1.5\" width=\"77\" height=\"77\" rx=\"8\" fill=\"none\" style=\"stroke:var(--line)\" stroke-width=\"1.5\"/><g stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><circle cx=\"24\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"24\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"24\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/><circle cx=\"56\" cy=\"56\" r=\"9\" style=\"fill:currentColor\"/></g></g></svg>"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Gambar ketiga memuat semua titik dari gambar pertama dan kedua (penggabungan). Jawaban: titik di kanan atas, kiri bawah, kanan bawah.",
+      "detailed": "1) Uji baris 1: titik gambar pertama dan kedua sama-sama muncul di gambar ketiga. 2) Uji baris 2. 3) Terapkan pada baris 3. Gambar yang hilang: titik di kanan atas, kiri bawah, kanan bawah."
+    },
+    "tags": [
+      "figural",
+      "matriks",
+      "gabung_or_2"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "meta": {
+      "type": "matriks",
+      "rule": "gabung_or_2",
+      "grid": [
+        [
+          {
+            "kind": "quad",
+            "q": [
+              0
+            ]
+          },
+          {
+            "kind": "quad",
+            "q": [
+              1
+            ]
+          },
+          {
+            "kind": "quad",
+            "q": [
+              0,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "quad",
+            "q": [
+              2
+            ]
+          },
+          {
+            "kind": "quad",
+            "q": [
+              0,
+              3
+            ]
+          },
+          {
+            "kind": "quad",
+            "q": [
+              0,
+              2,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "kind": "quad",
+            "q": [
+              1,
+              3
+            ]
+          },
+          {
+            "kind": "quad",
+            "q": [
+              2
+            ]
+          },
+          {
+            "kind": "quad",
+            "q": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      ]
+    }
+  }
+]

@@ -83,3 +83,6 @@ Bank soal SKB (menunggu isi SKB resmi). Login Google/Microsoft (bisa ditambah le
 ## v3.8: Formasi dari folder PDF
 - Taruh PDF instansi di `formasi-pdf/`, jalankan `npm run formasi:build` (juga otomatis saat `npm run build`). Hasil: `public/formasi/formasi.json`, dimuat Agent AI.
 - Pembaca tabel berbasis garis + pemeriksaan jumlah terhadap angka di dokumen. Rincian dan batasan: `docs/11-formasi-pdf-folder.md`.
+
+## v3.9: Referensi kisi-kisi 2026 dan soal tambahan
+- Halaman topik memuat "Arah 2026" (resmi vs perkiraan pengamat). 29 soal draf baru untuk topik yang masih tipis. Rincian dan sumber: `docs/12-referensi-kisi-2026.md`.

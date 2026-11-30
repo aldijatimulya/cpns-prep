@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "created": "2026-11-11",
   "status": "aligned_kepmen_674_2026",
   "disclaimer": "Peta belajar ini disusun mengikuti aspek dan tujuan subtes pada Kepmenpan-RB No. 674 Tahun 2026 (Lampiran I huruf F). Dokumen itu tidak memuat daftar pokok bahasan rinci, jadi indikator di bawah ini adalah turunan belajar milik aplikasi, bukan kisi-kisi resmi per butir. Soal dan materi berstatus draft.",
@@ -49,6 +49,18 @@
       "tier": 5,
       "title": "Laporan peserta SKD CPNS 2024 (media sosial, via media): hanya jenis/topik, belum terverifikasi",
       "verified_primary": false
+    },
+    {
+      "id": "S-MEDIA-2026-KISI",
+      "tier": 2,
+      "title": "Pemberitaan kisi-kisi SKD 2026 yang menyalin SK 674/2026 (portalmadura.com, suara.com, bewara.co.id, jadiasn.id; akses 29 Nov 2026)",
+      "verified_primary": false
+    },
+    {
+      "id": "S-JATIMTIMES-2026-11-26",
+      "tier": 3,
+      "title": "Jatim TIMES, 26 Nov 2026: penjelasan kreator konten (@budiwr_) tentang perubahan materi dan contoh bentuk soal. BUKAN sumber resmi; perkiraan.",
+      "verified_primary": false
     }
   ],
   "categories": [
@@ -74,7 +86,11 @@
             "penalaran kebangsaan"
           ],
           "likelihood": "tinggi",
-          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; peserta 2024 melaporkan penalaran nilai Pancasila dan peran BPUPKI/PPKI"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; peserta 2024 melaporkan penalaran nilai Pancasila dan peran BPUPKI/PPKI",
+          "focus_2026": {
+            "resmi": "Empat konsensus kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika) adalah aspek resmi menggantikan \"pilar negara\".",
+            "perkiraan_pengamat": "Pengamat memperkirakan bentuk soal berupa teks lalu menentukan sikap yang sesuai nilai."
+          }
         },
         {
           "id": "TWK-PIL-UUD1945",
@@ -95,7 +111,11 @@
             "analisis lembaga"
           ],
           "likelihood": "sedang",
-          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; pasal kunci dan lembaga negara"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; pasal kunci dan lembaga negara",
+          "focus_2026": {
+            "resmi": "Bagian dari empat konsensus kebangsaan (aspek resmi 2026).",
+            "perkiraan_pengamat": ""
+          }
         },
         {
           "id": "TWK-PIL-NKRI",
@@ -114,7 +134,11 @@
             "penerapan"
           ],
           "likelihood": "sedang",
-          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026",
+          "focus_2026": {
+            "resmi": "Bagian dari empat konsensus kebangsaan (aspek resmi 2026).",
+            "perkiraan_pengamat": ""
+          }
         },
         {
           "id": "TWK-PIL-BHINNEKA",
@@ -131,7 +155,11 @@
             "penerapan situasi"
           ],
           "likelihood": "sedang",
-          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026",
+          "focus_2026": {
+            "resmi": "Bagian dari empat konsensus kebangsaan (aspek resmi 2026).",
+            "perkiraan_pengamat": "Pengamat memperkirakan soal teks panjang tentang persatuan dalam keberagaman dengan pilihan sikap."
+          }
         },
         {
           "id": "TWK-NAS",
@@ -207,7 +235,11 @@
             "pemahaman bacaan"
           ],
           "likelihood": "tinggi",
-          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; peserta 2024 melaporkan gagasan utama, kesimpulan, dan makna kata"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; peserta 2024 melaporkan gagasan utama, kesimpulan, dan makna kata",
+          "focus_2026": {
+            "resmi": "SK 674/2026 menilai kemampuan memahami, menggunakan, mengevaluasi, dan merefleksi informasi, jadi pemahaman bacaan termasuk subtes ini.",
+            "perkiraan_pengamat": "Pengamat (non-resmi) memperkirakan teks bacaan lebih panjang, sehingga manajemen waktu menjadi tantangan."
+          }
         }
       ]
     },
@@ -250,7 +282,11 @@
             "Mengidentifikasi pola hubungan dan tren dari informasi yang terpisah",
             "Merumuskan generalisasi dari beberapa kasus",
             "Memilih penjelasan atau perkiraan yang paling berpeluang benar"
-          ]
+          ],
+          "focus_2026": {
+            "resmi": "Aspek BARU 2026 menggantikan analogi verbal: mengidentifikasi pola, merumuskan generalisasi, dan memilih penjelasan yang paling berpeluang benar.",
+            "perkiraan_pengamat": "Jumlah soal per aspek tidak diumumkan; SK hanya menetapkan 35 soal TIU."
+          }
         },
         {
           "id": "TIU-VER-ANALITIS",
@@ -267,7 +303,11 @@
             "logika"
           ],
           "likelihood": "sedang",
-          "likelihood_basis": "indikator resmi"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026 (syarat dan batasan)",
+          "focus_2026": {
+            "resmi": "SK 674/2026: menyusun/mengevaluasi kombinasi keputusan berdasarkan seperangkat syarat dan batasan.",
+            "perkiraan_pengamat": "Pengamat memperkirakan soal posisi duduk dengan syarat dan batasan yang lebih rinci."
+          }
         },
         {
           "id": "TIU-NUM-BERHITUNG",
@@ -319,7 +359,11 @@
             "perbandingan"
           ],
           "likelihood": "sedang",
-          "likelihood_basis": "indikator resmi"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026 (dua atau tiga data)",
+          "focus_2026": {
+            "resmi": "SK 674/2026: menarik kesimpulan berdasarkan dua atau tiga data kuantitatif.",
+            "perkiraan_pengamat": "Pengamat memperkirakan data ketiga berfungsi sebagai syarat tambahan; opsi \"tidak dapat ditentukan\" tetap penting."
+          }
         },
         {
           "id": "TIU-NUM-CERITA",
@@ -339,7 +383,11 @@
             "cerita"
           ],
           "likelihood": "tinggi",
-          "likelihood_basis": "indikator resmi; peserta melaporkan soal cerita"
+          "likelihood_basis": "indikator resmi; peserta melaporkan soal cerita",
+          "focus_2026": {
+            "resmi": "SK 674/2026: analisis kuantitatif dari informasi yang diberikan.",
+            "perkiraan_pengamat": ""
+          }
         },
         {
           "id": "TIU-FIG-SERIAL",
@@ -387,7 +435,11 @@
           "indicators": [
             "Pola pada baris dan kolom matriks (bentuk, jumlah, isi)",
             "Menentukan aturan atau perspektif yang melengkapi matriks (rotasi, penggabungan elemen)"
-          ]
+          ],
+          "focus_2026": {
+            "resmi": "Aspek BARU 2026 menggantikan ketidaksamaan gambar: memahami pola dari berbagai perspektif dan menentukan perspektif yang menyelesaikan masalah.",
+            "perkiraan_pengamat": "Pengamat memperkirakan matriks 2x2 atau 3x3 dengan satu sel kosong; contoh beredar memuat penggabungan (superposisi) dan pembalikan warna."
+          }
         }
       ]
     },
@@ -462,7 +514,11 @@
             "situasional"
           ],
           "likelihood": "tinggi",
-          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; peserta melaporkan inovasi kantor dan keamanan informasi"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026; peserta melaporkan inovasi kantor dan keamanan informasi",
+          "focus_2026": {
+            "resmi": "Aspek diperluas menjadi adaptasi terhadap perkembangan TIK, dengan penerimaan dan pemanfaatan TIK secara bijak serta mematuhi prinsip etis.",
+            "perkiraan_pengamat": "Pengamat memperkirakan skenario AI generatif (mis. data rahasia pada dokumen yang diringkas AI)."
+          }
         },
         {
           "id": "TKP-PROFESIONAL",
@@ -495,7 +551,11 @@
             "situasional"
           ],
           "likelihood": "sedang",
-          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026 (enam aspek TKP pada dua sumber)"
+          "likelihood_basis": "aspek resmi Kepmenpan-RB 674/2026 (enam aspek TKP pada dua sumber)",
+          "focus_2026": {
+            "resmi": "Salah satu dari enam aspek TKP resmi: menolak kekerasan dan pemaksaan kehendak, menerima perbedaan ideologi yang tidak bertentangan dengan ideologi bangsa.",
+            "perkiraan_pengamat": ""
+          }
         }
       ]
     },
@@ -508,5 +568,6 @@
     }
   ],
   "updated": "2026-11-27",
-  "likelihood_note": "Label 'likelihood' adalah PERKIRAAN belajar untuk menyusun komposisi simulasi, bukan data resmi. SK 674/2026 tidak menerbitkan frekuensi soal per subtopik. Elemen baru 2026 (penalaran induktif, penalaran matriks) diberi bobot sedang."
+  "likelihood_note": "Label 'likelihood' adalah PERKIRAAN belajar untuk menyusun komposisi simulasi, bukan data resmi. SK 674/2026 tidak menerbitkan frekuensi soal per subtopik. Elemen baru 2026 (penalaran induktif, penalaran matriks) diberi bobot sedang.",
+  "source_caution": "Beberapa situs (mis. Fajar 20 Nov 2026, Banten Raya) masih memuat daftar materi 2024 (analogi kata, ketidaksamaan gambar). Itu bertentangan dengan SK 674/2026; abaikan."
 }

@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs'
 const r = (p) => JSON.parse(readFileSync(new URL(`../src/data/${p}`, import.meta.url), 'utf8'))
 const cur = r('curriculum/curriculum.json')
-const qs = ['seed', 'bank-v1', 'bank-v2', 'bank-v3-induktif', 'bank-v3-matriks'].flatMap((f) => { const d = r(`questions/${f}.json`); return Array.isArray(d) ? d : d.questions })
+const qs = ['seed', 'bank-v1', 'bank-v2', 'bank-v3-induktif', 'bank-v3-matriks', 'bank-v4-2026', 'bank-v4-matriks'].flatMap((f) => { const d = r(`questions/${f}.json`); return Array.isArray(d) ? d : d.questions })
 const materi = { ...r('materi/twk.json'), ...r('materi/tiu.json'), ...r('materi/tkp.json') }
 const err = [], warn = []
 const topics = new Map(cur.categories.flatMap((c) => c.topics.map((t) => [t.id, t])))

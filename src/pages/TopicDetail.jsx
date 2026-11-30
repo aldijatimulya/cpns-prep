@@ -122,6 +122,14 @@ export default function TopicDetail() {
         <h2>Latihan topik</h2>
         <p>{qs.length} soal tersedia · {s.answered} dijawab · akurasi {pct(s.accuracy)} · status {s.status}</p>
         <p className="muted">Bentuk soal: {topic.question_types.join(' · ')}. Target waktu internal {targetSeconds[topic.category]} detik per soal. Perkiraan prioritas {topic.likelihood} ({topic.likelihood_basis}); ini perkiraan belajar, bukan data resmi.</p>
+        {topic.focus_2026 && (
+          <div className="banner" role="note">
+            <p>
+              <b>Arah 2026.</b> {topic.focus_2026.resmi}
+              {topic.focus_2026.perkiraan_pengamat && <> <br /><em>Perkiraan pengamat (bukan resmi):</em> {topic.focus_2026.perkiraan_pengamat}</>}
+            </p>
+          </div>
+        )}
         {qs.length > 0
           ? <Link className="btn" to={`/practice?topic=${topic.id}`}>Latihan semua indikator</Link>
           : <p className="muted">Belum ada soal untuk topik ini.</p>}

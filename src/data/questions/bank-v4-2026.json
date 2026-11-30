@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "TKP-TIK-N01",
+    "category": "TKP",
+    "topic_id": "TKP-TIK",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "Atasan meminta Anda meringkas dokumen internal yang memuat data pribadi pegawai menggunakan layanan AI generatif publik di internet. Yang Anda lakukan adalah ...",
+    "tags": [
+      "AI generatif",
+      "keamanan informasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengunggah dokumen apa adanya karena yang meminta adalah atasan",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan risiko kebocoran data kepada atasan dan mengusulkan meringkas secara manual atau memakai perangkat resmi instansi yang diizinkan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Meringkas diam-diam secara manual tanpa memberi tahu atasan alasannya",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Menghapus nama pegawai lalu tetap mengunggah dokumen ke layanan publik tanpa bertanya",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Menolak mengerjakan dan tidak memberi penjelasan apa pun",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Data pribadi tidak boleh diunggah ke layanan publik; sampaikan risiko dan tawarkan jalan yang aman.",
+      "detailed": "Data pribadi tidak boleh diunggah ke layanan publik; sampaikan risiko dan tawarkan jalan yang aman. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-TIK-N02",
+    "category": "TKP",
+    "topic_id": "TKP-TIK",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Anda memakai AI generatif untuk menyusun draf laporan kinerja unit. Draf itu memuat sejumlah angka yang belum Anda ketahui sumbernya. Yang Anda lakukan adalah ...",
+    "tags": [
+      "AI generatif",
+      "akuntabilitas"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai draf itu karena AI biasanya akurat",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Mencocokkan setiap angka dengan data resmi unit sebelum laporan disampaikan, dan memperbaiki yang keliru",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mengirim draf ke atasan dan menyebut bahwa isinya dari AI",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Mengganti sebagian angka dengan perkiraan Anda sendiri",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Menghapus semua angka agar tidak ada kesalahan",
+        "score": 3
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Hasil AI harus diverifikasi; tanggung jawab isi laporan tetap pada pegawai.",
+      "detailed": "Hasil AI harus diverifikasi; tanggung jawab isi laporan tetap pada pegawai. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-TIK-N03",
+    "category": "TKP",
+    "topic_id": "TKP-TIK",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Beredar video yang tampak menunjukkan pimpinan instansi membuat pernyataan kontroversial di grup pesan kantor. Gerakan bibirnya terlihat janggal. Yang Anda lakukan adalah ...",
+    "tags": [
+      "hoaks",
+      "deepfake"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meneruskan video ke grup lain agar semua tahu",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Tidak menyebarkannya, memeriksa kebenarannya melalui kanal resmi instansi, dan menyampaikan hasil pengecekan di grup",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan video dan tidak mengatakan apa pun",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Menanggapi video dengan komentar pribadi yang keras",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Menyimpan video untuk dibahas dengan rekan dekat saja",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Tahan penyebaran, verifikasi lewat sumber resmi, lalu luruskan informasi.",
+      "detailed": "Tahan penyebaran, verifikasi lewat sumber resmi, lalu luruskan informasi. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-TIK-N04",
+    "category": "TKP",
+    "topic_id": "TKP-TIK",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Anda menerima pesan atas nama pimpinan yang meminta kata sandi akun sistem kepegawaian dengan alasan mendesak. Alamat pengirimnya tidak biasa. Yang Anda lakukan adalah ...",
+    "tags": [
+      "phishing",
+      "keamanan informasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan kata sandi karena permintaan datang dari pimpinan",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Tidak membalas, melaporkan pesan itu kepada unit teknologi informasi, dan mengingatkan rekan agar waspada",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menghapus pesan tanpa memberi tahu siapa pun",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Membalas dengan menanyakan alasan permintaan itu",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Meneruskan pesan ke rekan untuk meminta pendapat",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Kata sandi tidak diberikan; pesan mencurigakan dilaporkan agar tidak menimpa rekan lain.",
+      "detailed": "Kata sandi tidak diberikan; pesan mencurigakan dilaporkan agar tidak menimpa rekan lain. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-TIK-N05",
+    "category": "TKP",
+    "topic_id": "TKP-TIK",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Instansi Anda menerapkan layanan pendaftaran daring. Seorang warga lanjut usia datang ke loket dan kesulitan memakainya. Yang Anda lakukan adalah ...",
+    "tags": [
+      "layanan digital",
+      "pelayanan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyuruh warga meminta bantuan anaknya dan datang lagi",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Melayani warga hari itu dan memandu cara memakai layanan daring, lalu mengusulkan ruang pendampingan bagi warga yang membutuhkan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mengisi data warga tanpa menjelaskan apa pun agar cepat",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Menolak melayani karena prosedur sudah daring",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Melayani warga tetapi meminta ia tidak datang lagi",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Teknologi dimanfaatkan untuk melayani, bukan menyulitkan warga; beri pendampingan.",
+      "detailed": "Teknologi dimanfaatkan untuk melayani, bukan menyulitkan warga; beri pendampingan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-TIK-N06",
+    "category": "TKP",
+    "topic_id": "TKP-TIK",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Anda memakai AI generatif untuk membantu menyusun surat dinas. Hasilnya berbahasa santai dan tidak sesuai tata naskah dinas. Yang Anda lakukan adalah ...",
+    "tags": [
+      "AI generatif",
+      "tata naskah"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirimkan surat itu apa adanya karena sudah selesai",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menyunting hasilnya sesuai tata naskah dinas, memeriksa isi dan bahasanya, lalu memintakan persetujuan atasan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyuruh AI menulis ulang berkali-kali tanpa memeriksa isinya",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan menyunting seluruh surat itu",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menulis surat baru dari awal tanpa melihat hasil AI",
+        "score": 3
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Alat bantu dipakai bijak: hasil disunting dan diperiksa; tanggung jawab tetap pada penulis.",
+      "detailed": "Alat bantu dipakai bijak: hasil disunting dan diperiksa; tanggung jawab tetap pada penulis. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-ANTIRADIKAL-N01",
+    "category": "TKP",
+    "topic_id": "TKP-ANTIRADIKAL",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Seorang rekan membagikan ujaran yang merendahkan pemeluk agama tertentu di grup pesan kantor. Yang Anda lakukan adalah ...",
+    "tags": [
+      "intoleransi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut menanggapi dengan candaan agar suasana cair",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menegur dengan santun, mengingatkan aturan etika bermedia sosial bagi ASN, dan melapor ke atasan jika berulang",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Diam karena bukan urusan Anda",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Keluar dari grup tanpa berkata apa-apa",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Membalas dengan ujaran serupa terhadap kelompok lain",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Tidak membiarkan ujaran intoleran; tegur dengan santun dan gunakan mekanisme pelaporan bila berulang.",
+      "detailed": "Tidak membiarkan ujaran intoleran; tegur dengan santun dan gunakan mekanisme pelaporan bila berulang. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-ANTIRADIKAL-N02",
+    "category": "TKP",
+    "topic_id": "TKP-ANTIRADIKAL",
+    "indicator": 0,
+    "difficulty": 3,
+    "stem": "Seorang kenalan mengajak Anda mengikuti pertemuan yang menyerukan penggantian dasar negara dengan ideologi lain. Yang Anda lakukan adalah ...",
+    "tags": [
+      "Pancasila",
+      "anti radikalisme"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Datang untuk melihat-lihat tanpa berniat terlibat",
+        "score": 3
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan tegas, menjelaskan bahwa Anda setia pada Pancasila, dan melaporkan ajakan itu kepada pihak berwenang atau atasan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menolak secara halus dan tidak memberi tahu siapa pun",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Menerima ajakan karena menghargai teman",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengajak rekan lain untuk ikut agar pertemuan ramai",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "ASN setia pada Pancasila dan UUD 1945; ajakan yang menentangnya ditolak dan dilaporkan.",
+      "detailed": "ASN setia pada Pancasila dan UUD 1945; ajakan yang menentangnya ditolak dan dilaporkan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-ANTIRADIKAL-N03",
+    "category": "TKP",
+    "topic_id": "TKP-ANTIRADIKAL",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Dalam rapat unit, seorang rekan memaksakan pandangan politik pribadinya dan menuntut semua anggota tim sependapat. Yang Anda lakukan adalah ...",
+    "tags": [
+      "toleransi",
+      "politik praktis"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menuruti agar rapat cepat selesai",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menghargai hak rekan berpendapat, tetapi menegaskan tidak ada paksaan dan mengarahkan diskusi kembali ke tujuan kerja tim",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Membantah dengan nada tinggi di depan semua orang",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Meninggalkan rapat tanpa pamit",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Membicarakan rekan itu dengan anggota tim lain setelah rapat",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Perbedaan pandangan dihormati tanpa paksaan; fokus tetap pada tujuan organisasi.",
+      "detailed": "Perbedaan pandangan dihormati tanpa paksaan; fokus tetap pada tujuan organisasi. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TKP-ANTIRADIKAL-N04",
+    "category": "TKP",
+    "topic_id": "TKP-ANTIRADIKAL",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Anda menemukan akun media sosial teman yang membagikan konten propaganda kekerasan atas nama kelompok tertentu. Yang Anda lakukan adalah ...",
+    "tags": [
+      "radikalisme",
+      "media sosial"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyukai konten itu agar pertemanan tetap baik",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Tidak menyebarkannya, menasihati teman dengan baik, dan melaporkan konten itu ke platform atau pihak berwenang",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyebarkan konten itu dengan kata peringatan",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menghapus pertemanan tanpa melapor",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikannya karena itu akun pribadi",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Konten kekerasan tidak disebarkan; ingatkan dengan baik dan laporkan.",
+      "detailed": "Konten kekerasan tidak disebarkan; ingatkan dengan baik dan laporkan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan."
+    }
+  },
+  {
+    "id": "TWK-BHS-N01",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Bacalah paragraf berikut.\n\nSejumlah kantor pelayanan publik mulai menyediakan layanan pengaduan daring. Warga cukup mengisi formulir melalui telepon pintar tanpa perlu antre di loket. Meski demikian, petugas tetap membuka loket tatap muka bagi warga lanjut usia atau warga yang belum terbiasa dengan teknologi. Dengan dua jalur tersebut, pelayanan diharapkan dapat dijangkau semua kalangan tanpa mengorbankan kecepatan penanganan pengaduan.\n\nGagasan utama paragraf tersebut adalah ...",
+    "tags": [
+      "pemahaman bacaan",
+      "gagasan utama"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Antrean di loket pelayanan publik harus dihapuskan."
+      },
+      {
+        "key": "B",
+        "text": "Warga lanjut usia sebaiknya diajari memakai telepon pintar."
+      },
+      {
+        "key": "C",
+        "text": "Layanan pengaduan disediakan melalui dua jalur, daring dan tatap muka, agar dapat dijangkau semua kalangan."
+      },
+      {
+        "key": "D",
+        "text": "Petugas loket akan digantikan oleh sistem daring."
+      },
+      {
+        "key": "E",
+        "text": "Pengaduan daring pasti lebih cepat ditangani daripada pengaduan tatap muka."
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Inti paragraf: dua jalur layanan pengaduan agar terjangkau semua kalangan.",
+      "detailed": "1) Cari kalimat yang merangkum semua informasi. 2) Kalimat terakhir menyatakan tujuan dua jalur layanan. 3) Opsi lain terlalu sempit atau menambah informasi yang tidak ada (A, B, D, E)."
+    }
+  },
+  {
+    "id": "TWK-BHS-N02",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Bacalah paragraf berikut.\n\nSejumlah kantor pelayanan publik mulai menyediakan layanan pengaduan daring. Warga cukup mengisi formulir melalui telepon pintar tanpa perlu antre di loket. Meski demikian, petugas tetap membuka loket tatap muka bagi warga lanjut usia atau warga yang belum terbiasa dengan teknologi. Dengan dua jalur tersebut, pelayanan diharapkan dapat dijangkau semua kalangan tanpa mengorbankan kecepatan penanganan pengaduan.\n\nPernyataan yang sesuai dengan isi paragraf adalah ...",
+    "tags": [
+      "pemahaman bacaan",
+      "isi bacaan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Loket tatap muka ditutup setelah layanan daring tersedia."
+      },
+      {
+        "key": "B",
+        "text": "Warga wajib mengajukan pengaduan secara daring."
+      },
+      {
+        "key": "C",
+        "text": "Loket tatap muka tetap dibuka bagi warga yang belum terbiasa dengan teknologi."
+      },
+      {
+        "key": "D",
+        "text": "Layanan daring hanya boleh dipakai oleh warga lanjut usia."
+      },
+      {
+        "key": "E",
+        "text": "Kecepatan penanganan pengaduan dikorbankan demi jangkauan layanan."
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Teks menyebut loket tatap muka tetap dibuka bagi warga lanjut usia atau yang belum terbiasa teknologi.",
+      "detailed": "1) Cocokkan tiap opsi dengan teks. 2) Kalimat kedua dan ketiga mendukung opsi C. 3) Opsi A, B, D bertentangan dengan teks; opsi E bertentangan dengan kalimat terakhir."
+    }
+  },
+  {
+    "id": "TWK-BHS-N03",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 3,
+    "difficulty": 3,
+    "stem": "Bacalah paragraf berikut.\n\nPenelitian di tiga kota menemukan bahwa anak yang rutin dibacakan buku sejak usia dini memiliki kosakata lebih kaya ketika masuk sekolah dasar. Namun, para peneliti mengingatkan bahwa kebiasaan membacakan buku belum tentu menjadi satu-satunya penyebab, sebab keluarga yang rutin membacakan buku umumnya juga lebih sering mengajak anak berbincang.\n\nSimpulan yang paling tepat berdasarkan paragraf tersebut adalah ...",
+    "tags": [
+      "evaluasi informasi",
+      "simpulan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membacakan buku adalah satu-satunya penyebab kayanya kosakata anak."
+      },
+      {
+        "key": "B",
+        "text": "Membacakan buku berkaitan dengan kosakata anak, tetapi belum cukup bukti untuk menyebutnya penyebab tunggal."
+      },
+      {
+        "key": "C",
+        "text": "Anak yang tidak dibacakan buku pasti memiliki kosakata miskin."
+      },
+      {
+        "key": "D",
+        "text": "Kebiasaan berbincang dengan anak tidak berpengaruh pada kosakata."
+      },
+      {
+        "key": "E",
+        "text": "Penelitian itu berlaku untuk seluruh anak di Indonesia."
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Ada keterkaitan, tetapi ada faktor lain (berbincang), jadi bukan penyebab tunggal.",
+      "detailed": "1) Teks menunjukkan hubungan dan sekaligus peringatan faktor lain. 2) Simpulan harus memuat keduanya. 3) Opsi A, C, E terlalu mutlak; opsi D bertentangan dengan peringatan peneliti."
+    }
+  },
+  {
+    "id": "TWK-BHS-N04",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Perhatikan paragraf berikut.\n\n(1) Sampah plastik menjadi masalah utama di sungai-sungai perkotaan. (2) Setiap hari ratusan kilogram sampah plastik terbawa arus menuju muara. (3) Akibatnya, kualitas air menurun dan ikan sulit berkembang biak. (4) Sebagian warga mulai membersihkan sungai setiap akhir pekan.\n\nKalimat utama paragraf tersebut terdapat pada kalimat ...",
+    "tags": [
+      "kalimat utama",
+      "paragraf"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "(1)"
+      },
+      {
+        "key": "B",
+        "text": "(2)"
+      },
+      {
+        "key": "C",
+        "text": "(3)"
+      },
+      {
+        "key": "D",
+        "text": "(4)"
+      },
+      {
+        "key": "E",
+        "text": "(2) dan (3)"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Kalimat (1) memuat masalah pokok; kalimat lain menjelaskan atau menanggapinya.",
+      "detailed": "1) Kalimat utama berisi gagasan yang dijelaskan kalimat lain. 2) Kalimat (2) dan (3) menjelaskan masalah dan akibatnya. 3) Kalimat (4) adalah upaya warga."
+    }
+  },
+  {
+    "id": "TWK-PIL-BHINNEKA-N01",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-BHINNEKA",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Di sebuah desa, warga berbeda agama dan suku bergotong royong memperbaiki balai desa. Panitia menyiapkan makanan yang dapat dikonsumsi seluruh warga. Sikap yang paling mencerminkan semboyan Bhinneka Tunggal Ika adalah ...",
+    "tags": [
+      "situasi",
+      "Bhinneka Tunggal Ika"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kerja sama yang menghargai perbedaan demi tujuan bersama"
+      },
+      {
+        "key": "B",
+        "text": "Penyeragaman cara beribadah agar tidak ada perbedaan"
+      },
+      {
+        "key": "C",
+        "text": "Pembatasan kegiatan hanya untuk kelompok mayoritas"
+      },
+      {
+        "key": "D",
+        "text": "Penunjukan satu suku sebagai pemimpin tetap"
+      },
+      {
+        "key": "E",
+        "text": "Penghindaran kegiatan bersama agar tidak terjadi gesekan"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Bhinneka Tunggal Ika: berbeda-beda tetapi tetap satu; perbedaan dihargai untuk tujuan bersama.",
+      "detailed": "1) Semboyan menegaskan persatuan dalam keberagaman. 2) Gotong royong lintas agama dan suku mencerminkannya. 3) Opsi lain menyeragamkan, membatasi, atau menghindari."
+    }
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-N01",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Dua kelompok pemuda berselisih soal penggunaan lapangan desa. Ketua RW mempertemukan keduanya, mendengar pendapat masing-masing, dan menyepakati jadwal bergantian. Sikap ketua RW paling sesuai dengan nilai sila ...",
+    "tags": [
+      "situasi",
+      "sila keempat"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketuhanan Yang Maha Esa"
+      },
+      {
+        "key": "B",
+        "text": "Kemanusiaan yang adil dan beradab"
+      },
+      {
+        "key": "C",
+        "text": "Persatuan Indonesia"
+      },
+      {
+        "key": "D",
+        "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+      },
+      {
+        "key": "E",
+        "text": "Keadilan sosial bagi seluruh rakyat Indonesia"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Mendengar pihak-pihak dan memutuskan melalui musyawarah mencerminkan sila keempat.",
+      "detailed": "1) Penyelesaian lewat dialog dan kesepakatan = musyawarah mufakat. 2) Itu inti sila keempat. 3) Sila lain tidak menjadi titik utama situasi ini."
+    }
+  },
+  {
+    "id": "TWK-PIL-NKRI-N01",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-NKRI",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Pemerintah daerah menyusun peraturan daerah tentang pengelolaan pasar rakyat sesuai kebutuhan masyarakat setempat, dengan tetap tidak bertentangan dengan peraturan perundang-undangan yang lebih tinggi. Hal ini menunjukkan bahwa ...",
+    "tags": [
+      "situasi",
+      "otonomi daerah"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "daerah memiliki kedaulatan penuh terlepas dari pemerintah pusat"
+      },
+      {
+        "key": "B",
+        "text": "otonomi daerah dijalankan dalam kerangka Negara Kesatuan Republik Indonesia"
+      },
+      {
+        "key": "C",
+        "text": "pemerintah pusat menghapus kewenangan pemerintah daerah"
+      },
+      {
+        "key": "D",
+        "text": "negara Indonesia berbentuk serikat"
+      },
+      {
+        "key": "E",
+        "text": "peraturan daerah dapat bertentangan dengan undang-undang"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Otonomi daerah berjalan dalam kerangka NKRI dan tidak boleh bertentangan dengan aturan yang lebih tinggi.",
+      "detailed": "1) Daerah mengatur urusan sesuai kebutuhan lokal (otonomi). 2) Syaratnya tidak bertentangan dengan aturan di atasnya. 3) Itu ciri negara kesatuan dengan desentralisasi."
+    }
+  },
+  {
+    "id": "TIU-VER-ANALITIS-N01",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Lima orang (A, B, C, D, E) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) A duduk di kursi 1; (2) E duduk di kursi 5; (3) B tidak duduk bersebelahan dengan A; (4) D duduk tepat di sebelah kanan C. Siapa yang duduk di kursi 3?",
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "A"
+      },
+      {
+        "key": "B",
+        "text": "B"
+      },
+      {
+        "key": "C",
+        "text": "C"
+      },
+      {
+        "key": "D",
+        "text": "D"
+      },
+      {
+        "key": "E",
+        "text": "E"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Susunan satu-satunya: A, C, D, B, E; kursi 3 ditempati D.",
+      "detailed": "1) A=1 dan E=5. 2) B tidak di kursi 2 (bersebelahan dengan A), jadi B di kursi 3 atau 4. 3) C dan D menempati kursi berurutan dengan D di kanan C dari kursi 2, 3, 4. 4) Jika B di kursi 3, tidak ada dua kursi berurutan tersisa; maka B di kursi 4, C di kursi 2, D di kursi 3. Susunan: A, C, D, B, E."
+    }
+  },
+  {
+    "id": "TIU-VER-ANALITIS-N02",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Lima pegawai (P, Q, R, S, T) bertugas piket pada hari Senin sampai Jumat, masing-masing satu hari. Syaratnya: (1) P piket sebelum Q; (2) R piket hari Rabu; (3) S dan T piket pada hari berurutan; (4) T piket setelah R; (5) S tidak piket hari Senin; (6) Q piket sebelum R; (7) S piket sebelum T. Siapa yang piket hari Kamis?",
+    "tags": [
+      "syarat dan batasan",
+      "jadwal"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "P"
+      },
+      {
+        "key": "B",
+        "text": "Q"
+      },
+      {
+        "key": "C",
+        "text": "R"
+      },
+      {
+        "key": "D",
+        "text": "S"
+      },
+      {
+        "key": "E",
+        "text": "T"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Jadwal satu-satunya: Senin P, Selasa Q, Rabu R, Kamis S, Jumat T.",
+      "detailed": "1) R=Rabu. 2) P dan Q sebelum R dengan P sebelum Q: P=Senin, Q=Selasa. 3) S dan T berurutan setelah R, dan S sebelum T: S=Kamis, T=Jumat. Jadi yang piket hari Kamis adalah S."
+    }
+  },
+  {
+    "id": "TIU-VER-ANALITIS-N03",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "Enam orang (A, B, C, D, E, F) dibagi menjadi Tim 1 dan Tim 2, masing-masing tiga orang. Syaratnya: (1) A masuk Tim 1; (2) B dan C tidak boleh satu tim; (3) D dan E harus satu tim; (4) F satu tim dengan A; (5) B satu tim dengan D. Anggota Tim 1 adalah ...",
+    "tags": [
+      "syarat dan batasan",
+      "pengelompokan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "A, B, F"
+      },
+      {
+        "key": "B",
+        "text": "A, C, F"
+      },
+      {
+        "key": "C",
+        "text": "A, D, E"
+      },
+      {
+        "key": "D",
+        "text": "A, C, E"
+      },
+      {
+        "key": "E",
+        "text": "A, B, D"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Tim 1: A, C, F. Tim 2: B, D, E.",
+      "detailed": "1) Tim 1 berisi A dan F. 2) Pasangan D dan E tidak mungkin masuk Tim 1 (akan menjadi empat orang), jadi keduanya di Tim 2. 3) B satu tim dengan D, jadi B di Tim 2 sehingga Tim 2 = B, D, E. 4) Sisanya C masuk Tim 1: A, C, F. Syarat B dan C berbeda tim terpenuhi."
+    }
+  },
+  {
+    "id": "TIU-VER-ANALITIS-N04",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Lima peserta (A, B, C, D, E) diurutkan dari peringkat 1 (tertinggi) sampai 5 (terendah) tanpa nilai sama. Diketahui: (1) A lebih tinggi daripada B; (2) C tepat satu peringkat di bawah B; (3) D lebih tinggi daripada A; (4) E berada di bawah C. Pernyataan yang pasti benar adalah ...",
+    "tags": [
+      "syarat dan batasan",
+      "peringkat"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "A peringkat 1"
+      },
+      {
+        "key": "B",
+        "text": "B peringkat 4"
+      },
+      {
+        "key": "C",
+        "text": "C peringkat 3"
+      },
+      {
+        "key": "D",
+        "text": "D peringkat 1"
+      },
+      {
+        "key": "E",
+        "text": "E peringkat 4"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Urutan satu-satunya: D, A, B, C, E; jadi D peringkat 1.",
+      "detailed": "1) D di atas A, A di atas B, sehingga urutan awal D, A, B. 2) C tepat di bawah B: D, A, B, C. 3) E di bawah C: D, A, B, C, E. Maka D peringkat 1, A 2, B 3, C 4, E 5; hanya pernyataan D yang benar."
+    }
+  },
+  {
+    "id": "TIU-NUM-KUANTITATIF-N01",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-KUANTITATIF",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Diketahui (1) $a + b = 10$ dan (2) $a - b = 2$. Bandingkan $P = a$ dan $Q = b$.",
+    "tags": [
+      "dua data"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "$a = 6$ dan $b = 4$, jadi $P > Q$.",
+      "detailed": "1) Jumlahkan kedua persamaan: $2a = 12$, $a = 6$. 2) Maka $b = 4$. 3) $6 > 4$. Dua data cukup untuk menentukan keduanya."
+    }
+  },
+  {
+    "id": "TIU-NUM-KUANTITATIF-N02",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-KUANTITATIF",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Diketahui (1) $x$ bilangan positif; (2) $y = 2x$; (3) $z = x + 3$. Bandingkan $P = y$ dan $Q = z$.",
+    "tags": [
+      "tiga data",
+      "tidak dapat ditentukan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "$y > z$ jika $x > 3$, $y = z$ jika $x = 3$, $y < z$ jika $x < 3$: tidak dapat ditentukan.",
+      "detailed": "1) $y - z = 2x - (x + 3) = x - 3$. 2) Tanda $x - 3$ bergantung pada nilai $x$, yang hanya diketahui positif. 3) Maka hubungan tidak dapat ditentukan. Ingat: opsi \"tidak dapat ditentukan\" benar bila data memungkinkan lebih dari satu hasil."
+    }
+  },
+  {
+    "id": "TIU-NUM-KUANTITATIF-N03",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-KUANTITATIF",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Diketahui (1) $p = 3q$; (2) $r = 2q + 5$; (3) $q = 6$. Bandingkan $P = p$ dan $Q = r$.",
+    "tags": [
+      "tiga data",
+      "syarat tambahan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "$p = 18$ dan $r = 17$, jadi $P > Q$.",
+      "detailed": "1) Data ketiga menetapkan $q = 6$ sehingga ketidakpastian pada data (1) dan (2) hilang. 2) $p = 18$, $r = 2(6) + 5 = 17$. 3) $18 > 17$."
+    }
+  },
+  {
+    "id": "TIU-NUM-KUANTITATIF-N04",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-KUANTITATIF",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Diketahui $P = 15\\%$ dari $80$ dan $Q = \\frac{3}{4}$ dari $16$. Hubungan yang benar antara $P$ dan $Q$ adalah ...",
+    "tags": [
+      "dua data",
+      "persen"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false,
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "$P = 12$ dan $Q = 12$, jadi $P = Q$.",
+      "detailed": "1) $15\\% \\times 80 = 12$. 2) $\\frac{3}{4} \\times 16 = 12$. 3) Keduanya sama."
+    }
+  }
+]
