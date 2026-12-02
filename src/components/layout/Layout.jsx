@@ -80,7 +80,7 @@ export default function Layout() {
     if (act.today < target) out.push({ id: 'target', to: '/practice', t: `Target hari ini ${act.today}/${target} soal`, d: 'Kerjakan satu sesi latihan singkat.' })
     if (review > 0) out.push({ id: 'review', to: '/practice?review=1', t: `${review} soal perlu diulas`, d: 'Soal yang salah, ragu-ragu, atau Anda tandai.' })
     if (!state.plan.examDate) out.push({ id: 'date', to: '/plan', t: 'Tanggal ujian belum diatur', d: 'Isi setelah jadwal resmi terbit.' })
-    if (state.verified.length === 0) out.push({ id: 'verify', to: '/bank', t: 'Belum ada soal terverifikasi', d: 'Cek soal draft ke sumber resmi.' })
+    if (state.verified.length === 0) out.push({ id: 'verify', to: '/bank', t: 'Belum ada soal terverifikasi', d: 'Cek soal TWK dan TKP ke sumber resmi.' })
     return out
   }, [state, sync])
 

@@ -1,0 +1,2412 @@
+[
+  {
+    "id": "TWK-PIL-PANCASILA-H01",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Ir. Soekarno menyampaikan pidato tentang dasar negara dalam sidang BPUPKI yang kemudian diperingati sebagai hari lahir Pancasila pada tanggal ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Juni 1945"
+      },
+      {
+        "key": "B",
+        "text": "17 Agustus 1945"
+      },
+      {
+        "key": "C",
+        "text": "22 Juni 1945"
+      },
+      {
+        "key": "D",
+        "text": "29 Mei 1945"
+      },
+      {
+        "key": "E",
+        "text": "18 Agustus 1945"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Pidato Soekarno disampaikan 1 Juni 1945.",
+      "detailed": "1) Sidang pertama BPUPKI berlangsung 29 Mei sampai 1 Juni 1945. 2) Pada 1 Juni 1945 Soekarno mengemukakan lima dasar negara. 3) Tanggal itu diperingati sebagai Hari Lahir Pancasila."
+    },
+    "tags": [
+      "sejarah",
+      "BPUPKI"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-H02",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Rumusan dasar negara yang disebut Piagam Jakarta (22 Juni 1945) dihasilkan oleh ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Panitia Persiapan Kemerdekaan Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "Panitia Perancang Undang-Undang Dasar"
+      },
+      {
+        "key": "C",
+        "text": "Panitia Lima"
+      },
+      {
+        "key": "D",
+        "text": "Panitia Sembilan"
+      },
+      {
+        "key": "E",
+        "text": "Badan Penyelidik Usaha Persiapan Kemerdekaan secara keseluruhan"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Piagam Jakarta dihasilkan Panitia Sembilan.",
+      "detailed": "1) Panitia Sembilan dibentuk dari anggota BPUPKI. 2) Hasil rumusannya ditandatangani pada 22 Juni 1945 dan disebut Piagam Jakarta."
+    },
+    "tags": [
+      "sejarah",
+      "Piagam Jakarta"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-H03",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Pancasila ditetapkan secara sah sebagai dasar negara bersamaan dengan pengesahan UUD 1945 oleh PPKI pada tanggal ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "18 Agustus 1945"
+      },
+      {
+        "key": "B",
+        "text": "22 Juni 1945"
+      },
+      {
+        "key": "C",
+        "text": "17 Agustus 1945"
+      },
+      {
+        "key": "D",
+        "text": "1 Juni 1945"
+      },
+      {
+        "key": "E",
+        "text": "29 Agustus 1945"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "PPKI mengesahkan UUD 1945 dan dasar negara pada 18 Agustus 1945.",
+      "detailed": "1) Proklamasi dibacakan 17 Agustus 1945. 2) Sehari kemudian PPKI bersidang dan mengesahkan UUD 1945 dengan Pembukaan yang memuat Pancasila."
+    },
+    "tags": [
+      "sejarah",
+      "PPKI"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-H04",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Pembagian bantuan sosial di sebuah desa dilakukan berdasarkan tingkat kebutuhan warga, bukan kedekatan dengan aparat desa. Sikap ini paling sesuai dengan sila ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Persatuan Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "Keadilan sosial bagi seluruh rakyat Indonesia"
+      },
+      {
+        "key": "C",
+        "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+      },
+      {
+        "key": "D",
+        "text": "Kemanusiaan yang adil dan beradab"
+      },
+      {
+        "key": "E",
+        "text": "Ketuhanan Yang Maha Esa"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Pemerataan menurut kebutuhan mencerminkan sila kelima.",
+      "detailed": "1) Inti sila kelima: keadilan bagi seluruh rakyat. 2) Pembagian menurut kebutuhan, bukan kedekatan, adalah wujud keadilan sosial."
+    },
+    "tags": [
+      "situasi",
+      "sila kelima"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-H05",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Sikap saling menghormati antarpemeluk agama dan tidak memaksakan keyakinan kepada orang lain merupakan pengamalan sila ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Keadilan sosial bagi seluruh rakyat Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "Kemanusiaan yang adil dan beradab"
+      },
+      {
+        "key": "C",
+        "text": "Ketuhanan Yang Maha Esa"
+      },
+      {
+        "key": "D",
+        "text": "Persatuan Indonesia"
+      },
+      {
+        "key": "E",
+        "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Toleransi beragama adalah pengamalan sila pertama.",
+      "detailed": "1) Sila pertama menekankan keyakinan kepada Tuhan dan sikap saling menghormati antarumat beragama. 2) Memaksakan keyakinan bertentangan dengan nilai itu."
+    },
+    "tags": [
+      "situasi",
+      "sila pertama"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-H06",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Pancasila disebut ideologi terbuka karena ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "tidak memiliki nilai dasar yang baku"
+      },
+      {
+        "key": "B",
+        "text": "seluruh isinya boleh diubah sesuai kepentingan pemerintah"
+      },
+      {
+        "key": "C",
+        "text": "nilai dasarnya tetap, sedangkan nilai instrumental dan praksisnya dapat berkembang sesuai zaman"
+      },
+      {
+        "key": "D",
+        "text": "nilainya dapat digantikan ideologi lain bila rakyat menghendaki"
+      },
+      {
+        "key": "E",
+        "text": "hanya berlaku bagi kelompok tertentu"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Nilai dasar tetap, nilai instrumental dan praksis berkembang.",
+      "detailed": "1) Ideologi terbuka mempertahankan nilai dasar. 2) Penjabarannya (peraturan, kebijakan) menyesuaikan perkembangan zaman."
+    },
+    "tags": [
+      "ideologi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-H07",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 2,
+    "difficulty": 1,
+    "stem": "Kedudukan Pancasila sebagai sumber dari segala sumber hukum negara berarti ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "setiap peraturan perundang-undangan tidak boleh bertentangan dengan nilai-nilai Pancasila"
+      },
+      {
+        "key": "B",
+        "text": "Pancasila dapat dikesampingkan bila ada kepentingan ekonomi"
+      },
+      {
+        "key": "C",
+        "text": "Pancasila hanya mengikat aparatur negara"
+      },
+      {
+        "key": "D",
+        "text": "Pancasila adalah peraturan yang berada di bawah undang-undang"
+      },
+      {
+        "key": "E",
+        "text": "Pancasila hanya menjadi pedoman pendidikan"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Semua peraturan harus sejalan dengan Pancasila.",
+      "detailed": "1) Pancasila adalah sumber hukum tertinggi dalam arti nilai. 2) Semua peraturan di bawahnya tidak boleh bertentangan."
+    },
+    "tags": [
+      "dasar negara"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-PANCASILA-H08",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-PANCASILA",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Lambang sila ketiga Pancasila pada Garuda Pancasila adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "rantai"
+      },
+      {
+        "key": "B",
+        "text": "padi dan kapas"
+      },
+      {
+        "key": "C",
+        "text": "pohon beringin"
+      },
+      {
+        "key": "D",
+        "text": "bintang"
+      },
+      {
+        "key": "E",
+        "text": "kepala banteng"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Sila ketiga dilambangkan pohon beringin.",
+      "detailed": "Bintang (sila 1), rantai (sila 2), pohon beringin (sila 3), kepala banteng (sila 4), padi dan kapas (sila 5)."
+    },
+    "tags": [
+      "lambang"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H01",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Pasal 1 ayat (3) UUD 1945 menyatakan bahwa Negara Indonesia adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "negara kekuasaan"
+      },
+      {
+        "key": "B",
+        "text": "negara kerajaan"
+      },
+      {
+        "key": "C",
+        "text": "negara hukum"
+      },
+      {
+        "key": "D",
+        "text": "negara serikat"
+      },
+      {
+        "key": "E",
+        "text": "negara agama"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Pasal 1 ayat (3): Indonesia adalah negara hukum.",
+      "detailed": "Ayat (1) bentuk negara kesatuan berbentuk republik, ayat (2) kedaulatan di tangan rakyat, ayat (3) negara hukum."
+    },
+    "tags": [
+      "pasal",
+      "negara hukum"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H02",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Pasal 27 ayat (1) UUD 1945 menjamin bahwa segala warga negara ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "bersamaan kedudukannya di dalam hukum dan pemerintahan"
+      },
+      {
+        "key": "B",
+        "text": "berhak mendirikan partai politik tanpa batas"
+      },
+      {
+        "key": "C",
+        "text": "berhak atas tanah negara"
+      },
+      {
+        "key": "D",
+        "text": "wajib mengikuti pendidikan dasar"
+      },
+      {
+        "key": "E",
+        "text": "dibebaskan dari kewajiban membayar pajak"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Pasal 27 ayat (1): persamaan kedudukan dalam hukum dan pemerintahan.",
+      "detailed": "Pasal 27 ayat (2) mengatur hak atas pekerjaan, ayat (3) hak dan kewajiban membela negara."
+    },
+    "tags": [
+      "pasal",
+      "persamaan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H03",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Pasal 31 ayat (4) UUD 1945 mewajibkan negara memprioritaskan anggaran pendidikan sekurang-kurangnya ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 persen dari APBD"
+      },
+      {
+        "key": "B",
+        "text": "10 persen dari APBN"
+      },
+      {
+        "key": "C",
+        "text": "20 persen dari APBN dan APBD"
+      },
+      {
+        "key": "D",
+        "text": "30 persen dari APBN dan APBD"
+      },
+      {
+        "key": "E",
+        "text": "25 persen dari APBN"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Anggaran pendidikan minimal 20 persen dari APBN dan APBD.",
+      "detailed": "Pasal 31 ayat (4) menetapkan minimal 20 persen dari anggaran pendapatan dan belanja negara serta daerah."
+    },
+    "tags": [
+      "pasal",
+      "pendidikan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H04",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Menurut Pasal 33 ayat (3) UUD 1945, bumi, air, dan kekayaan alam yang terkandung di dalamnya ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "diserahkan kepada pihak asing yang mampu mengelola"
+      },
+      {
+        "key": "B",
+        "text": "dimiliki sepenuhnya oleh perusahaan swasta"
+      },
+      {
+        "key": "C",
+        "text": "dibagikan sama rata kepada seluruh warga"
+      },
+      {
+        "key": "D",
+        "text": "dikelola bebas oleh pemerintah daerah tanpa aturan"
+      },
+      {
+        "key": "E",
+        "text": "dikuasai oleh negara dan dipergunakan untuk sebesar-besarnya kemakmuran rakyat"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Pasal 33 ayat (3): dikuasai negara untuk kemakmuran rakyat.",
+      "detailed": "Prinsip perekonomian dalam Pasal 33: cabang produksi penting dan kekayaan alam dikuasai negara demi kemakmuran rakyat."
+    },
+    "tags": [
+      "pasal",
+      "perekonomian"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H05",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Menurut Pasal 7 UUD 1945, Presiden dan Wakil Presiden memegang jabatan selama lima tahun dan setelah itu ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "dapat dipilih kembali tanpa batas"
+      },
+      {
+        "key": "B",
+        "text": "tidak boleh dipilih lagi"
+      },
+      {
+        "key": "C",
+        "text": "diangkat oleh MPR tanpa pemilihan"
+      },
+      {
+        "key": "D",
+        "text": "dapat dipilih dua kali masa jabatan lagi"
+      },
+      {
+        "key": "E",
+        "text": "dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Pasal 7: lima tahun, dapat dipilih kembali satu kali masa jabatan.",
+      "detailed": "Pembatasan masa jabatan hasil amandemen pertama UUD 1945."
+    },
+    "tags": [
+      "pasal",
+      "presiden"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H06",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Lembaga negara yang berwenang menguji undang-undang terhadap UUD 1945 adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Komisi Yudisial"
+      },
+      {
+        "key": "B",
+        "text": "Badan Pemeriksa Keuangan"
+      },
+      {
+        "key": "C",
+        "text": "Mahkamah Agung"
+      },
+      {
+        "key": "D",
+        "text": "Mahkamah Konstitusi"
+      },
+      {
+        "key": "E",
+        "text": "Dewan Perwakilan Rakyat"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Pengujian undang-undang terhadap UUD adalah wewenang Mahkamah Konstitusi.",
+      "detailed": "Pasal 24C ayat (1). Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang."
+    },
+    "tags": [
+      "lembaga negara",
+      "MK"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H07",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 2,
+    "difficulty": 1,
+    "stem": "UUD 1945 telah diamandemen sebanyak ... kali pada tahun 1999 sampai 2002.",
+    "options": [
+      {
+        "key": "A",
+        "text": "dua"
+      },
+      {
+        "key": "B",
+        "text": "enam"
+      },
+      {
+        "key": "C",
+        "text": "lima"
+      },
+      {
+        "key": "D",
+        "text": "tiga"
+      },
+      {
+        "key": "E",
+        "text": "empat"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Amandemen dilakukan empat kali (1999, 2000, 2001, 2002).",
+      "detailed": "Perubahan pertama sampai keempat dilakukan oleh MPR pada 1999-2002."
+    },
+    "tags": [
+      "amandemen"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H08",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Menurut Pasal 20 ayat (1) UUD 1945, lembaga yang memegang kekuasaan membentuk undang-undang adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Majelis Permusyawaratan Rakyat"
+      },
+      {
+        "key": "B",
+        "text": "Presiden"
+      },
+      {
+        "key": "C",
+        "text": "Dewan Perwakilan Daerah"
+      },
+      {
+        "key": "D",
+        "text": "Mahkamah Agung"
+      },
+      {
+        "key": "E",
+        "text": "Dewan Perwakilan Rakyat"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Pasal 20 ayat (1): DPR memegang kekuasaan membentuk undang-undang.",
+      "detailed": "Presiden berhak mengajukan rancangan undang-undang (Pasal 5), tetapi pembentukan undang-undang dipegang DPR bersama Presiden."
+    },
+    "tags": [
+      "lembaga negara",
+      "DPR"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-UUD1945-H09",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-UUD1945",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Lembaga yang berwenang memeriksa pengelolaan dan tanggung jawab keuangan negara menurut UUD 1945 adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dewan Perwakilan Daerah"
+      },
+      {
+        "key": "B",
+        "text": "Kementerian Keuangan"
+      },
+      {
+        "key": "C",
+        "text": "Mahkamah Konstitusi"
+      },
+      {
+        "key": "D",
+        "text": "Badan Pengawasan Keuangan dan Pembangunan"
+      },
+      {
+        "key": "E",
+        "text": "Badan Pemeriksa Keuangan"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Pemeriksaan keuangan negara dilakukan BPK (Pasal 23E).",
+      "detailed": "BPK adalah lembaga negara eksternal pemeriksa keuangan; BPKP adalah pengawas internal pemerintah."
+    },
+    "tags": [
+      "lembaga negara",
+      "BPK"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-NKRI-H01",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-NKRI",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Wawasan Nusantara adalah cara pandang bangsa Indonesia mengenai diri dan lingkungannya yang berlandaskan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "kepentingan wilayah masing-masing daerah"
+      },
+      {
+        "key": "B",
+        "text": "kepentingan kelompok mayoritas"
+      },
+      {
+        "key": "C",
+        "text": "Pancasila dan UUD 1945"
+      },
+      {
+        "key": "D",
+        "text": "hukum internasional semata"
+      },
+      {
+        "key": "E",
+        "text": "kekuatan militer"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Wawasan Nusantara berlandaskan Pancasila dan UUD 1945.",
+      "detailed": "Wawasan nusantara memandang Indonesia sebagai satu kesatuan politik, ekonomi, sosial budaya, serta pertahanan dan keamanan."
+    },
+    "tags": [
+      "wawasan nusantara"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-NKRI-H02",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-NKRI",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Deklarasi Djuanda yang dikeluarkan pada 13 Desember 1957 menyatakan bahwa ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "lebar laut teritorial Indonesia hanya 3 mil"
+      },
+      {
+        "key": "B",
+        "text": "wilayah laut Indonesia terbuka bagi semua negara tanpa batas"
+      },
+      {
+        "key": "C",
+        "text": "laut di antara pulau-pulau Indonesia merupakan bagian dari wilayah Indonesia"
+      },
+      {
+        "key": "D",
+        "text": "Indonesia tidak memiliki laut pedalaman"
+      },
+      {
+        "key": "E",
+        "text": "zona ekonomi eksklusif sejauh 200 mil telah berlaku"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Laut di antara pulau menjadi bagian wilayah Indonesia.",
+      "detailed": "Deklarasi Djuanda menjadi dasar konsep negara kepulauan yang kemudian diakui dalam UNCLOS 1982."
+    },
+    "tags": [
+      "batas wilayah",
+      "Djuanda"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-NKRI-H03",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-NKRI",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Menurut Konvensi Hukum Laut PBB (UNCLOS 1982), Zona Ekonomi Eksklusif (ZEE) diukur sejauh ... dari garis pangkal.",
+    "options": [
+      {
+        "key": "A",
+        "text": "24 mil laut"
+      },
+      {
+        "key": "B",
+        "text": "12 mil laut"
+      },
+      {
+        "key": "C",
+        "text": "100 mil laut"
+      },
+      {
+        "key": "D",
+        "text": "350 mil laut"
+      },
+      {
+        "key": "E",
+        "text": "200 mil laut"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "ZEE paling jauh 200 mil laut dari garis pangkal.",
+      "detailed": "Laut teritorial 12 mil laut; zona tambahan 24 mil laut; ZEE 200 mil laut."
+    },
+    "tags": [
+      "batas wilayah",
+      "UNCLOS"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-NKRI-H04",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-NKRI",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Gatra alamiah dalam ketahanan nasional (Astagatra) yang disebut Trigatra terdiri atas ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "sosial budaya, pertahanan, dan keamanan"
+      },
+      {
+        "key": "B",
+        "text": "ideologi, politik, dan ekonomi"
+      },
+      {
+        "key": "C",
+        "text": "geografi, demografi, dan sumber kekayaan alam"
+      },
+      {
+        "key": "D",
+        "text": "ekonomi, politik, dan hukum"
+      },
+      {
+        "key": "E",
+        "text": "demografi, ideologi, dan politik"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Trigatra: geografi, demografi, sumber kekayaan alam.",
+      "detailed": "Pancagatra: ideologi, politik, ekonomi, sosial budaya, pertahanan dan keamanan."
+    },
+    "tags": [
+      "ketahanan nasional"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-NKRI-H05",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-NKRI",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Menurut Pasal 18 UUD 1945, wilayah Negara Kesatuan Republik Indonesia dibagi atas ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "wilayah militer dan wilayah sipil"
+      },
+      {
+        "key": "B",
+        "text": "provinsi dan kerajaan adat yang berdaulat"
+      },
+      {
+        "key": "C",
+        "text": "daerah provinsi, dan daerah provinsi itu dibagi atas kabupaten dan kota"
+      },
+      {
+        "key": "D",
+        "text": "kabupaten yang langsung di bawah Presiden saja"
+      },
+      {
+        "key": "E",
+        "text": "negara bagian yang berdaulat"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Pasal 18: provinsi, kabupaten, dan kota.",
+      "detailed": "Pemerintahan daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan pusat."
+    },
+    "tags": [
+      "otonomi daerah",
+      "Pasal 18"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-NKRI-H06",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-NKRI",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Kedaulatan wilayah Negara Kesatuan Republik Indonesia meliputi ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "wilayah laut saja"
+      },
+      {
+        "key": "B",
+        "text": "wilayah yang dihuni penduduk saja"
+      },
+      {
+        "key": "C",
+        "text": "wilayah darat dan laut tanpa ruang udara"
+      },
+      {
+        "key": "D",
+        "text": "wilayah darat, perairan, dan ruang udara di atasnya"
+      },
+      {
+        "key": "E",
+        "text": "wilayah darat saja"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Kedaulatan mencakup darat, perairan, dan ruang udara.",
+      "detailed": "Negara memiliki kedaulatan penuh atas wilayah darat, perairan (laut teritorial, perairan kepulauan), dan ruang udara di atasnya."
+    },
+    "tags": [
+      "batas wilayah",
+      "kedaulatan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-BHINNEKA-H01",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-BHINNEKA",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Semboyan Bhinneka Tunggal Ika berasal dari kitab ... karya Mpu Tantular.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Negarakertagama"
+      },
+      {
+        "key": "B",
+        "text": "Arjunawiwaha"
+      },
+      {
+        "key": "C",
+        "text": "Kakawin Sutasoma"
+      },
+      {
+        "key": "D",
+        "text": "Babad Tanah Jawi"
+      },
+      {
+        "key": "E",
+        "text": "Pararaton"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Semboyan berasal dari Kakawin Sutasoma karya Mpu Tantular.",
+      "detailed": "Kitab itu ditulis pada masa Majapahit; frasa itu bermakna berbeda-beda tetapi tetap satu."
+    },
+    "tags": [
+      "asal usul"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-BHINNEKA-H02",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-BHINNEKA",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Di lingkungan kantor, rekan Anda sedang beribadah pada waktu istirahat. Sikap yang paling mencerminkan toleransi adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "membiarkan suasana ramai karena bukan urusan Anda"
+      },
+      {
+        "key": "B",
+        "text": "tidak mengganggu dan memberi kesempatan ibadah berlangsung dengan tenang"
+      },
+      {
+        "key": "C",
+        "text": "mengajak rekan lain berbincang di dekatnya"
+      },
+      {
+        "key": "D",
+        "text": "meminta rekan menunda ibadah agar tidak mengganggu pekerjaan"
+      },
+      {
+        "key": "E",
+        "text": "menyalakan musik keras agar suasana tidak sepi"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Toleransi: menghormati dan tidak mengganggu ibadah orang lain.",
+      "detailed": "1) Toleransi berarti memberi ruang pada perbedaan. 2) Tidak mengganggu ibadah adalah wujud nyata penghormatan."
+    },
+    "tags": [
+      "toleransi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-BHINNEKA-H03",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-BHINNEKA",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Dua tim di kantor berselisih karena latar belakang daerah anggotanya berbeda. Langkah penyelesaian yang paling sesuai dengan nilai Bhinneka Tunggal Ika adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "mempertemukan kedua tim untuk berdialog dan menyepakati tujuan kerja bersama"
+      },
+      {
+        "key": "B",
+        "text": "mengutamakan tim dari daerah mayoritas"
+      },
+      {
+        "key": "C",
+        "text": "membiarkan keduanya menyelesaikan sendiri"
+      },
+      {
+        "key": "D",
+        "text": "mengganti anggota tim yang dianggap bermasalah"
+      },
+      {
+        "key": "E",
+        "text": "memisahkan tim berdasarkan daerah asal"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Dialog dan tujuan bersama menyatukan perbedaan.",
+      "detailed": "1) Perbedaan latar belakang dihargai tetapi tujuan kerja tetap satu. 2) Dialog menyelesaikan salah paham tanpa diskriminasi."
+    },
+    "tags": [
+      "konflik",
+      "kerja"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-BHINNEKA-H04",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-BHINNEKA",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Tiga butir ikrar Sumpah Pemuda 28 Oktober 1928 adalah bertumpah darah satu, berbangsa satu, dan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "berpemerintahan satu"
+      },
+      {
+        "key": "B",
+        "text": "berbahasa daerah masing-masing"
+      },
+      {
+        "key": "C",
+        "text": "beragama satu"
+      },
+      {
+        "key": "D",
+        "text": "berideologi Pancasila"
+      },
+      {
+        "key": "E",
+        "text": "menjunjung bahasa persatuan, bahasa Indonesia"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Ikrar ketiga: menjunjung bahasa persatuan, bahasa Indonesia.",
+      "detailed": "Sumpah Pemuda dihasilkan Kongres Pemuda Kedua dan menjadi tonggak persatuan dalam keberagaman."
+    },
+    "tags": [
+      "Sumpah Pemuda"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-PIL-BHINNEKA-H05",
+    "category": "TWK",
+    "topic_id": "TWK-PIL-BHINNEKA",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Festival budaya yang menampilkan tari dan kuliner dari berbagai suku di sebuah kota menunjukkan bahwa keberagaman dapat menjadi ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "penghalang kemajuan"
+      },
+      {
+        "key": "B",
+        "text": "kekayaan bangsa yang memperkuat persatuan"
+      },
+      {
+        "key": "C",
+        "text": "beban pemerintah daerah"
+      },
+      {
+        "key": "D",
+        "text": "sumber perpecahan"
+      },
+      {
+        "key": "E",
+        "text": "alasan pemisahan wilayah"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Keberagaman dikelola menjadi kekayaan dan perekat bangsa.",
+      "detailed": "1) Festival bersama mempertemukan berbagai budaya. 2) Saling mengenal memperkuat persatuan."
+    },
+    "tags": [
+      "keberagaman"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-NAS-H01",
+    "category": "TWK",
+    "topic_id": "TWK-NAS",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Organisasi Budi Utomo berdiri pada 20 Mei 1908 dan hari berdirinya diperingati sebagai ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hari Sumpah Pemuda"
+      },
+      {
+        "key": "B",
+        "text": "Hari Pendidikan Nasional"
+      },
+      {
+        "key": "C",
+        "text": "Hari Kebangkitan Nasional"
+      },
+      {
+        "key": "D",
+        "text": "Hari Pahlawan"
+      },
+      {
+        "key": "E",
+        "text": "Hari Lahir Pancasila"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "20 Mei 1908 diperingati sebagai Hari Kebangkitan Nasional.",
+      "detailed": "Budi Utomo, didirikan antara lain oleh dr. Soetomo dan dr. Wahidin Soedirohoesodo, dianggap awal pergerakan nasional modern."
+    },
+    "tags": [
+      "sejarah",
+      "Budi Utomo"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-NAS-H02",
+    "category": "TWK",
+    "topic_id": "TWK-NAS",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Kongres Pemuda II yang menghasilkan Sumpah Pemuda dilaksanakan pada ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 November 1945"
+      },
+      {
+        "key": "B",
+        "text": "1 Juni 1945"
+      },
+      {
+        "key": "C",
+        "text": "28 Oktober 1928"
+      },
+      {
+        "key": "D",
+        "text": "20 Mei 1908"
+      },
+      {
+        "key": "E",
+        "text": "17 Agustus 1945"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Sumpah Pemuda dikumandangkan 28 Oktober 1928.",
+      "detailed": "Kongres Pemuda Kedua berlangsung 27-28 Oktober 1928 di Batavia."
+    },
+    "tags": [
+      "sejarah",
+      "Sumpah Pemuda"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-NAS-H03",
+    "category": "TWK",
+    "topic_id": "TWK-NAS",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Naskah proklamasi kemerdekaan Indonesia diketik oleh ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ir. Soekarno"
+      },
+      {
+        "key": "B",
+        "text": "Sayuti Melik"
+      },
+      {
+        "key": "C",
+        "text": "Drs. Mohammad Hatta"
+      },
+      {
+        "key": "D",
+        "text": "B.M. Diah"
+      },
+      {
+        "key": "E",
+        "text": "Ahmad Soebardjo"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Naskah proklamasi diketik Sayuti Melik.",
+      "detailed": "Naskah tulisan tangan Soekarno diketik Sayuti Melik atas persetujuan peserta rapat, lalu dibacakan 17 Agustus 1945."
+    },
+    "tags": [
+      "sejarah",
+      "proklamasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-NAS-H04",
+    "category": "TWK",
+    "topic_id": "TWK-NAS",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Maraknya budaya asing melalui media sosial. Sikap yang paling tepat untuk menjaga identitas bangsa adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "menyaring budaya asing dan mengambil yang sesuai dengan nilai Pancasila"
+      },
+      {
+        "key": "B",
+        "text": "membatasi diri tanpa mengikuti perkembangan"
+      },
+      {
+        "key": "C",
+        "text": "menganggap budaya sendiri sudah usang"
+      },
+      {
+        "key": "D",
+        "text": "menolak seluruh budaya asing"
+      },
+      {
+        "key": "E",
+        "text": "menerima semua budaya asing tanpa seleksi"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Menyaring pengaruh asing sesuai nilai bangsa.",
+      "detailed": "1) Globalisasi tidak dapat dihindari. 2) Sikap terbaik: selektif, mengadopsi yang positif dan menjaga jati diri."
+    },
+    "tags": [
+      "globalisasi",
+      "identitas"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-NAS-H05",
+    "category": "TWK",
+    "topic_id": "TWK-NAS",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Berikut yang termasuk unsur identitas nasional Indonesia adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "seragam organisasi, bahasa asing, dan lambang partai"
+      },
+      {
+        "key": "B",
+        "text": "bahasa Indonesia, bendera Merah Putih, lambang Garuda Pancasila, dan lagu Indonesia Raya"
+      },
+      {
+        "key": "C",
+        "text": "bahasa Inggris, bendera Merah Putih, dan lagu mars"
+      },
+      {
+        "key": "D",
+        "text": "bendera daerah, lambang provinsi, dan lagu perjuangan"
+      },
+      {
+        "key": "E",
+        "text": "mata uang asing, bahasa daerah, dan lagu daerah"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Identitas nasional: bahasa, bendera, lambang negara, lagu kebangsaan.",
+      "detailed": "UU Nomor 24 Tahun 2009 mengatur bendera, bahasa, dan lambang negara serta lagu kebangsaan."
+    },
+    "tags": [
+      "identitas nasional"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-NAS-H06",
+    "category": "TWK",
+    "topic_id": "TWK-NAS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Cinta tanah air paling nyata ditunjukkan seorang ASN dengan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "bekerja jujur dan memberikan pelayanan terbaik bagi masyarakat"
+      },
+      {
+        "key": "B",
+        "text": "menghindari tugas yang berat"
+      },
+      {
+        "key": "C",
+        "text": "memamerkan jabatan kepada masyarakat"
+      },
+      {
+        "key": "D",
+        "text": "mengkritik pemerintah di setiap kesempatan"
+      },
+      {
+        "key": "E",
+        "text": "mengunggah slogan cinta tanah air tanpa tindakan"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Cinta tanah air diwujudkan lewat kerja dan pelayanan nyata.",
+      "detailed": "1) Cinta tanah air perlu tindakan. 2) Kerja jujur dan layanan terbaik menguatkan bangsa."
+    },
+    "tags": [
+      "cinta tanah air"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-INT-H01",
+    "category": "TWK",
+    "topic_id": "TWK-INT",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Pegawai wajib melaporkan gratifikasi yang diterima kepada KPK paling lambat ... sejak diterima.",
+    "options": [
+      {
+        "key": "A",
+        "text": "7 hari kerja"
+      },
+      {
+        "key": "B",
+        "text": "30 hari kerja"
+      },
+      {
+        "key": "C",
+        "text": "14 hari kalender"
+      },
+      {
+        "key": "D",
+        "text": "1 tahun"
+      },
+      {
+        "key": "E",
+        "text": "60 hari kerja"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Gratifikasi dilaporkan paling lambat 30 hari kerja.",
+      "detailed": "Pasal 12C UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001."
+    },
+    "tags": [
+      "gratifikasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-INT-H02",
+    "category": "TWK",
+    "topic_id": "TWK-INT",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Setelah proyek selesai, rekanan mengirim bingkisan ke rumah Anda sebagai ucapan terima kasih. Langkah yang paling tepat adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "menerimanya dengan syarat nilainya kecil"
+      },
+      {
+        "key": "B",
+        "text": "menyimpannya dan tidak memberi tahu siapa pun"
+      },
+      {
+        "key": "C",
+        "text": "membagikannya kepada rekan satu unit"
+      },
+      {
+        "key": "D",
+        "text": "menolak bingkisan, atau melaporkannya sebagai gratifikasi bila sudah diterima"
+      },
+      {
+        "key": "E",
+        "text": "menerima karena proyek sudah selesai"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Tolak atau laporkan; hubungan dengan proyek tetap berpotensi gratifikasi.",
+      "detailed": "1) Pemberian terkait jabatan berpotensi gratifikasi. 2) Sikap benar: menolak atau melapor."
+    },
+    "tags": [
+      "gratifikasi",
+      "situasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-INT-H03",
+    "category": "TWK",
+    "topic_id": "TWK-INT",
+    "indicator": 2,
+    "difficulty": 1,
+    "stem": "Dalam nilai dasar ASN BerAKHLAK, huruf 'H' bermakna ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hormat"
+      },
+      {
+        "key": "B",
+        "text": "Hemat"
+      },
+      {
+        "key": "C",
+        "text": "Handal"
+      },
+      {
+        "key": "D",
+        "text": "Hebat"
+      },
+      {
+        "key": "E",
+        "text": "Harmonis"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "H pada BerAKHLAK adalah Harmonis.",
+      "detailed": "BerAKHLAK: Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif."
+    },
+    "tags": [
+      "BerAKHLAK"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-INT-H04",
+    "category": "TWK",
+    "topic_id": "TWK-INT",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Integritas berarti keselarasan antara ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "kemampuan dan pengalaman"
+      },
+      {
+        "key": "B",
+        "text": "aturan dan kebiasaan"
+      },
+      {
+        "key": "C",
+        "text": "jabatan dan penghasilan"
+      },
+      {
+        "key": "D",
+        "text": "pikiran, perkataan, sikap, dan tindakan"
+      },
+      {
+        "key": "E",
+        "text": "pendapat dan kepentingan pribadi"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Integritas: pikiran, perkataan, sikap, dan tindakan selaras.",
+      "detailed": "Dirumuskan dalam SK 674/2026 tentang aspek integritas."
+    },
+    "tags": [
+      "integritas"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-INT-H05",
+    "category": "TWK",
+    "topic_id": "TWK-INT",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Seorang pegawai pengadaan menunjuk perusahaan milik kerabatnya sebagai pemenang tanpa menyatakan hubungan itu. Perbuatan ini termasuk ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "pengembangan jaringan"
+      },
+      {
+        "key": "B",
+        "text": "inovasi pengadaan"
+      },
+      {
+        "key": "C",
+        "text": "konflik kepentingan yang melanggar integritas"
+      },
+      {
+        "key": "D",
+        "text": "pelayanan yang ramah"
+      },
+      {
+        "key": "E",
+        "text": "kerja sama yang wajar"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Menyembunyikan hubungan dengan penyedia adalah konflik kepentingan.",
+      "detailed": "1) Keputusan dipengaruhi hubungan pribadi. 2) Seharusnya dinyatakan dan pegawai mengundurkan diri dari proses itu."
+    },
+    "tags": [
+      "konflik kepentingan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-INT-H06",
+    "category": "TWK",
+    "topic_id": "TWK-INT",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Anda menemukan rekan sengaja menggelembungkan biaya perjalanan dinas. Sikap yang paling sesuai integritas adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "mengingatkan rekan dan melaporkan lewat saluran pelaporan resmi bila tidak berubah"
+      },
+      {
+        "key": "B",
+        "text": "menyebarkannya di media sosial"
+      },
+      {
+        "key": "C",
+        "text": "membiarkan karena jumlahnya kecil"
+      },
+      {
+        "key": "D",
+        "text": "ikut melakukannya agar tidak dikucilkan"
+      },
+      {
+        "key": "E",
+        "text": "menunggu sampai ada pihak lain yang melapor"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Ingatkan dan laporkan lewat saluran resmi.",
+      "detailed": "1) Penggelembungan biaya adalah penyimpangan. 2) Tindakan benar: mengingatkan dan melapor melalui mekanisme resmi."
+    },
+    "tags": [
+      "integritas",
+      "pelaporan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-INT-H07",
+    "category": "TWK",
+    "topic_id": "TWK-INT",
+    "indicator": 2,
+    "difficulty": 1,
+    "stem": "Landasan hukum utama yang mengatur ASN dan nilai dasarnya saat ini adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Undang-Undang Nomor 24 Tahun 2009"
+      },
+      {
+        "key": "B",
+        "text": "Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara"
+      },
+      {
+        "key": "C",
+        "text": "Peraturan Presiden Nomor 12 Tahun 2025"
+      },
+      {
+        "key": "D",
+        "text": "Undang-Undang Nomor 5 Tahun 2014"
+      },
+      {
+        "key": "E",
+        "text": "Undang-Undang Nomor 8 Tahun 1974"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "UU 20/2023 adalah undang-undang ASN yang berlaku.",
+      "detailed": "UU ASN 2023 tercantum pada SK 674/2026 sebagai dasar hukum."
+    },
+    "tags": [
+      "ASN",
+      "dasar hukum"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BELA-H01",
+    "category": "TWK",
+    "topic_id": "TWK-BELA",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Undang-Undang yang mengatur pertahanan negara, termasuk hak dan kewajiban warga negara dalam bela negara, adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Undang-Undang Nomor 24 Tahun 2009"
+      },
+      {
+        "key": "B",
+        "text": "Undang-Undang Nomor 20 Tahun 2023"
+      },
+      {
+        "key": "C",
+        "text": "Undang-Undang Nomor 3 Tahun 2002"
+      },
+      {
+        "key": "D",
+        "text": "Undang-Undang Nomor 23 Tahun 2014"
+      },
+      {
+        "key": "E",
+        "text": "Undang-Undang Nomor 12 Tahun 2011"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "UU 3/2002 tentang Pertahanan Negara.",
+      "detailed": "Pasal 9 UU 3/2002: setiap warga negara berhak dan wajib ikut serta dalam upaya bela negara."
+    },
+    "tags": [
+      "dasar hukum"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BELA-H02",
+    "category": "TWK",
+    "topic_id": "TWK-BELA",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Kewajiban warga negara dalam upaya pembelaan negara diatur dalam Pasal ... UUD 1945.",
+    "options": [
+      {
+        "key": "A",
+        "text": "33 ayat (3)"
+      },
+      {
+        "key": "B",
+        "text": "1 ayat (2)"
+      },
+      {
+        "key": "C",
+        "text": "28A sampai 28J"
+      },
+      {
+        "key": "D",
+        "text": "7 dan 8"
+      },
+      {
+        "key": "E",
+        "text": "27 ayat (3) dan 30 ayat (1)"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Pasal 27 ayat (3) dan Pasal 30 ayat (1).",
+      "detailed": "Pasal 27 ayat (3): hak dan kewajiban ikut serta dalam upaya pembelaan negara. Pasal 30 ayat (1): hak dan kewajiban dalam usaha pertahanan dan keamanan."
+    },
+    "tags": [
+      "dasar hukum",
+      "UUD 1945"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BELA-H03",
+    "category": "TWK",
+    "topic_id": "TWK-BELA",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Berikut yang BUKAN bentuk upaya bela negara menurut Pasal 9 UU Nomor 3 Tahun 2002 adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "pelatihan dasar kemiliteran secara wajib"
+      },
+      {
+        "key": "B",
+        "text": "pengabdian sesuai dengan profesi"
+      },
+      {
+        "key": "C",
+        "text": "pendidikan kewarganegaraan"
+      },
+      {
+        "key": "D",
+        "text": "ikut serta dalam kegiatan politik praktis bagi ASN"
+      },
+      {
+        "key": "E",
+        "text": "pengabdian sebagai prajurit TNI"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Politik praktis bukan bentuk bela negara.",
+      "detailed": "Bentuk bela negara: pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai TNI, dan pengabdian sesuai profesi."
+    },
+    "tags": [
+      "bentuk bela negara"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BELA-H04",
+    "category": "TWK",
+    "topic_id": "TWK-BELA",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Nilai dasar bela negara yang tercantum dalam SK 674/2026 adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "kepatuhan, kedisiplinan, kekuatan fisik, dan keterampilan senjata"
+      },
+      {
+        "key": "B",
+        "text": "kemandirian ekonomi, daya saing, dan modernisasi"
+      },
+      {
+        "key": "C",
+        "text": "cinta kelompok, setia pada pemimpin, rela berkorban, dan mendahulukan golongan"
+      },
+      {
+        "key": "D",
+        "text": "patriotisme militer, ketaatan ritual, dan loyalitas jabatan"
+      },
+      {
+        "key": "E",
+        "text": "cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Lima nilai dasar bela negara.",
+      "detailed": "Dirumuskan pada aspek bela negara di Lampiran I SK 674/2026."
+    },
+    "tags": [
+      "nilai dasar"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BELA-H05",
+    "category": "TWK",
+    "topic_id": "TWK-BELA",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Serangan siber yang melumpuhkan layanan data pemerintah termasuk ancaman ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "tidak termasuk ancaman"
+      },
+      {
+        "key": "B",
+        "text": "alamiah"
+      },
+      {
+        "key": "C",
+        "text": "militer"
+      },
+      {
+        "key": "D",
+        "text": "lokal"
+      },
+      {
+        "key": "E",
+        "text": "nirmiliter (nonmiliter)"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Serangan siber adalah ancaman nirmiliter.",
+      "detailed": "1) Tidak memakai kekuatan bersenjata. 2) Menyerang sistem informasi dan ekonomi: ancaman nirmiliter."
+    },
+    "tags": [
+      "ancaman"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BELA-H06",
+    "category": "TWK",
+    "topic_id": "TWK-BELA",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Seorang dokter bertugas melayani masyarakat di daerah terpencil. Perbuatan ini merupakan bela negara dalam bentuk ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "pengabdian sebagai prajurit TNI"
+      },
+      {
+        "key": "B",
+        "text": "pengabdian sesuai dengan profesi"
+      },
+      {
+        "key": "C",
+        "text": "pendidikan kewarganegaraan"
+      },
+      {
+        "key": "D",
+        "text": "pelatihan dasar kemiliteran"
+      },
+      {
+        "key": "E",
+        "text": "partisipasi politik praktis"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Bela negara sesuai profesi.",
+      "detailed": "Pasal 9 ayat (2) UU 3/2002 mengakui pengabdian sesuai profesi sebagai bentuk bela negara."
+    },
+    "tags": [
+      "bentuk bela negara",
+      "situasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BELA-H07",
+    "category": "TWK",
+    "topic_id": "TWK-BELA",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Komponen pertahanan negara terdiri atas komponen utama, komponen cadangan, dan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "komponen lokal"
+      },
+      {
+        "key": "B",
+        "text": "komponen swasta bersenjata"
+      },
+      {
+        "key": "C",
+        "text": "komponen eksternal"
+      },
+      {
+        "key": "D",
+        "text": "komponen sipil bersenjata"
+      },
+      {
+        "key": "E",
+        "text": "komponen pendukung"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Komponen utama, cadangan, dan pendukung.",
+      "detailed": "Komponen utama: TNI; komponen cadangan: sumber daya nasional yang dilatih; komponen pendukung: sumber daya nasional lain."
+    },
+    "tags": [
+      "pertahanan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H01",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Penulisan kalimat yang BENAR sesuai kaidah ejaan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dokumen itu disimpan didalam lemari arsip."
+      },
+      {
+        "key": "B",
+        "text": "Dokumen itu disimpan di-dalam lemari arsip."
+      },
+      {
+        "key": "C",
+        "text": "Dokumen itu di simpan di dalam lemari arsip."
+      },
+      {
+        "key": "D",
+        "text": "Dokumen itu di simpan didalam lemari arsip."
+      },
+      {
+        "key": "E",
+        "text": "Dokumen itu disimpan di dalam lemari arsip."
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Di- sebagai awalan menempel; di sebagai kata depan dipisah.",
+      "detailed": "1) 'disimpan' adalah kata kerja pasif (awalan di- menempel). 2) 'di dalam' adalah kata depan (dipisah)."
+    },
+    "tags": [
+      "ejaan",
+      "di-"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H02",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Penulisan huruf kapital yang tepat terdapat pada kalimat ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kami berkunjung ke Kota Palembang pada hari Senin."
+      },
+      {
+        "key": "B",
+        "text": "Kami berkunjung ke Kota Palembang pada hari SENIN."
+      },
+      {
+        "key": "C",
+        "text": "kami berkunjung ke Kota Palembang pada hari Senin."
+      },
+      {
+        "key": "D",
+        "text": "Kami Berkunjung ke Kota Palembang pada Hari Senin."
+      },
+      {
+        "key": "E",
+        "text": "Kami berkunjung ke kota palembang pada hari senin."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Nama geografi dan nama hari diawali huruf kapital.",
+      "detailed": "Huruf pertama kalimat, nama kota, dan nama hari ditulis kapital; kata biasa seperti 'berkunjung' dan 'hari' tidak."
+    },
+    "tags": [
+      "ejaan",
+      "huruf kapital"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H03",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Kata baku yang benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "resiko"
+      },
+      {
+        "key": "B",
+        "text": "rizico"
+      },
+      {
+        "key": "C",
+        "text": "risico"
+      },
+      {
+        "key": "D",
+        "text": "resikho"
+      },
+      {
+        "key": "E",
+        "text": "risiko"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Bentuk baku: risiko.",
+      "detailed": "Kata serapan baku: risiko, apotek, analisis, izin, silakan, nasihat, objek, kualitas, praktik, andal."
+    },
+    "tags": [
+      "kata baku"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H04",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Kalimat yang efektif adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hadirin semua para dimohon berdiri."
+      },
+      {
+        "key": "B",
+        "text": "Para hadirin dimohon berdiri."
+      },
+      {
+        "key": "C",
+        "text": "Dimohon kepada para hadirin-hadirin sekalian supaya berdiri."
+      },
+      {
+        "key": "D",
+        "text": "Para hadirin-hadirin dimohon berdiri."
+      },
+      {
+        "key": "E",
+        "text": "Para hadirin sekalian dimohon untuk berdiri semuanya."
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "'Para' sudah menyatakan jamak, jadi tidak ditambah pengulangan.",
+      "detailed": "1) Kalimat efektif hemat kata. 2) 'Para hadirin' sudah jamak; 'hadirin-hadirin' atau 'sekalian' berlebihan."
+    },
+    "tags": [
+      "kalimat efektif"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H05",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Penggunaan tanda baca yang tepat terdapat pada kalimat ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ia rajin, bekerja tetapi belum mendapat promosi."
+      },
+      {
+        "key": "B",
+        "text": "Ia rajin bekerja, tetapi belum mendapat promosi."
+      },
+      {
+        "key": "C",
+        "text": "Ia rajin bekerja; tetapi belum mendapat promosi."
+      },
+      {
+        "key": "D",
+        "text": "Ia rajin bekerja tetapi belum, mendapat promosi."
+      },
+      {
+        "key": "E",
+        "text": "Ia rajin bekerja tetapi, belum mendapat promosi."
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Koma ditaruh sebelum kata penghubung 'tetapi'.",
+      "detailed": "Kata penghubung antarkalimat setara seperti 'tetapi' didahului koma."
+    },
+    "tags": [
+      "tanda baca"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H06",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 2,
+    "difficulty": 1,
+    "stem": "Penulisan sapaan dalam surat dinas yang benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yth Kepala dinas pendidikan"
+      },
+      {
+        "key": "B",
+        "text": "Yth. Kepala Dinas Pendidikan"
+      },
+      {
+        "key": "C",
+        "text": "YTH. Kepala Dinas Pendidikan."
+      },
+      {
+        "key": "D",
+        "text": "Kepada Yth. Kepala dinas Pendidikan"
+      },
+      {
+        "key": "E",
+        "text": "Yth, Kepala Dinas Pendidikan"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Gunakan 'Yth.' dengan titik dan huruf kapital pada jabatan.",
+      "detailed": "'Yth.' adalah singkatan dari 'Yang terhormat'. Nama jabatan diawali huruf kapital."
+    },
+    "tags": [
+      "situasi resmi",
+      "surat dinas"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H07",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Bahasa Indonesia berkedudukan sebagai bahasa negara berdasarkan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembukaan UUD 1945 alinea kedua"
+      },
+      {
+        "key": "B",
+        "text": "Kongres Bahasa Indonesia I"
+      },
+      {
+        "key": "C",
+        "text": "Pasal 1 UUD 1945"
+      },
+      {
+        "key": "D",
+        "text": "Sumpah Pemuda 1928"
+      },
+      {
+        "key": "E",
+        "text": "Pasal 36 UUD 1945"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Pasal 36 UUD 1945: bahasa negara ialah bahasa Indonesia.",
+      "detailed": "Sumpah Pemuda 1928 menetapkan kedudukan sebagai bahasa persatuan (nasional); Pasal 36 UUD 1945 sebagai bahasa negara."
+    },
+    "tags": [
+      "kedudukan bahasa"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H08",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 2,
+    "difficulty": 1,
+    "stem": "Kalimat yang menggunakan kata depan dengan tepat adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Surat undangan itu dikirimkan ke Bapak Direktur."
+      },
+      {
+        "key": "B",
+        "text": "Surat undangan itu dikirimkan terhadap Bapak Direktur."
+      },
+      {
+        "key": "C",
+        "text": "Surat undangan itu dikirimkan pada Bapak Direktur."
+      },
+      {
+        "key": "D",
+        "text": "Surat undangan itu dikirimkan buat Bapak Direktur."
+      },
+      {
+        "key": "E",
+        "text": "Surat undangan itu dikirimkan kepada Bapak Direktur."
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "'Kepada' dipakai untuk orang.",
+      "detailed": "1) Kata depan 'kepada' menyatakan tujuan orang. 2) 'pada' untuk waktu atau tempat abstrak; 'ke' untuk tempat."
+    },
+    "tags": [
+      "situasi resmi",
+      "kata depan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H09",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Bacalah paragraf berikut.\n\nLiterasi digital tidak cukup dimaknai sebagai kemampuan mengoperasikan perangkat. Pengguna perlu mampu menilai kebenaran informasi, melindungi data pribadi, serta menyampaikan pendapat dengan santun di ruang daring. Tanpa kemampuan itu, kemudahan akses informasi justru dapat memperluas penyebaran kabar bohong.\n\nPernyataan yang sesuai dengan isi paragraf adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Literasi digital hanya berarti mahir mengoperasikan perangkat."
+      },
+      {
+        "key": "B",
+        "text": "Kemudahan akses informasi selalu mengurangi kabar bohong."
+      },
+      {
+        "key": "C",
+        "text": "Literasi digital mencakup menilai informasi, melindungi data, dan bersikap santun daring."
+      },
+      {
+        "key": "D",
+        "text": "Melindungi data pribadi bukan bagian literasi digital."
+      },
+      {
+        "key": "E",
+        "text": "Pendapat di ruang daring tidak perlu diatur kesantunannya."
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Teks memperluas makna literasi digital melampaui keterampilan teknis.",
+      "detailed": "1) Kalimat pertama menolak makna sempit. 2) Kalimat kedua menyebut tiga kemampuan. 3) Opsi lain bertentangan dengan teks."
+    },
+    "tags": [
+      "pemahaman bacaan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TWK-BHS-H10",
+    "category": "TWK",
+    "topic_id": "TWK-BHS",
+    "indicator": 3,
+    "difficulty": 3,
+    "stem": "Bacalah paragraf berikut.\n\nLiterasi digital tidak cukup dimaknai sebagai kemampuan mengoperasikan perangkat. Pengguna perlu mampu menilai kebenaran informasi, melindungi data pribadi, serta menyampaikan pendapat dengan santun di ruang daring. Tanpa kemampuan itu, kemudahan akses informasi justru dapat memperluas penyebaran kabar bohong.\n\nKalimat terakhir paragraf tersebut berfungsi sebagai ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "contoh kasus nyata"
+      },
+      {
+        "key": "B",
+        "text": "kutipan pendapat ahli"
+      },
+      {
+        "key": "C",
+        "text": "definisi istilah"
+      },
+      {
+        "key": "D",
+        "text": "ajakan untuk membeli perangkat"
+      },
+      {
+        "key": "E",
+        "text": "peringatan akibat jika kemampuan tersebut tidak dimiliki"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Kalimat terakhir memperingatkan akibat tanpa kemampuan itu.",
+      "detailed": "1) Kalimat 'Tanpa kemampuan itu...' menyatakan akibat. 2) Fungsi: peringatan atau konsekuensi."
+    },
+    "tags": [
+      "pemahaman bacaan",
+      "fungsi kalimat"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  }
+]

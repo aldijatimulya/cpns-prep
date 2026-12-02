@@ -1,0 +1,1163 @@
+[
+  {
+    "id": "TIU-VER-SILOGISME-G01",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Semua dokumen audit adalah bahan pemeriksaan.\n2. Semua laporan keuangan adalah dokumen audit.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua laporan keuangan adalah bahan pemeriksaan."
+      },
+      {
+        "key": "B",
+        "text": "Semua bahan pemeriksaan adalah laporan keuangan."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian bahan pemeriksaan bukan dokumen audit."
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada laporan keuangan yang merupakan bahan pemeriksaan."
+      },
+      {
+        "key": "E",
+        "text": "Semua dokumen audit adalah laporan keuangan."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Kesimpulan valid: Semua laporan keuangan adalah bahan pemeriksaan.",
+      "detailed": "1) Rantai 'semua': laporan keuangan termasuk dokumen audit, dan dokumen audit termasuk bahan pemeriksaan, jadi laporan keuangan termasuk bahan pemeriksaan. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G02",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Semua penerima penghargaan adalah ASN yang disiplin.\n2. Semua pegawai teladan adalah penerima penghargaan.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua penerima penghargaan adalah pegawai teladan."
+      },
+      {
+        "key": "B",
+        "text": "Semua pegawai teladan adalah ASN yang disiplin."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian ASN yang disiplin bukan penerima penghargaan."
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada pegawai teladan yang merupakan ASN yang disiplin."
+      },
+      {
+        "key": "E",
+        "text": "Semua ASN yang disiplin adalah pegawai teladan."
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Kesimpulan valid: Semua pegawai teladan adalah ASN yang disiplin.",
+      "detailed": "1) Rantai 'semua': pegawai teladan termasuk penerima penghargaan, dan penerima penghargaan termasuk ASN yang disiplin, jadi pegawai teladan termasuk ASN yang disiplin. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G03",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Tidak ada arsip negara yang merupakan berkas yang dilindungi.\n2. Semua dokumen rahasia adalah arsip negara.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian berkas yang dilindungi adalah arsip negara."
+      },
+      {
+        "key": "B",
+        "text": "Sebagian dokumen rahasia adalah berkas yang dilindungi."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada dokumen rahasia yang merupakan berkas yang dilindungi."
+      },
+      {
+        "key": "D",
+        "text": "Semua dokumen rahasia adalah berkas yang dilindungi."
+      },
+      {
+        "key": "E",
+        "text": "Semua berkas yang dilindungi adalah dokumen rahasia."
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Kesimpulan valid: Tidak ada dokumen rahasia yang merupakan berkas yang dilindungi.",
+      "detailed": "1) dokumen rahasia termasuk arsip negara, sedangkan arsip negara dan berkas yang dilindungi tidak beririsan, jadi dokumen rahasia dan berkas yang dilindungi tidak beririsan. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G04",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Tidak ada berkas yang dilindungi yang merupakan dokumen rahasia.\n2. Semua arsip negara adalah berkas yang dilindungi.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua dokumen rahasia adalah arsip negara."
+      },
+      {
+        "key": "B",
+        "text": "Sebagian dokumen rahasia adalah berkas yang dilindungi."
+      },
+      {
+        "key": "C",
+        "text": "Semua arsip negara adalah dokumen rahasia."
+      },
+      {
+        "key": "D",
+        "text": "Sebagian arsip negara adalah dokumen rahasia."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada arsip negara yang merupakan dokumen rahasia."
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Kesimpulan valid: Tidak ada arsip negara yang merupakan dokumen rahasia.",
+      "detailed": "1) arsip negara termasuk berkas yang dilindungi, sedangkan berkas yang dilindungi dan dokumen rahasia tidak beririsan, jadi arsip negara dan dokumen rahasia tidak beririsan. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G05",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Semua pegawai baru adalah peserta pelatihan.\n2. Sebagian petugas layanan adalah pegawai baru.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian pegawai baru bukan peserta pelatihan."
+      },
+      {
+        "key": "B",
+        "text": "Sebagian petugas layanan adalah peserta pelatihan."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada petugas layanan yang merupakan peserta pelatihan."
+      },
+      {
+        "key": "D",
+        "text": "Semua petugas layanan adalah peserta pelatihan."
+      },
+      {
+        "key": "E",
+        "text": "Semua peserta pelatihan adalah pegawai baru."
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Kesimpulan valid: Sebagian petugas layanan adalah peserta pelatihan.",
+      "detailed": "1) Sebagian petugas layanan adalah pegawai baru; semua pegawai baru adalah peserta pelatihan; jadi bagian petugas layanan itu adalah peserta pelatihan. Kesimpulan 'semua petugas layanan' tidak pasti. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G06",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Semua penerima penghargaan adalah pegawai teladan.\n2. Sebagian ASN yang disiplin adalah penerima penghargaan.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua pegawai teladan adalah penerima penghargaan."
+      },
+      {
+        "key": "B",
+        "text": "Sebagian penerima penghargaan bukan pegawai teladan."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian ASN yang disiplin adalah pegawai teladan."
+      },
+      {
+        "key": "D",
+        "text": "Semua ASN yang disiplin adalah pegawai teladan."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada ASN yang disiplin yang merupakan pegawai teladan."
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Kesimpulan valid: Sebagian ASN yang disiplin adalah pegawai teladan.",
+      "detailed": "1) Sebagian ASN yang disiplin adalah penerima penghargaan; semua penerima penghargaan adalah pegawai teladan; jadi bagian ASN yang disiplin itu adalah pegawai teladan. Kesimpulan 'semua ASN yang disiplin' tidak pasti. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G07",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Tidak ada pegawai teladan yang merupakan ASN yang disiplin.\n2. Sebagian penerima penghargaan adalah pegawai teladan.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian penerima penghargaan bukan ASN yang disiplin."
+      },
+      {
+        "key": "B",
+        "text": "Semua penerima penghargaan adalah ASN yang disiplin."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian penerima penghargaan adalah ASN yang disiplin."
+      },
+      {
+        "key": "D",
+        "text": "Semua penerima penghargaan bukan pegawai teladan."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada penerima penghargaan yang merupakan ASN yang disiplin."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Kesimpulan valid: Sebagian penerima penghargaan bukan ASN yang disiplin.",
+      "detailed": "1) Bagian penerima penghargaan yang berupa pegawai teladan tidak mungkin ASN yang disiplin, jadi sebagian penerima penghargaan bukan ASN yang disiplin. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G08",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Tidak ada bahan bacaan yang merupakan buku perpustakaan.\n2. Sebagian buku referensi adalah bahan bacaan.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua buku referensi bukan bahan bacaan."
+      },
+      {
+        "key": "B",
+        "text": "Sebagian buku referensi adalah buku perpustakaan."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian buku referensi bukan buku perpustakaan."
+      },
+      {
+        "key": "D",
+        "text": "Semua buku referensi adalah buku perpustakaan."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada buku referensi yang merupakan buku perpustakaan."
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Kesimpulan valid: Sebagian buku referensi bukan buku perpustakaan.",
+      "detailed": "1) Bagian buku referensi yang berupa bahan bacaan tidak mungkin buku perpustakaan, jadi sebagian buku referensi bukan buku perpustakaan. 2) Kesimpulan lain melampaui informasi premis atau kebalikannya."
+    },
+    "tags": [
+      "silogisme",
+      "kategorik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G09",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Semua mahasiswa adalah orang yang menuntut ilmu.\n2. Semua pelajar adalah orang yang menuntut ilmu.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada pelajar yang merupakan mahasiswa."
+      },
+      {
+        "key": "C",
+        "text": "Semua mahasiswa adalah pelajar."
+      },
+      {
+        "key": "D",
+        "text": "Semua pelajar adalah mahasiswa."
+      },
+      {
+        "key": "E",
+        "text": "Sebagian pelajar adalah mahasiswa."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Kedua premis tidak menghubungkan kedua kelompok; tidak ada kesimpulan yang pasti.",
+      "detailed": "1) Kedua kelompok sama-sama termasuk orang yang menuntut ilmu, tetapi hubungan pelajar dan mahasiswa tidak ditentukan; semua kesimpulan lain belum pasti. 2) Bentuk 'semua A adalah C' dan 'semua B adalah C' tidak menghasilkan hubungan A dengan B. 3) Maka tidak ada kesimpulan yang pasti benar."
+    },
+    "tags": [
+      "silogisme",
+      "tidak valid"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G10",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Semua barang milik negara adalah mobil operasional.\n2. Semua kendaraan dinas adalah mobil operasional.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian kendaraan dinas adalah barang milik negara."
+      },
+      {
+        "key": "B",
+        "text": "Semua kendaraan dinas adalah barang milik negara."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "key": "D",
+        "text": "Semua barang milik negara adalah kendaraan dinas."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada kendaraan dinas yang merupakan barang milik negara."
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Kedua premis tidak menghubungkan kedua kelompok; tidak ada kesimpulan yang pasti.",
+      "detailed": "1) Kedua kelompok sama-sama termasuk mobil operasional, tetapi hubungan kendaraan dinas dan barang milik negara tidak ditentukan; semua kesimpulan lain belum pasti. 2) Bentuk 'semua A adalah C' dan 'semua B adalah C' tidak menghasilkan hubungan A dengan B. 3) Maka tidak ada kesimpulan yang pasti benar."
+    },
+    "tags": [
+      "silogisme",
+      "tidak valid"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G11",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Perhatikan premis-premis berikut.\n\n1. Semua peserta pelatihan adalah petugas layanan.\n2. Semua pegawai baru adalah petugas layanan.\n\nKesimpulan yang PASTI BENAR adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "key": "B",
+        "text": "Sebagian pegawai baru adalah peserta pelatihan."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada pegawai baru yang merupakan peserta pelatihan."
+      },
+      {
+        "key": "D",
+        "text": "Semua pegawai baru adalah peserta pelatihan."
+      },
+      {
+        "key": "E",
+        "text": "Semua peserta pelatihan adalah pegawai baru."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Kedua premis tidak menghubungkan kedua kelompok; tidak ada kesimpulan yang pasti.",
+      "detailed": "1) Kedua kelompok sama-sama termasuk petugas layanan, tetapi hubungan pegawai baru dan peserta pelatihan tidak ditentukan; semua kesimpulan lain belum pasti. 2) Bentuk 'semua A adalah C' dan 'semua B adalah C' tidak menghasilkan hubungan A dengan B. 3) Maka tidak ada kesimpulan yang pasti benar."
+    },
+    "tags": [
+      "silogisme",
+      "tidak valid"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G12",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Premis 1: Jika pegawai terlambat, maka absen dipotong.\nPremis 2: Pegawai terlambat.\n\nKesimpulan yang pasti benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak terjadi absen dipotong."
+      },
+      {
+        "key": "B",
+        "text": "Absen dipotong."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "key": "D",
+        "text": "Tidak terjadi pegawai terlambat."
+      },
+      {
+        "key": "E",
+        "text": "Jika absen dipotong, maka pegawai terlambat."
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Modus ponens: p benar, maka q benar.",
+      "detailed": "1) Premis 1: p → q. 2) Premis 2: p terjadi. 3) Maka q pasti: absen dipotong."
+    },
+    "tags": [
+      "silogisme",
+      "hipotetik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G13",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Premis 1: Jika pegawai terlambat, maka absen dipotong.\nPremis 2: Tidak terjadi absen dipotong.\n\nKesimpulan yang pasti benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak terjadi pegawai terlambat."
+      },
+      {
+        "key": "B",
+        "text": "Absen dipotong."
+      },
+      {
+        "key": "C",
+        "text": "Pegawai terlambat."
+      },
+      {
+        "key": "D",
+        "text": "Jika tidak terjadi pegawai terlambat, maka tidak terjadi absen dipotong."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Modus tollens: q tidak terjadi, maka p tidak terjadi.",
+      "detailed": "1) p → q. 2) q tidak terjadi. 3) Jika p terjadi, q harus terjadi; karena q tidak terjadi, p pasti tidak terjadi."
+    },
+    "tags": [
+      "silogisme",
+      "hipotetik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G14",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Premis 1: Jika pegawai terlambat, maka absen dipotong.\nPremis 2: Pegawai terlambat.\n\nKesimpulan yang pasti benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Absen dipotong."
+      },
+      {
+        "key": "B",
+        "text": "Jika absen dipotong, maka pegawai terlambat."
+      },
+      {
+        "key": "C",
+        "text": "Tidak terjadi absen dipotong."
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "key": "E",
+        "text": "Tidak terjadi pegawai terlambat."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Modus ponens: p benar, maka q benar.",
+      "detailed": "1) Premis 1: p → q. 2) Premis 2: p terjadi. 3) Maka q pasti: absen dipotong."
+    },
+    "tags": [
+      "silogisme",
+      "hipotetik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G15",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Premis 1: Jika pegawai terlambat, maka absen dipotong.\nPremis 2: Tidak terjadi absen dipotong.\n\nKesimpulan yang pasti benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak terjadi pegawai terlambat."
+      },
+      {
+        "key": "B",
+        "text": "Jika tidak terjadi pegawai terlambat, maka tidak terjadi absen dipotong."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "key": "D",
+        "text": "Absen dipotong."
+      },
+      {
+        "key": "E",
+        "text": "Pegawai terlambat."
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Modus tollens: q tidak terjadi, maka p tidak terjadi.",
+      "detailed": "1) p → q. 2) q tidak terjadi. 3) Jika p terjadi, q harus terjadi; karena q tidak terjadi, p pasti tidak terjadi."
+    },
+    "tags": [
+      "silogisme",
+      "hipotetik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G16",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Premis 1: Jika tombol darurat ditekan, maka alarm berbunyi.\nPremis 2: Tidak terjadi tombol darurat ditekan.\n\nKesimpulan yang pasti benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak terjadi alarm berbunyi."
+      },
+      {
+        "key": "B",
+        "text": "Alarm berbunyi."
+      },
+      {
+        "key": "C",
+        "text": "Jika alarm berbunyi, maka tombol darurat ditekan."
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "key": "E",
+        "text": "Tombol darurat ditekan."
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Menyangkal anteseden tidak menghasilkan kesimpulan pasti.",
+      "detailed": "1) p → q tidak berarti q hanya terjadi bila p terjadi. 2) Tanpa p, q bisa tetap terjadi karena sebab lain. 3) Maka tidak ada kesimpulan yang pasti."
+    },
+    "tags": [
+      "silogisme",
+      "hipotetik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-SILOGISME-G17",
+    "category": "TIU",
+    "topic_id": "TIU-VER-SILOGISME",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Premis 1: Jika nilai ujian tinggi, maka peserta lolos seleksi.\nPremis 2: Peserta lolos seleksi.\n\nKesimpulan yang pasti benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika peserta lolos seleksi, maka nilai ujian tinggi."
+      },
+      {
+        "key": "B",
+        "text": "Tidak terjadi nilai ujian tinggi."
+      },
+      {
+        "key": "C",
+        "text": "Nilai ujian tinggi."
+      },
+      {
+        "key": "D",
+        "text": "Tidak terjadi peserta lolos seleksi."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada kesimpulan yang pasti benar."
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Menegaskan konsekuen tidak menghasilkan kesimpulan pasti.",
+      "detailed": "1) q bisa terjadi karena sebab lain selain p. 2) Maka p belum tentu terjadi. 3) Tidak ada kesimpulan yang pasti."
+    },
+    "tags": [
+      "silogisme",
+      "hipotetik"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G01",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Citra duduk di kursi 2; (2) Budi dan Dewi duduk bersebelahan; (3) Citra dan Eko tidak duduk bersebelahan; (4) Citra dan Dewi duduk bersebelahan. Siapa yang duduk di kursi 1?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Budi"
+      },
+      {
+        "key": "B",
+        "text": "Eko"
+      },
+      {
+        "key": "C",
+        "text": "Citra"
+      },
+      {
+        "key": "D",
+        "text": "Andi"
+      },
+      {
+        "key": "E",
+        "text": "Dewi"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Andi, Citra, Dewi, Budi, Eko.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Andi, Citra, Dewi, Budi, Eko. Jadi kursi 1 ditempati Andi."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G02",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Andi dan Citra tidak duduk bersebelahan; (2) Budi duduk di kursi 1; (3) Budi dan Citra tidak duduk bersebelahan; (4) Eko duduk di sebelah kiri Andi (tidak harus bersebelahan); (5) Andi dan Dewi tidak duduk bersebelahan. Siapa yang duduk di kursi 4?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Citra"
+      },
+      {
+        "key": "B",
+        "text": "Eko"
+      },
+      {
+        "key": "C",
+        "text": "Dewi"
+      },
+      {
+        "key": "D",
+        "text": "Andi"
+      },
+      {
+        "key": "E",
+        "text": "Budi"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Budi, Dewi, Citra, Eko, Andi.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Budi, Dewi, Citra, Eko, Andi. Jadi kursi 4 ditempati Eko."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G03",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Citra duduk tepat di sebelah kanan Andi; (2) Dewi duduk tepat di sebelah kanan Citra; (3) Andi duduk di sebelah kiri Budi (tidak harus bersebelahan); (4) Eko duduk tepat di sebelah kanan Budi. Siapa yang duduk di kursi 5?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dewi"
+      },
+      {
+        "key": "B",
+        "text": "Eko"
+      },
+      {
+        "key": "C",
+        "text": "Andi"
+      },
+      {
+        "key": "D",
+        "text": "Citra"
+      },
+      {
+        "key": "E",
+        "text": "Budi"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Andi, Citra, Dewi, Budi, Eko.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Andi, Citra, Dewi, Budi, Eko. Jadi kursi 5 ditempati Eko."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G04",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Budi duduk tepat di sebelah kanan Eko; (2) Citra duduk di sebelah kiri Budi (tidak harus bersebelahan); (3) Eko duduk di kursi 2; (4) Dewi duduk di sebelah kiri Andi (tidak harus bersebelahan). Siapa yang duduk di kursi 4?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eko"
+      },
+      {
+        "key": "B",
+        "text": "Dewi"
+      },
+      {
+        "key": "C",
+        "text": "Andi"
+      },
+      {
+        "key": "D",
+        "text": "Citra"
+      },
+      {
+        "key": "E",
+        "text": "Budi"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Citra, Eko, Budi, Dewi, Andi.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Citra, Eko, Budi, Dewi, Andi. Jadi kursi 4 ditempati Dewi."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G05",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Eko duduk di kursi 5; (2) Citra dan Eko tidak duduk bersebelahan; (3) Andi duduk di sebelah kiri Dewi (tidak harus bersebelahan); (4) Andi dan Citra tidak duduk bersebelahan; (5) Citra dan Dewi duduk bersebelahan; (6) Andi dan Budi duduk bersebelahan. Siapa yang duduk di kursi 3?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Citra"
+      },
+      {
+        "key": "B",
+        "text": "Budi"
+      },
+      {
+        "key": "C",
+        "text": "Andi"
+      },
+      {
+        "key": "D",
+        "text": "Eko"
+      },
+      {
+        "key": "E",
+        "text": "Dewi"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Andi, Budi, Citra, Dewi, Eko.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Andi, Budi, Citra, Dewi, Eko. Jadi kursi 3 ditempati Citra."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G06",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "6 orang (Andi, Budi, Citra, Dewi, Eko, Fajar) duduk berderet pada kursi bernomor 1 sampai 6 dari kiri ke kanan. Syaratnya: (1) Citra duduk di kursi 2; (2) Citra duduk di sebelah kiri Budi (tidak harus bersebelahan); (3) Fajar duduk di sebelah kiri Eko (tidak harus bersebelahan); (4) Budi dan Eko tidak duduk bersebelahan; (5) Andi duduk di sebelah kiri Fajar (tidak harus bersebelahan); (6) Andi dan Fajar duduk bersebelahan. Siapa yang duduk di kursi 5?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fajar"
+      },
+      {
+        "key": "B",
+        "text": "Andi"
+      },
+      {
+        "key": "C",
+        "text": "Eko"
+      },
+      {
+        "key": "D",
+        "text": "Dewi"
+      },
+      {
+        "key": "E",
+        "text": "Budi"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Dewi, Citra, Budi, Andi, Fajar, Eko.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Dewi, Citra, Budi, Andi, Fajar, Eko. Jadi kursi 5 ditempati Fajar."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G07",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "6 orang (Andi, Budi, Citra, Dewi, Eko, Fajar) duduk berderet pada kursi bernomor 1 sampai 6 dari kiri ke kanan. Syaratnya: (1) Eko duduk di sebelah kiri Budi (tidak harus bersebelahan); (2) Budi duduk di sebelah kiri Citra (tidak harus bersebelahan); (3) Citra dan Dewi tidak duduk bersebelahan; (4) Fajar duduk di kursi 1; (5) Citra duduk di sebelah kiri Dewi (tidak harus bersebelahan). Siapa yang duduk di kursi 2?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Andi"
+      },
+      {
+        "key": "B",
+        "text": "Fajar"
+      },
+      {
+        "key": "C",
+        "text": "Citra"
+      },
+      {
+        "key": "D",
+        "text": "Dewi"
+      },
+      {
+        "key": "E",
+        "text": "Eko"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Fajar, Eko, Budi, Citra, Andi, Dewi.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Fajar, Eko, Budi, Citra, Andi, Dewi. Jadi kursi 2 ditempati Eko."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G08",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Citra duduk tepat di sebelah kanan Dewi; (2) Citra duduk di kursi 5; (3) Dewi dan Eko duduk bersebelahan; (4) Andi dan Eko duduk bersebelahan. Siapa yang duduk di kursi 2?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eko"
+      },
+      {
+        "key": "B",
+        "text": "Citra"
+      },
+      {
+        "key": "C",
+        "text": "Budi"
+      },
+      {
+        "key": "D",
+        "text": "Andi"
+      },
+      {
+        "key": "E",
+        "text": "Dewi"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Budi, Andi, Eko, Dewi, Citra.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Budi, Andi, Eko, Dewi, Citra. Jadi kursi 2 ditempati Andi."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G09",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Budi dan Citra duduk bersebelahan; (2) Andi dan Dewi tidak duduk bersebelahan; (3) Budi duduk tepat di sebelah kanan Andi; (4) Dewi duduk di sebelah kiri Andi (tidak harus bersebelahan). Siapa yang duduk di kursi 5?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Citra"
+      },
+      {
+        "key": "B",
+        "text": "Andi"
+      },
+      {
+        "key": "C",
+        "text": "Dewi"
+      },
+      {
+        "key": "D",
+        "text": "Budi"
+      },
+      {
+        "key": "E",
+        "text": "Eko"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Dewi, Eko, Andi, Budi, Citra.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Dewi, Eko, Andi, Budi, Citra. Jadi kursi 5 ditempati Citra."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-VER-ANALITIS-G10",
+    "category": "TIU",
+    "topic_id": "TIU-VER-ANALITIS",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "5 orang (Andi, Budi, Citra, Dewi, Eko) duduk berderet pada kursi bernomor 1 sampai 5 dari kiri ke kanan. Syaratnya: (1) Citra dan Dewi duduk bersebelahan; (2) Dewi duduk di sebelah kiri Citra (tidak harus bersebelahan); (3) Andi dan Eko tidak duduk bersebelahan; (4) Andi dan Dewi tidak duduk bersebelahan; (5) Budi duduk di kursi 1. Siapa yang duduk di kursi 4?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Andi"
+      },
+      {
+        "key": "B",
+        "text": "Dewi"
+      },
+      {
+        "key": "C",
+        "text": "Citra"
+      },
+      {
+        "key": "D",
+        "text": "Budi"
+      },
+      {
+        "key": "E",
+        "text": "Eko"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Susunan satu-satunya dari kiri ke kanan: Budi, Eko, Dewi, Citra, Andi.",
+      "detailed": "1) Gunakan syarat pasti (kursi tetap) lebih dulu. 2) Lanjutkan dengan syarat bersebelahan dan urutan untuk menyempitkan kemungkinan. 3) Hanya satu susunan yang memenuhi semua syarat: Budi, Eko, Dewi, Citra, Andi. Jadi kursi 4 ditempati Citra."
+    },
+    "tags": [
+      "syarat dan batasan",
+      "posisi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  }
+]

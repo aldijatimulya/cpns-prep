@@ -1,0 +1,2112 @@
+[
+  {
+    "id": "TIU-NUM-BERHITUNG-G01",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Hasil dari $(40 + 28) \\times 9 - 34$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "587"
+      },
+      {
+        "key": "B",
+        "text": "354"
+      },
+      {
+        "key": "C",
+        "text": "578"
+      },
+      {
+        "key": "D",
+        "text": "258"
+      },
+      {
+        "key": "E",
+        "text": "646"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "$(40+28) \\times 9 - 34 = 578$.",
+      "detailed": "1) Kerjakan tanda kurung dulu: $40+28=68$. 2) Kalikan dengan 9: $612$. 3) Kurangi 34: $578$. Jangan mengalikan sebelum menjumlahkan isi kurung."
+    },
+    "tags": [
+      "bilangan bulat",
+      "urutan operasi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G02",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Hasil dari $(23 + 25) \\times 3 - 24$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "70"
+      },
+      {
+        "key": "B",
+        "text": "168"
+      },
+      {
+        "key": "C",
+        "text": "123"
+      },
+      {
+        "key": "D",
+        "text": "120"
+      },
+      {
+        "key": "E",
+        "text": "74"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "$(23+25) \\times 3 - 24 = 120$.",
+      "detailed": "1) Kerjakan tanda kurung dulu: $23+25=48$. 2) Kalikan dengan 3: $144$. 3) Kurangi 24: $120$. Jangan mengalikan sebelum menjumlahkan isi kurung."
+    },
+    "tags": [
+      "bilangan bulat",
+      "urutan operasi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G03",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Hasil dari $(37 + 16) \\times 6 - 5$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "128"
+      },
+      {
+        "key": "B",
+        "text": "53"
+      },
+      {
+        "key": "C",
+        "text": "323"
+      },
+      {
+        "key": "D",
+        "text": "313"
+      },
+      {
+        "key": "E",
+        "text": "233"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "$(37+16) \\times 6 - 5 = 313$.",
+      "detailed": "1) Kerjakan tanda kurung dulu: $37+16=53$. 2) Kalikan dengan 6: $318$. 3) Kurangi 5: $313$. Jangan mengalikan sebelum menjumlahkan isi kurung."
+    },
+    "tags": [
+      "bilangan bulat",
+      "urutan operasi"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G04",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Hasil dari $\\frac{5}{3} + \\frac{1}{4}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{23}{12}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{6}{7}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{12}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{17}{12}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Samakan penyebut: hasilnya $\\frac{23}{12}$.",
+      "detailed": "1) KPK 3 dan 4 adalah 12. 2) Samakan penyebut lalu jumlahkan pembilang. 3) Sederhanakan: $\\frac{23}{12}$. Kesalahan umum: menjumlahkan pembilang dan penyebut sekaligus."
+    },
+    "tags": [
+      "pecahan"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G05",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Hasil dari $\\frac{11}{6} + \\frac{3}{4}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{7}{5}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{21}{8}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{11}{8}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{31}{12}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{13}{12}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Samakan penyebut: hasilnya $\\frac{31}{12}$.",
+      "detailed": "1) KPK 6 dan 4 adalah 12. 2) Samakan penyebut lalu jumlahkan pembilang. 3) Sederhanakan: $\\frac{31}{12}$. Kesalahan umum: menjumlahkan pembilang dan penyebut sekaligus."
+    },
+    "tags": [
+      "pecahan"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G06",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Hasil dari $\\frac{7}{4} + \\frac{4}{5}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{11}{9}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{19}{20}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{51}{20}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{7}{5}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{13}{5}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Samakan penyebut: hasilnya $\\frac{51}{20}$.",
+      "detailed": "1) KPK 4 dan 5 adalah 20. 2) Samakan penyebut lalu jumlahkan pembilang. 3) Sederhanakan: $\\frac{51}{20}$. Kesalahan umum: menjumlahkan pembilang dan penyebut sekaligus."
+    },
+    "tags": [
+      "pecahan"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G07",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Hasil dari $\\frac{3}{2} + \\frac{1}{3}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{7}{6}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{11}{6}$"
+      },
+      {
+        "key": "D",
+        "text": "$2$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{4}{5}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Samakan penyebut: hasilnya $\\frac{11}{6}$.",
+      "detailed": "1) KPK 2 dan 3 adalah 6. 2) Samakan penyebut lalu jumlahkan pembilang. 3) Sederhanakan: $\\frac{11}{6}$. Kesalahan umum: menjumlahkan pembilang dan penyebut sekaligus."
+    },
+    "tags": [
+      "pecahan"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G08",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Hasil dari $3{,}2 \\times 1{,}5 + 0{,}6$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "$5{,}9$"
+      },
+      {
+        "key": "B",
+        "text": "$4{,}2$"
+      },
+      {
+        "key": "C",
+        "text": "$4{,}1$"
+      },
+      {
+        "key": "D",
+        "text": "$6{,}72$"
+      },
+      {
+        "key": "E",
+        "text": "$5{,}4$"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "$3{,}2 \\times 1{,}5 = 4{,}8$, ditambah 0{,}6 menjadi 5{,}4.",
+      "detailed": "1) Kalikan dulu: 3.2 × 1.5 = 4.8. 2) Tambahkan 0.6: 5.4. Perkalian didahulukan sebelum penjumlahan."
+    },
+    "tags": [
+      "desimal"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G09",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Hasil dari $0{,}4 \\times 1{,}2 + 2{,}5$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3{,}48$"
+      },
+      {
+        "key": "B",
+        "text": "$-2{,}02$"
+      },
+      {
+        "key": "C",
+        "text": "$1{,}48$"
+      },
+      {
+        "key": "D",
+        "text": "$2{,}98$"
+      },
+      {
+        "key": "E",
+        "text": "$3{,}4$"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "$0{,}4 \\times 1{,}2 = 0{,}48$, ditambah 2{,}5 menjadi 2{,}98.",
+      "detailed": "1) Kalikan dulu: 0.4 × 1.2 = 0.48. 2) Tambahkan 2.5: 2.98. Perkalian didahulukan sebelum penjumlahan."
+    },
+    "tags": [
+      "desimal"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G10",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "25% dari 240 adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "600"
+      },
+      {
+        "key": "B",
+        "text": "180"
+      },
+      {
+        "key": "C",
+        "text": "300"
+      },
+      {
+        "key": "D",
+        "text": "9"
+      },
+      {
+        "key": "E",
+        "text": "60"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "25% × 240 = 60.",
+      "detailed": "1) 25% = 25/100. 2) 25/100 × 240 = 60."
+    },
+    "tags": [
+      "persen"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G11",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "60% dari 160 adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "960"
+      },
+      {
+        "key": "B",
+        "text": "96"
+      },
+      {
+        "key": "C",
+        "text": "256"
+      },
+      {
+        "key": "D",
+        "text": "64"
+      },
+      {
+        "key": "E",
+        "text": "2"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "60% × 160 = 96.",
+      "detailed": "1) 60% = 60/100. 2) 60/100 × 160 = 96."
+    },
+    "tags": [
+      "persen"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G12",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Harga sebuah barang Rp400.000. Harga itu dinaikkan 20%, lalu diturunkan 25% dari harga setelah naik. Harga akhir barang adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp300.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp400.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp380.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp360.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp480.000"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Harga akhir Rp360.000.",
+      "detailed": "1) Setelah naik 20%: Rp480.000. 2) Turun 25% dari harga itu: harga × 75/100 = Rp360.000. Kenaikan dan penurunan persen tidak saling menghapus karena dasarnya berbeda."
+    },
+    "tags": [
+      "persen",
+      "kenaikan berturut-turut"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G13",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Harga sebuah barang Rp400.000. Harga itu dinaikkan 10%, lalu diturunkan 20% dari harga setelah naik. Harga akhir barang adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp360.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp440.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp352.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp400.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp320.000"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Harga akhir Rp352.000.",
+      "detailed": "1) Setelah naik 10%: Rp440.000. 2) Turun 20% dari harga itu: harga × 80/100 = Rp352.000. Kenaikan dan penurunan persen tidak saling menghapus karena dasarnya berbeda."
+    },
+    "tags": [
+      "persen",
+      "kenaikan berturut-turut"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G14",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Sebuah toko memberi diskon 10% dan diskon tambahan 20% atas harga setelah diskon pertama. Diskon total yang diperoleh pembeli adalah ...%",
+    "options": [
+      {
+        "key": "A",
+        "text": "30%"
+      },
+      {
+        "key": "B",
+        "text": "10%"
+      },
+      {
+        "key": "C",
+        "text": "2%"
+      },
+      {
+        "key": "D",
+        "text": "28%"
+      },
+      {
+        "key": "E",
+        "text": "33%"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Diskon total 28%.",
+      "detailed": "1) Harga akhir = 90% × 80% = 72.0% dari harga awal. 2) Diskon total = 100% − 72.0% = 28%. Diskon bertingkat bukan 10% + 20%."
+    },
+    "tags": [
+      "persen",
+      "diskon bertingkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G15",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Sebuah toko memberi diskon 10% dan diskon tambahan 20% atas harga setelah diskon pertama. Diskon total yang diperoleh pembeli adalah ...%",
+    "options": [
+      {
+        "key": "A",
+        "text": "2%"
+      },
+      {
+        "key": "B",
+        "text": "30%"
+      },
+      {
+        "key": "C",
+        "text": "33%"
+      },
+      {
+        "key": "D",
+        "text": "28%"
+      },
+      {
+        "key": "E",
+        "text": "10%"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Diskon total 28%.",
+      "detailed": "1) Harga akhir = 90% × 80% = 72.0% dari harga awal. 2) Diskon total = 100% − 72.0% = 28%. Diskon bertingkat bukan 10% + 20%."
+    },
+    "tags": [
+      "persen",
+      "diskon bertingkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G16",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Uang Rp1.440.000 dibagikan kepada tiga orang dengan perbandingan $3:4:5$. Bagian orang kedua adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp360.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp600.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp490.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp470.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp480.000"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Bagian kedua = 4/12 × Rp1.440.000 = Rp480.000.",
+      "detailed": "1) Jumlah bagian: 3+4+5 = 12. 2) Satu bagian = Rp1.440.000 ÷ 12 = Rp120.000. 3) Bagian kedua = 4 × Rp120.000 = Rp480.000."
+    },
+    "tags": [
+      "perbandingan"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G17",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Uang Rp240.000 dibagikan kepada tiga orang dengan perbandingan $1:2:3$. Bagian orang kedua adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp80.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp81.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp40.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp120.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp79.000"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Bagian kedua = 2/6 × Rp240.000 = Rp80.000.",
+      "detailed": "1) Jumlah bagian: 1+2+3 = 6. 2) Satu bagian = Rp240.000 ÷ 6 = Rp40.000. 3) Bagian kedua = 2 × Rp40.000 = Rp80.000."
+    },
+    "tags": [
+      "perbandingan"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G18",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Uang Rp720.000 dibagikan kepada tiga orang dengan perbandingan $1:2:3$. Bagian orang kedua adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp360.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp240.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp250.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp120.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp230.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Bagian kedua = 2/6 × Rp720.000 = Rp240.000.",
+      "detailed": "1) Jumlah bagian: 1+2+3 = 6. 2) Satu bagian = Rp720.000 ÷ 6 = Rp120.000. 3) Bagian kedua = 2 × Rp120.000 = Rp240.000."
+    },
+    "tags": [
+      "perbandingan"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G19",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Pada peta berskala 1 : 500.000, jarak dua kota adalah 4 cm. Jarak sebenarnya kedua kota adalah ... km",
+    "options": [
+      {
+        "key": "A",
+        "text": "2000"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "20000"
+      },
+      {
+        "key": "D",
+        "text": "200"
+      },
+      {
+        "key": "E",
+        "text": "2"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Jarak sebenarnya 20 km.",
+      "detailed": "1) Jarak sebenarnya = jarak peta × penyebut skala = 4 × 500.000 cm = 2.000.000 cm. 2) 100.000 cm = 1 km. jadi 20 km."
+    },
+    "tags": [
+      "skala"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G20",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Pada peta berskala 1 : 500.000, jarak dua kota adalah 4 cm. Jarak sebenarnya kedua kota adalah ... km",
+    "options": [
+      {
+        "key": "A",
+        "text": "20"
+      },
+      {
+        "key": "B",
+        "text": "2000"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "20000"
+      },
+      {
+        "key": "E",
+        "text": "200"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Jarak sebenarnya 20 km.",
+      "detailed": "1) Jarak sebenarnya = jarak peta × penyebut skala = 4 × 500.000 cm = 2.000.000 cm. 2) 100.000 cm = 1 km. jadi 20 km."
+    },
+    "tags": [
+      "skala"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G21",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 3,
+    "difficulty": 1,
+    "stem": "Nilai dari $\\sqrt{64 + 225}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "289"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "23"
+      },
+      {
+        "key": "D",
+        "text": "17"
+      },
+      {
+        "key": "E",
+        "text": "16"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "$\\sqrt{289} = 17$.",
+      "detailed": "1) Jumlahkan dulu isi akar: 64+225=289. 2) Akar dari 289 adalah 17. $\\sqrt{a^2+b^2}$ tidak sama dengan $a+b$."
+    },
+    "tags": [
+      "akar"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G22",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 3,
+    "difficulty": 1,
+    "stem": "Nilai dari $\\sqrt{9 + 16}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "7"
+      },
+      {
+        "key": "C",
+        "text": "25"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "$\\sqrt{25} = 5$.",
+      "detailed": "1) Jumlahkan dulu isi akar: 9+16=25. 2) Akar dari 25 adalah 5. $\\sqrt{a^2+b^2}$ tidak sama dengan $a+b$."
+    },
+    "tags": [
+      "akar"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G23",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 3,
+    "difficulty": 1,
+    "stem": "Nilai dari $\\sqrt{25 + 144}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "13"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "17"
+      },
+      {
+        "key": "D",
+        "text": "169"
+      },
+      {
+        "key": "E",
+        "text": "14"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "$\\sqrt{169} = 13$.",
+      "detailed": "1) Jumlahkan dulu isi akar: 25+144=169. 2) Akar dari 169 adalah 13. $\\sqrt{a^2+b^2}$ tidak sama dengan $a+b$."
+    },
+    "tags": [
+      "akar"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G24",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Nilai dari $\\frac{2^4 \\times 2^4}{2^2}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1024"
+      },
+      {
+        "key": "B",
+        "text": "64"
+      },
+      {
+        "key": "C",
+        "text": "128"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      },
+      {
+        "key": "E",
+        "text": "16384"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "$2^{4+4-2} = 2^{6} = 64$.",
+      "detailed": "1) Perkalian pangkat sebasis: tambahkan pangkat (4+4=8). 2) Pembagian: kurangkan pangkat (8−2=6). 3) $2^{6} = 64$."
+    },
+    "tags": [
+      "pangkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G25",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Nilai dari $\\frac{2^4 \\times 2^4}{2^3}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "85"
+      },
+      {
+        "key": "B",
+        "text": "2048"
+      },
+      {
+        "key": "C",
+        "text": "8192"
+      },
+      {
+        "key": "D",
+        "text": "64"
+      },
+      {
+        "key": "E",
+        "text": "32"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "$2^{4+4-3} = 2^{5} = 32$.",
+      "detailed": "1) Perkalian pangkat sebasis: tambahkan pangkat (4+4=8). 2) Pembagian: kurangkan pangkat (8−3=5). 3) $2^{5} = 32$."
+    },
+    "tags": [
+      "pangkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-BERHITUNG-G26",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-BERHITUNG",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Nilai dari $\\frac{2^5 \\times 2^4}{2^2}$ adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "64"
+      },
+      {
+        "key": "B",
+        "text": "2048"
+      },
+      {
+        "key": "C",
+        "text": "256"
+      },
+      {
+        "key": "D",
+        "text": "262144"
+      },
+      {
+        "key": "E",
+        "text": "128"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "$2^{5+4-2} = 2^{7} = 128$.",
+      "detailed": "1) Perkalian pangkat sebasis: tambahkan pangkat (5+4=9). 2) Pembagian: kurangkan pangkat (9−2=7). 3) $2^{7} = 128$."
+    },
+    "tags": [
+      "pangkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G01",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n14, 19, 24, 29, 34, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "40"
+      },
+      {
+        "key": "B",
+        "text": "44"
+      },
+      {
+        "key": "C",
+        "text": "34"
+      },
+      {
+        "key": "D",
+        "text": "49"
+      },
+      {
+        "key": "E",
+        "text": "39"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Beda tetap 5; suku berikutnya 39.",
+      "detailed": "1) Selisih antarsuku selalu 5. 2) Suku berikutnya = 34 + 5 = 39."
+    },
+    "tags": [
+      "aritmetika"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G02",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n8, 14, 20, 26, 32, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "44"
+      },
+      {
+        "key": "B",
+        "text": "39"
+      },
+      {
+        "key": "C",
+        "text": "38"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      },
+      {
+        "key": "E",
+        "text": "50"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Beda tetap 6; suku berikutnya 38.",
+      "detailed": "1) Selisih antarsuku selalu 6. 2) Suku berikutnya = 32 + 6 = 38."
+    },
+    "tags": [
+      "aritmetika"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G03",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n6, 12, 18, 24, 30, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "48"
+      },
+      {
+        "key": "B",
+        "text": "37"
+      },
+      {
+        "key": "C",
+        "text": "30"
+      },
+      {
+        "key": "D",
+        "text": "42"
+      },
+      {
+        "key": "E",
+        "text": "36"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Beda tetap 6; suku berikutnya 36.",
+      "detailed": "1) Selisih antarsuku selalu 6. 2) Suku berikutnya = 30 + 6 = 36."
+    },
+    "tags": [
+      "aritmetika"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G04",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n1, 2, 4, 8, 16, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "18"
+      },
+      {
+        "key": "B",
+        "text": "64"
+      },
+      {
+        "key": "C",
+        "text": "33"
+      },
+      {
+        "key": "D",
+        "text": "30"
+      },
+      {
+        "key": "E",
+        "text": "32"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Rasio tetap 2; suku berikutnya 32.",
+      "detailed": "1) Tiap suku = suku sebelumnya × 2. 2) 16 × 2 = 32."
+    },
+    "tags": [
+      "geometri"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G05",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n4, 12, 36, 108, 324, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "327"
+      },
+      {
+        "key": "B",
+        "text": "969"
+      },
+      {
+        "key": "C",
+        "text": "2916"
+      },
+      {
+        "key": "D",
+        "text": "976"
+      },
+      {
+        "key": "E",
+        "text": "972"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Rasio tetap 3; suku berikutnya 972.",
+      "detailed": "1) Tiap suku = suku sebelumnya × 3. 2) 324 × 3 = 972."
+    },
+    "tags": [
+      "geometri"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G06",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n2, 4, 8, 16, 32, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "64"
+      },
+      {
+        "key": "B",
+        "text": "66"
+      },
+      {
+        "key": "C",
+        "text": "62"
+      },
+      {
+        "key": "D",
+        "text": "128"
+      },
+      {
+        "key": "E",
+        "text": "34"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Rasio tetap 2; suku berikutnya 64.",
+      "detailed": "1) Tiap suku = suku sebelumnya × 2. 2) 32 × 2 = 64."
+    },
+    "tags": [
+      "geometri"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G07",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n6, 7, 10, 15, 22, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "31"
+      },
+      {
+        "key": "B",
+        "text": "30"
+      },
+      {
+        "key": "C",
+        "text": "33"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      },
+      {
+        "key": "E",
+        "text": "29"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Selisih 1, 3, 5, 7 naik 2; berikutnya 9, jadi 31.",
+      "detailed": "1) Selisih antarsuku: 1, 3, 5, 7. 2) Selisih itu bertambah 2 tiap langkah, jadi selisih berikutnya 9. 3) Suku berikutnya = 22 + 9 = 31."
+    },
+    "tags": [
+      "bertingkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G08",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n3, 5, 8, 12, 17, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "22"
+      },
+      {
+        "key": "B",
+        "text": "23"
+      },
+      {
+        "key": "C",
+        "text": "25"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "21"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Selisih 2, 3, 4, 5 naik 1; berikutnya 6, jadi 23.",
+      "detailed": "1) Selisih antarsuku: 2, 3, 4, 5. 2) Selisih itu bertambah 1 tiap langkah, jadi selisih berikutnya 6. 3) Suku berikutnya = 17 + 6 = 23."
+    },
+    "tags": [
+      "bertingkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G09",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n10, 11, 13, 16, 20, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "26"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "23"
+      },
+      {
+        "key": "D",
+        "text": "27"
+      },
+      {
+        "key": "E",
+        "text": "25"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Selisih 1, 2, 3, 4 naik 1; berikutnya 5, jadi 25.",
+      "detailed": "1) Selisih antarsuku: 1, 2, 3, 4. 2) Selisih itu bertambah 1 tiap langkah, jadi selisih berikutnya 5. 3) Suku berikutnya = 20 + 5 = 25."
+    },
+    "tags": [
+      "bertingkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G10",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n10, 13, 19, 28, 40, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "56"
+      },
+      {
+        "key": "B",
+        "text": "57"
+      },
+      {
+        "key": "C",
+        "text": "52"
+      },
+      {
+        "key": "D",
+        "text": "55"
+      },
+      {
+        "key": "E",
+        "text": "58"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Selisih 3, 6, 9, 12 naik 3; berikutnya 15, jadi 55.",
+      "detailed": "1) Selisih antarsuku: 3, 6, 9, 12. 2) Selisih itu bertambah 3 tiap langkah, jadi selisih berikutnya 15. 3) Suku berikutnya = 40 + 15 = 55."
+    },
+    "tags": [
+      "bertingkat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G11",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n6, 37, 11, 34, 16, 31, 21, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "25"
+      },
+      {
+        "key": "B",
+        "text": "33"
+      },
+      {
+        "key": "C",
+        "text": "28"
+      },
+      {
+        "key": "D",
+        "text": "26"
+      },
+      {
+        "key": "E",
+        "text": "31"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Dua deret berselang: naik 5 (posisi ganjil) dan turun 3 (posisi genap); berikutnya 28.",
+      "detailed": "1) Posisi ganjil: 6, 11, 16, 21 (naik 5). 2) Posisi genap: 37, 34, 31 (turun 3). 3) Suku berikutnya adalah posisi genap: 31 − 3 = 28."
+    },
+    "tags": [
+      "selang-seling"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G12",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n9, 30, 12, 24, 15, 18, 18, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "18"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      },
+      {
+        "key": "E",
+        "text": "21"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Dua deret berselang: naik 3 (posisi ganjil) dan turun 6 (posisi genap); berikutnya 12.",
+      "detailed": "1) Posisi ganjil: 9, 12, 15, 18 (naik 3). 2) Posisi genap: 30, 24, 18 (turun 6). 3) Suku berikutnya adalah posisi genap: 18 − 6 = 12."
+    },
+    "tags": [
+      "selang-seling"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G13",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n9, 21, 11, 16, 13, 11, 15, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "17"
+      },
+      {
+        "key": "B",
+        "text": "11"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      },
+      {
+        "key": "E",
+        "text": "1"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Dua deret berselang: naik 2 (posisi ganjil) dan turun 5 (posisi genap); berikutnya 6.",
+      "detailed": "1) Posisi ganjil: 9, 11, 13, 15 (naik 2). 2) Posisi genap: 21, 16, 11 (turun 5). 3) Suku berikutnya adalah posisi genap: 11 − 5 = 6."
+    },
+    "tags": [
+      "selang-seling"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G14",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n2, 21, 5, 15, 8, 9, 11, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "14"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      },
+      {
+        "key": "E",
+        "text": "-3"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Dua deret berselang: naik 3 (posisi ganjil) dan turun 6 (posisi genap); berikutnya 3.",
+      "detailed": "1) Posisi ganjil: 2, 5, 8, 11 (naik 3). 2) Posisi genap: 21, 15, 9 (turun 6). 3) Suku berikutnya adalah posisi genap: 9 − 6 = 3."
+    },
+    "tags": [
+      "selang-seling"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G15",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n4, 5, 9, 14, 23, 37, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "61"
+      },
+      {
+        "key": "B",
+        "text": "51"
+      },
+      {
+        "key": "C",
+        "text": "59"
+      },
+      {
+        "key": "D",
+        "text": "60"
+      },
+      {
+        "key": "E",
+        "text": "74"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Tiap suku = jumlah dua suku sebelumnya; berikutnya 60.",
+      "detailed": "1) 9 = 4+5, 14 = 5+9, dst. 2) Suku berikutnya = 23+37 = 60."
+    },
+    "tags": [
+      "Fibonacci"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G16",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n4, 3, 7, 10, 17, 27, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "54"
+      },
+      {
+        "key": "B",
+        "text": "37"
+      },
+      {
+        "key": "C",
+        "text": "44"
+      },
+      {
+        "key": "D",
+        "text": "45"
+      },
+      {
+        "key": "E",
+        "text": "43"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Tiap suku = jumlah dua suku sebelumnya; berikutnya 44.",
+      "detailed": "1) 7 = 4+3, 10 = 3+7, dst. 2) Suku berikutnya = 17+27 = 44."
+    },
+    "tags": [
+      "Fibonacci"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G17",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n8, 13, 20, 29, 40, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "68"
+      },
+      {
+        "key": "B",
+        "text": "53"
+      },
+      {
+        "key": "C",
+        "text": "55"
+      },
+      {
+        "key": "D",
+        "text": "51"
+      },
+      {
+        "key": "E",
+        "text": "54"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Pola kuadrat ditambah 4; berikutnya 53.",
+      "detailed": "1) Kurangi 4 dari tiap suku: kuadrat bilangan berurutan. 2) Suku ke-6: (7)² + 4 = 53."
+    },
+    "tags": [
+      "kuadrat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G18",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\n16, 25, 36, 49, 64, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "83"
+      },
+      {
+        "key": "B",
+        "text": "82"
+      },
+      {
+        "key": "C",
+        "text": "81"
+      },
+      {
+        "key": "D",
+        "text": "79"
+      },
+      {
+        "key": "E",
+        "text": "100"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Pola kuadrat ditambah 0; berikutnya 81.",
+      "detailed": "1) Kurangi 0 dari tiap suku: kuadrat bilangan berurutan. 2) Suku ke-6: (9)² + 0 = 81."
+    },
+    "tags": [
+      "kuadrat"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G19",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 3,
+    "difficulty": 1,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\nF, J, N, R, V, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Z"
+      },
+      {
+        "key": "B",
+        "text": "X"
+      },
+      {
+        "key": "C",
+        "text": "Y"
+      },
+      {
+        "key": "D",
+        "text": "A"
+      },
+      {
+        "key": "E",
+        "text": "B"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Loncat 4 huruf tiap langkah; berikutnya Z.",
+      "detailed": "1) F ke J loncat 4 huruf. 2) Pola sama: V + 4 huruf = Z."
+    },
+    "tags": [
+      "deret huruf"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G20",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 3,
+    "difficulty": 1,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\nB, F, J, N, R, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "V"
+      },
+      {
+        "key": "B",
+        "text": "X"
+      },
+      {
+        "key": "C",
+        "text": "T"
+      },
+      {
+        "key": "D",
+        "text": "U"
+      },
+      {
+        "key": "E",
+        "text": "W"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Loncat 4 huruf tiap langkah; berikutnya V.",
+      "detailed": "1) B ke F loncat 4 huruf. 2) Pola sama: R + 4 huruf = V."
+    },
+    "tags": [
+      "deret huruf"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G21",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 3,
+    "difficulty": 1,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\nE, I, M, Q, U, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "X"
+      },
+      {
+        "key": "B",
+        "text": "A"
+      },
+      {
+        "key": "C",
+        "text": "Z"
+      },
+      {
+        "key": "D",
+        "text": "Y"
+      },
+      {
+        "key": "E",
+        "text": "W"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Loncat 4 huruf tiap langkah; berikutnya Y.",
+      "detailed": "1) E ke I loncat 4 huruf. 2) Pola sama: U + 4 huruf = Y."
+    },
+    "tags": [
+      "deret huruf"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G22",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\nA, O, C, L, E, I, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "E"
+      },
+      {
+        "key": "B",
+        "text": "F"
+      },
+      {
+        "key": "C",
+        "text": "G"
+      },
+      {
+        "key": "D",
+        "text": "H"
+      },
+      {
+        "key": "E",
+        "text": "I"
+      }
+    ],
+    "answer": "C",
+    "explanation": {
+      "quick": "Dua pola berselang: posisi ganjil maju 2, genap mundur 3; berikutnya G.",
+      "detailed": "1) Posisi ganjil: A, C, E (maju 2 huruf). 2) Posisi genap: O, L, I (mundur 3). 3) Suku ke-7 posisi ganjil: E maju 2 = G."
+    },
+    "tags": [
+      "deret huruf",
+      "selang-seling"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G23",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\nC, U, F, R, I, O, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "J"
+      },
+      {
+        "key": "B",
+        "text": "N"
+      },
+      {
+        "key": "C",
+        "text": "K"
+      },
+      {
+        "key": "D",
+        "text": "M"
+      },
+      {
+        "key": "E",
+        "text": "L"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Dua pola berselang: posisi ganjil maju 3, genap mundur 3; berikutnya L.",
+      "detailed": "1) Posisi ganjil: C, F, I (maju 3 huruf). 2) Posisi genap: U, R, O (mundur 3). 3) Suku ke-7 posisi ganjil: I maju 3 = L."
+    },
+    "tags": [
+      "deret huruf",
+      "selang-seling"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  },
+  {
+    "id": "TIU-NUM-DERET-G24",
+    "category": "TIU",
+    "topic_id": "TIU-NUM-DERET",
+    "indicator": 3,
+    "difficulty": 2,
+    "stem": "Lanjutan dari deret berikut adalah ...\n\nG, T, J, R, M, P, ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "R"
+      },
+      {
+        "key": "B",
+        "text": "N"
+      },
+      {
+        "key": "C",
+        "text": "Q"
+      },
+      {
+        "key": "D",
+        "text": "O"
+      },
+      {
+        "key": "E",
+        "text": "P"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Dua pola berselang: posisi ganjil maju 3, genap mundur 2; berikutnya P.",
+      "detailed": "1) Posisi ganjil: G, J, M (maju 3 huruf). 2) Posisi genap: T, R, P (mundur 2). 3) Suku ke-7 posisi ganjil: M maju 3 = P."
+    },
+    "tags": [
+      "deret huruf",
+      "selang-seling"
+    ],
+    "status": "draft",
+    "source": "original-generated",
+    "verified": false,
+    "verification": "program"
+  }
+]

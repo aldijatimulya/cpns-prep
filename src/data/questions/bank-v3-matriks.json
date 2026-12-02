@@ -122,7 +122,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-002",
@@ -247,7 +248,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-003",
@@ -372,7 +374,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-004",
@@ -497,7 +500,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-005",
@@ -622,7 +626,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-006",
@@ -747,7 +752,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-007",
@@ -872,7 +878,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-008",
@@ -997,7 +1004,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-009",
@@ -1122,7 +1130,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-010",
@@ -1244,6 +1253,7 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   }
 ]

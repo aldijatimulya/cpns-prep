@@ -10,7 +10,7 @@ import { categories, questions, topicById } from '../data'
 import { FigOptions, StemFigure, hasFigureOptions } from '../components/FigureQuestion'
 
 export default function QuestionBank() {
-  const { state, toggleBookmark, toggleVerified } = useStore()
+  const { state, toggleBookmark, toggleVerified, verifyMany } = useStore()
   const [cat, setCat] = useState('ALL')
   const [topic, setTopic] = useState('ALL')
   const [onlyMarked, setOnlyMarked] = useState(false)
@@ -34,6 +34,7 @@ export default function QuestionBank() {
       (!query || `${q.id} ${q.stem} ${topicById[q.topic_id]?.name ?? ''}`.toLowerCase().includes(query)),
   )
   const verifiedCount = questions.filter((q) => state.verified.includes(q.id)).length
+  const programCount = questions.filter((x) => x.verification === 'program').length
 
   return (
     <>
@@ -41,7 +42,7 @@ export default function QuestionBank() {
         art="books"
         kicker={<><Library size={16} aria-hidden="true" /> Bank Soal</>}
         title="Bank Soal"
-        text={`${list.length} dari ${questions.length} soal. Terverifikasi oleh Anda: ${verifiedCount}. Soal lain masih draft.`}
+        text={`${list.length} dari ${questions.length} soal. Kunci dihitung program: ${programCount} soal. Ditandai terverifikasi oleh Anda: ${verifiedCount}. Soal lain masih draf sampai ditinjau.`}
       />
 
       <div className="chips" role="tablist" aria-label="Kategori">
@@ -76,6 +77,13 @@ export default function QuestionBank() {
           <input type="checkbox" checked={onlyUnverified} onChange={(e) => setOnlyUnverified(e.target.checked)} />
           Belum diverifikasi
         </label>
+        <button
+          className="btn small ghost"
+          onClick={() => {
+            const ids = list.filter((x) => !state.verified.includes(x.id)).map((x) => x.id)
+            if (ids.length && window.confirm(`Tandai ${ids.length} soal yang sedang tampil sebagai SUDAH ANDA TINJAU?\n\nTanda ini hanya berlaku di akun Anda dan menyatakan bahwa Anda sendiri sudah mencocokkan kunci dan pembahasannya dengan sumber yang sah. Jangan dipakai bila belum ditinjau.`)) verifyMany(ids)
+          }}
+        >Tandai yang tampil sudah saya tinjau</button>
       </div>
 
       <ul className="qlist">
@@ -87,7 +95,8 @@ export default function QuestionBank() {
               <div className="row">
                 <small>
                   {q.id} · {topicById[q.topic_id]?.name} · level {q.difficulty}
-                  {state.verified.includes(q.id) && <span className="vmark">✓ terverifikasi</span>}
+                  {q.verification === 'program' && <span className="vmark" title="Kunci jawaban dihitung program dan opsi diperiksa unik">✓ kunci dihitung program</span>}
+                  {state.verified.includes(q.id) && <span className="vmark">✓ ditinjau oleh Anda</span>}
                 </small>
                 <button
                   className={marked ? 'icon-btn on' : 'icon-btn'}

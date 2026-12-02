@@ -85,7 +85,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-012",
@@ -173,7 +174,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-013",
@@ -298,7 +300,8 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   },
   {
     "id": "TIU-FIG-MATRIKS-014",
@@ -421,6 +424,7 @@
           }
         ]
       ]
-    }
+    },
+    "verification": "program"
   }
 ]

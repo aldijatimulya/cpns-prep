@@ -7,12 +7,20 @@ import bankV3Induktif from './questions/bank-v3-induktif.json'
 import bankV3Matriks from './questions/bank-v3-matriks.json'
 import bankV42026 from './questions/bank-v4-2026.json'
 import bankV4Matriks from './questions/bank-v4-matriks.json'
+import bank_v5_numerik_a from './questions/bank-v5-numerik-a.json'
+import bank_v5_numerik_b from './questions/bank-v5-numerik-b.json'
+import bank_v5_logika from './questions/bank-v5-logika.json'
+import bank_v5_figural from './questions/bank-v5-figural.json'
+import bank_v5_matriks from './questions/bank-v5-matriks.json'
+import bank_v5_twk from './questions/bank-v5-twk.json'
+import bank_v5_tkp from './questions/bank-v5-tkp.json'
+import bank_v5_induktif from './questions/bank-v5-induktif.json'
 import materiTwk from './materi/twk.json'
 import materiTiu from './materi/tiu.json'
 import materiTkp from './materi/tkp.json'
 
 // arsip-2024.json (soal analogi verbal dan ketidaksamaan gambar) sengaja tidak diimpor: bukan aspek TIU 2026.
-const questions = [...seed, ...bankV1, ...bankV2, ...bankV3Induktif, ...bankV3Matriks, ...bankV42026, ...bankV4Matriks]
+const questions = [...seed, ...bankV1, ...bankV2, ...bankV3Induktif, ...bankV3Matriks, ...bankV42026, ...bankV4Matriks, ...bank_v5_numerik_a, ...bank_v5_numerik_b, ...bank_v5_logika, ...bank_v5_figural, ...bank_v5_matriks, ...bank_v5_twk, ...bank_v5_tkp, ...bank_v5_induktif]
 
 // Materi per topik (kunci = id topik di curriculum.json). Isi per indikator mengikuti urutan `indicators`.
 const materiAll = { ...materiTwk, ...materiTiu, ...materiTkp }

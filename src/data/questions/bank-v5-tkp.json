@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "TKP-PELAYANAN-H01",
+    "category": "TKP",
+    "topic_id": "TKP-PELAYANAN",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Seorang warga datang menjelang jam tutup layanan dan berkasnya belum lengkap. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima berkas dan memprosesnya tanpa memeriksa kelengkapannya",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan berkas yang kurang dengan sopan, membantu melengkapi yang bisa dilakukan hari itu, dan memberi tahu jadwal layanan berikutnya",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyuruh warga kembali besok tanpa penjelasan",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan lain melayani warga itu",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menolak melayani karena sudah mendekati jam tutup",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Layani dengan ramah, jelaskan, dan bantu semampunya sesuai prosedur.",
+      "detailed": "Layani dengan ramah, jelaskan, dan bantu semampunya sesuai prosedur. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "ramah",
+      "SOP"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PELAYANAN-H02",
+    "category": "TKP",
+    "topic_id": "TKP-PELAYANAN",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Warga yang antre lama mulai mengeluh dengan nada tinggi di depan banyak orang. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyuruh petugas keamanan membawa warga keluar",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Membalas dengan nada tinggi agar warga menjaga sikap",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Mendengarkan dengan tenang, meminta maaf atas ketidaknyamanan, menjelaskan penyebab antrean, dan memberi estimasi waktu",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Mengabaikan keluhan sampai warga tenang",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Memindahkan warga itu ke antrean terdepan agar diam",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Redakan keluhan dengan empati dan informasi, tanpa memberi perlakuan istimewa.",
+      "detailed": "Redakan keluhan dengan empati dan informasi, tanpa memberi perlakuan istimewa. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "keluhan",
+      "antrean"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PELAYANAN-H03",
+    "category": "TKP",
+    "topic_id": "TKP-PELAYANAN",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Menurut Anda prosedur pengisian formulir di unit Anda bisa dipersingkat agar warga lebih cepat dilayani. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Langsung mengubah prosedur di lapangan",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menunggu atasan mengevaluasi sendiri",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan keluhan kepada rekan tanpa usulan",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menyimpan gagasan karena bukan tugas Anda",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Mengumpulkan data waktu layanan, menyusun usulan perbaikan, dan menyampaikannya kepada atasan",
+        "score": 5
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Perbaikan layanan diusulkan lewat jalur resmi dengan data.",
+      "detailed": "Perbaikan layanan diusulkan lewat jalur resmi dengan data. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "perbaikan berkelanjutan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PELAYANAN-H04",
+    "category": "TKP",
+    "topic_id": "TKP-PELAYANAN",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Seorang penyandang disabilitas netra datang mengurus dokumen. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyapa, bertanya bantuan yang dibutuhkan, dan memandu proses layanan dengan sabar",
+        "score": 5
+      },
+      {
+        "key": "B",
+        "text": "Melayani dengan cepat tanpa menjelaskan",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Mengantre bersama pemohon lain tanpa bantuan",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan datang di lain hari",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Meminta pendampingnya mengurus semua tanpa menyapanya",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Layanan inklusif: sapa, tanyakan kebutuhan, dampingi.",
+      "detailed": "Layanan inklusif: sapa, tanyakan kebutuhan, dampingi. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "inklusif"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PELAYANAN-H05",
+    "category": "TKP",
+    "topic_id": "TKP-PELAYANAN",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Atasan meminta Anda mempercepat layanan dengan melewati satu langkah verifikasi karena banyak pemohon. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta rekan melewati langkah itu",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menolak mentah-mentah tanpa menawarkan solusi",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa verifikasi adalah bagian SOP, mengusulkan menambah petugas atau menyederhanakan alur secara resmi",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Melewati langkah verifikasi agar layanan cepat",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengerjakannya diam-diam di luar jam kerja",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Kecepatan tidak boleh mengorbankan SOP; tawarkan solusi resmi.",
+      "detailed": "Kecepatan tidak boleh mengorbankan SOP; tawarkan solusi resmi. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "SOP"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PELAYANAN-H06",
+    "category": "TKP",
+    "topic_id": "TKP-PELAYANAN",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Telepon layanan berdering saat Anda melayani warga di loket. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mematikan telepon",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Meminta izin sebentar kepada warga, menjawab singkat, lalu menawarkan menelepon balik bila perlu",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menjawab telepon lama sambil warga menunggu",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menyuruh warga menunggu tanpa penjelasan",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan telepon sampai selesai melayani",
+        "score": 3
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Seimbangkan dua pelayanan dengan komunikasi yang sopan.",
+      "detailed": "Seimbangkan dua pelayanan dengan komunikasi yang sopan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "prioritas"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H01",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Unit Anda memerlukan data dari unit lain untuk laporan yang tenggatnya dua hari lagi, tetapi permintaan sebelumnya belum dijawab. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim keluhan kepada atasan unit itu tanpa menghubungi staf",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menunggu sampai data dikirim",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan bahwa unit lain menghambat pekerjaan Anda",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menghubungi staf unit itu langsung, menjelaskan tenggat, dan bersepakat soal waktu dan format data",
+        "score": 5
+      },
+      {
+        "key": "E",
+        "text": "Membuat data sendiri dari perkiraan",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Bangun komunikasi langsung dan sepakati kerja sama.",
+      "detailed": "Bangun komunikasi langsung dan sepakati kerja sama. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "kolaborasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H02",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Anda memiliki informasi penting yang berguna bagi tim lain, tetapi bukan tugas Anda menyampaikannya. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyimpannya karena bukan tanggung jawab Anda",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikannya kepada tim terkait dan memberi tahu atasan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikannya hanya kepada rekan dekat",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menunggu ada yang bertanya",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikannya dengan syarat ada imbalan",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Berbagi informasi yang bermanfaat demi tujuan organisasi.",
+      "detailed": "Berbagi informasi yang bermanfaat demi tujuan organisasi. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "berbagi informasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H03",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Dua unit memiliki jadwal kegiatan bentrok yang melibatkan Anda. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghadiri sebagian kedua kegiatan",
+        "score": 3
+      },
+      {
+        "key": "B",
+        "text": "Tidak menghadiri keduanya",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Meminta atasan memutuskan tanpa memberi masukan",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan pertemuan singkat kedua unit untuk menyusun jadwal bersama",
+        "score": 5
+      },
+      {
+        "key": "E",
+        "text": "Memilih kegiatan unit Anda dan mengabaikan yang lain",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Koordinasi lintas unit lewat pertemuan dan kesepakatan.",
+      "detailed": "Koordinasi lintas unit lewat pertemuan dan kesepakatan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "koordinasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H04",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Mitra eksternal mengeluh bahwa informasi layanan unit Anda sulit dipahami. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan secara lisan tanpa memperbarui informasi",
+        "score": 3
+      },
+      {
+        "key": "B",
+        "text": "Menyuruh mitra membaca ulang informasi",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Menanyakan bagian yang sulit dipahami, memperbaiki informasi bersama unit terkait, dan menyampaikan pembaruannya",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Mengabaikan karena informasi sudah resmi",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Meneruskan keluhan kepada pihak lain",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Jaga hubungan eksternal dengan perbaikan nyata.",
+      "detailed": "Jaga hubungan eksternal dengan perbaikan nyata. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "mitra eksternal"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H05",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Dalam proyek lintas unit, seorang anggota dari unit lain sering terlambat menyerahkan bagiannya. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Berbicara baik-baik untuk memahami kendalanya, menyepakati tenggat baru, dan melapor ke koordinator bila berulang",
+        "score": 5
+      },
+      {
+        "key": "B",
+        "text": "Mengabaikannya dan memperpanjang waktu proyek",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Mengeluh kepada seluruh anggota tim",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Menghapus bagiannya dari proyek",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengerjakan bagiannya tanpa memberi tahu",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Selesaikan lewat komunikasi, lalu eskalasi resmi bila perlu.",
+      "detailed": "Selesaikan lewat komunikasi, lalu eskalasi resmi bila perlu. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "kolaborasi",
+      "proyek"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H06",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Anda baru bergabung dan ingin cepat dikenal di organisasi. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunggu rekan lain menyapa terlebih dahulu",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menghindari rapat lintas unit",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Hanya bergaul dengan rekan satu ruangan",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Memperkenalkan diri, mengikuti kegiatan bersama, dan menawarkan bantuan kepada rekan dari unit lain",
+        "score": 5
+      },
+      {
+        "key": "E",
+        "text": "Mengutamakan hubungan dengan atasan saja",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Jaringan kerja dibangun dengan inisiatif dan sikap terbuka.",
+      "detailed": "Jaringan kerja dibangun dengan inisiatif dan sikap terbuka. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "membangun jejaring"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H07",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Anda ditugaskan membuat laporan gabungan dari tiga unit yang memakai format data berbeda. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai format unit Anda dan meminta yang lain mengikuti",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menyerahkan tugas kepada atasan",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan format baku bersama dan membantu masing-masing unit menyesuaikannya",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Menyusun laporan terpisah per unit",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menunda laporan sampai format seragam sendiri",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Selaraskan format lewat kesepakatan bersama.",
+      "detailed": "Selaraskan format lewat kesepakatan bersama. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "koordinasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-JEJARING-H08",
+    "category": "TKP",
+    "topic_id": "TKP-JEJARING",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Rekan dari unit lain meminta dokumen yang bersifat internal tetapi tidak rahasia. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirimkan tanpa memeriksa kebolehannya",
+        "score": 3
+      },
+      {
+        "key": "B",
+        "text": "Memastikan dokumen itu boleh dibagikan sesuai ketentuan, lalu mengirimkannya dengan catatan penggunaan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mengirimkan dengan syarat imbalan",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Menolak karena dokumen unit sendiri",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Menunda tanpa jawaban",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Berbagi informasi mengikuti ketentuan keterbukaan.",
+      "detailed": "Berbagi informasi mengikuti ketentuan keterbukaan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "berbagi informasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-SOSBUD-H01",
+    "category": "TKP",
+    "topic_id": "TKP-SOSBUD",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Anda ditempatkan di daerah dengan adat dan bahasa yang berbeda dari daerah asal Anda. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghindari interaksi dengan warga setempat",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Mempelajari adat dan bahasa setempat, bertanya kepada warga, dan menyesuaikan diri dengan hormat",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan pindah tugas",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Tetap memakai kebiasaan daerah asal sepenuhnya",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Hanya bergaul dengan sesama perantau",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Adaptasi budaya dengan belajar dan menghormati.",
+      "detailed": "Adaptasi budaya dengan belajar dan menghormati. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "adaptasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-SOSBUD-H02",
+    "category": "TKP",
+    "topic_id": "TKP-SOSBUD",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Anda mendengar rekan menyindir logat daerah seorang pegawai baru. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut tertawa agar suasana cair",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Diam karena bukan urusan Anda",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkan rekan dengan santun bahwa itu tidak pantas, lalu menyapa pegawai baru dengan ramah",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada atasan tanpa menegur rekan lebih dulu",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menjauhi kedua pihak",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Lawan olok-olok berbau suku dengan teguran santun dan dukungan.",
+      "detailed": "Lawan olok-olok berbau suku dengan teguran santun dan dukungan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "perbedaan",
+      "tegur"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-SOSBUD-H03",
+    "category": "TKP",
+    "topic_id": "TKP-SOSBUD",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Warga setempat mengundang Anda ke acara adat yang pantangannya belum Anda ketahui. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hadir, menanyakan tata caranya kepada tokoh setempat, dan mengikuti aturan acara",
+        "score": 5
+      },
+      {
+        "key": "B",
+        "text": "Menolak hadir tanpa alasan",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Datang tanpa bertanya aturannya",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Mengirim wakil tanpa menjelaskan",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Hadir tetapi menilai tradisi itu kuno",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Hormati adat dengan bertanya dan mengikuti tata cara.",
+      "detailed": "Hormati adat dengan bertanya dan mengikuti tata cara. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "adat"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-SOSBUD-H04",
+    "category": "TKP",
+    "topic_id": "TKP-SOSBUD",
+    "indicator": 1,
+    "difficulty": 3,
+    "stem": "Dalam tim ada anggota yang berpuasa dan anggota yang tidak. Tim harus menyelesaikan pekerjaan sampai sore. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyindir anggota yang tidak berpuasa",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Mengatur jadwal dan istirahat dengan mempertimbangkan kondisi semua anggota tanpa menyinggung",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menunda pekerjaan hingga bulan puasa selesai",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Membebaskan anggota yang berpuasa dari tugas",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menyuruh semua anggota bekerja dengan jadwal sama tanpa memperhatikan perbedaan",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Atur kerja secara adil dengan menghormati perbedaan keyakinan.",
+      "detailed": "Atur kerja secara adil dengan menghormati perbedaan keyakinan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "perbedaan keyakinan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-SOSBUD-H05",
+    "category": "TKP",
+    "topic_id": "TKP-SOSBUD",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Masyarakat sekitar kantor memiliki kebiasaan gotong royong membersihkan lingkungan setiap Minggu pagi. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengamati dari kejauhan",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Hanya menyumbang uang tanpa hadir",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Menghindari kegiatan itu karena hari libur",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Ikut serta bila memungkinkan dan mengajak rekan kantor ikut berkontribusi",
+        "score": 5
+      },
+      {
+        "key": "E",
+        "text": "Menganggap itu urusan warga saja",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Hadir dalam kegiatan sosial menunjukkan penghargaan pada masyarakat.",
+      "detailed": "Hadir dalam kegiatan sosial menunjukkan penghargaan pada masyarakat. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "gotong royong"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-SOSBUD-H06",
+    "category": "TKP",
+    "topic_id": "TKP-SOSBUD",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Dua kelompok warga berselisih tentang kegiatan keagamaan di lingkungan tempat Anda tinggal. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memihak kelompok yang seagama dengan Anda",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menyerahkan semua kepada aparat tanpa berupaya",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Memposting perselisihan itu di media sosial",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Mengajak tokoh kedua kelompok berdialog dan membantu mencari kesepakatan yang menghormati semuanya",
+        "score": 5
+      },
+      {
+        "key": "E",
+        "text": "Menghindari tempat itu sementara waktu",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Selesaikan perbedaan lewat dialog yang adil.",
+      "detailed": "Selesaikan perbedaan lewat dialog yang adil. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "konflik sosial"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-SOSBUD-H07",
+    "category": "TKP",
+    "topic_id": "TKP-SOSBUD",
+    "indicator": 0,
+    "difficulty": 3,
+    "stem": "Anda bertugas di daerah yang bahasa daerahnya dominan dan banyak warga kurang lancar berbahasa Indonesia. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan rekan setempat melayani semua warga",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menolak melayani warga yang tidak berbahasa Indonesia",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Melayani dengan bahasa Indonesia yang sederhana, belajar beberapa kata setempat, dan meminta bantuan rekan setempat bila perlu",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Meminta warga membawa penerjemah sendiri",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Melayani dengan cepat tanpa memastikan warga paham",
+        "score": 3
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Layanan harus dapat dipahami warga; hargai bahasa setempat.",
+      "detailed": "Layanan harus dapat dipahami warga; hargai bahasa setempat. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "bahasa daerah"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PROFESIONAL-H01",
+    "category": "TKP",
+    "topic_id": "TKP-PROFESIONAL",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Anda ditugaskan mengerjakan analisis yang belum pernah Anda lakukan dan tenggatnya dekat. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta perpanjangan tanpa mencoba",
+        "score": 3
+      },
+      {
+        "key": "B",
+        "text": "Mempelajari metodenya, bertanya kepada rekan yang berpengalaman, dan menyelesaikan tepat waktu dengan kualitas terjaga",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Meminta rekan mengerjakan seluruhnya",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menolak tugas karena belum pernah mengerjakan",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan hasil seadanya agar tepat waktu",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Profesional belajar dan bertanggung jawab atas kualitas.",
+      "detailed": "Profesional belajar dan bertanggung jawab atas kualitas. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "keahlian"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PROFESIONAL-H02",
+    "category": "TKP",
+    "topic_id": "TKP-PROFESIONAL",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Pekerjaan Anda menumpuk dengan tenggat berdekatan. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengerjakan semua sekaligus tanpa prioritas",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Mengerjakan yang paling mudah dulu",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Menunda sampai mendekati tenggat",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Menyusun prioritas berdasarkan tenggat dan dampak, lalu memberi tahu atasan bila ada yang berisiko terlambat",
+        "score": 5
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan pekerjaan yang kurang penting",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Manajemen waktu dengan prioritas dan komunikasi.",
+      "detailed": "Manajemen waktu dengan prioritas dan komunikasi. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "manajemen waktu"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PROFESIONAL-H03",
+    "category": "TKP",
+    "topic_id": "TKP-PROFESIONAL",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Anda menyadari ada kesalahan angka pada laporan yang sudah dikirim kepada atasan. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunggu ada yang menyadarinya",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan karena selisihnya kecil",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Segera menyampaikan kesalahan itu, memperbaikinya, dan mengirim revisi disertai penjelasan",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Menyalahkan sumber data",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Memperbaiki diam-diam tanpa memberi tahu",
+        "score": 3
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Akuntabilitas: akui, perbaiki, dan komunikasikan.",
+      "detailed": "Akuntabilitas: akui, perbaiki, dan komunikasikan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "akuntabilitas"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PROFESIONAL-H04",
+    "category": "TKP",
+    "topic_id": "TKP-PROFESIONAL",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Anda diberi tugas di luar uraian tugas jabatan Anda saat unit kekurangan orang. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengerjakan tanpa menanyakan batasannya",
+        "score": 3
+      },
+      {
+        "key": "B",
+        "text": "Menerima tetapi mengabaikan tugas utama",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Menolak karena bukan tugas Anda",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Meminta imbalan tambahan",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Menerima dengan memastikan lingkup dan waktunya dengan atasan sambil tetap menjaga tugas utama",
+        "score": 5
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Fleksibel namun terukur dan komunikatif.",
+      "detailed": "Fleksibel namun terukur dan komunikatif. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "komitmen"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PROFESIONAL-H05",
+    "category": "TKP",
+    "topic_id": "TKP-PROFESIONAL",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Jam masuk kantor pukul 07.30, tetapi pada hari ini jalan menuju kantor macet berat. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak masuk tanpa kabar",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Memberi tahu atasan tentang keterlambatan, tiba secepatnya, dan menyusul pekerjaan yang tertunda",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mengambil cuti mendadak",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan mengisi daftar hadir",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Menghubungi atasan setelah tiba",
+        "score": 3
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Disiplin: beri kabar lebih dulu dan tanggung jawab atas kehadiran.",
+      "detailed": "Disiplin: beri kabar lebih dulu dan tanggung jawab atas kehadiran. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "disiplin"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PROFESIONAL-H06",
+    "category": "TKP",
+    "topic_id": "TKP-PROFESIONAL",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Anda diminta atasan menyetujui kegiatan yang dananya tidak sesuai ketentuan. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan kepada rekan",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan ketidaksesuaian itu disertai dasar aturan dan mengusulkan alternatif yang sesuai ketentuan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyetujui karena perintah atasan",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Menyetujui lalu melapor ke pihak lain",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Menolak tanpa penjelasan",
+        "score": 2
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Integritas dan akuntabilitas mengutamakan aturan.",
+      "detailed": "Integritas dan akuntabilitas mengutamakan aturan. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "integritas"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TKP-PROFESIONAL-H07",
+    "category": "TKP",
+    "topic_id": "TKP-PROFESIONAL",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Hasil kerja Anda mendapat kritik dari atasan karena banyak kesalahan. Yang Anda lakukan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta pindah unit",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Mendengarkan kritik, mencatat bagian yang salah, memperbaikinya, dan meminta umpan balik lanjutan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Membela diri dan menyalahkan beban kerja",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menjadi enggan menerima tugas baru",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan kritik karena merasa sudah benar",
+        "score": 1
+      }
+    ],
+    "answer": null,
+    "explanation": {
+      "quick": "Profesional menerima kritik dan memperbaiki mutu.",
+      "detailed": "Profesional menerima kritik dan memperbaiki mutu. Bobot 1-5 adalah ILUSTRASI belajar karena dasar bobot resmi TKP tidak dipublikasikan; pilih sikap yang sesuai prinsip aspek ini."
+    },
+    "tags": [
+      "kualitas kerja"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  }
+]

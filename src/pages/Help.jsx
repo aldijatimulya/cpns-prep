@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: 'Seberapa akurat soal dan ambang batasnya?',
-    a: 'Semua soal berstatus draft buatan sendiri sampai Anda memverifikasinya. Komposisi ujian (110 soal, 100 menit) dan ambang batas (umum: TWK 65, TIU 80, TKP 166; khusus: kumulatif 311/286 dan TIU 85/60) berasal dari Kepmenpan-RB No. 674 Tahun 2026. Isi soal tetap buatan sendiri karena SK hanya memuat aspek dan tujuan tiap subtes. Skor simulasi hanyalah alat ukur belajar, bukan prediksi kelulusan. Cek ketentuan terbaru di sscasn.bkn.go.id.',
+    a: 'Soal hitungan, logika, dan figural memiliki kunci yang dihitung program (bertanda "kunci dihitung program"); soal TWK, TKP, dan penalaran induktif masih draf buatan sendiri sampai Anda meninjaunya. Komposisi ujian (110 soal, 100 menit) dan ambang batas (umum: TWK 65, TIU 80, TKP 166; khusus: kumulatif 311/286 dan TIU 85/60) berasal dari Kepmenpan-RB No. 674 Tahun 2026. Isi soal tetap buatan sendiri karena SK hanya memuat aspek dan tujuan tiap subtes. Skor simulasi hanyalah alat ukur belajar, bukan prediksi kelulusan. Cek ketentuan terbaru di sscasn.bkn.go.id.',
   },
   {
     q: 'Bagaimana memakai formasi SSCASN dan SKB di aplikasi ini?',

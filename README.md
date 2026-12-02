@@ -86,3 +86,10 @@ Bank soal SKB (menunggu isi SKB resmi). Login Google/Microsoft (bisa ditambah le
 
 ## v3.9: Referensi kisi-kisi 2026 dan soal tambahan
 - Halaman topik memuat "Arah 2026" (resmi vs perkiraan pengamat). 29 soal draf baru untuk topik yang masih tipis. Rincian dan sumber: `docs/12-referensi-kisi-2026.md`.
+
+## v3.10: Bank soal diperluas ke 521 soal
+- +254 soal draf mengikuti aspek SK 674/2026; soal hitungan, logika, dan figural dibangkitkan dengan jawaban terverifikasi program, TWK dan TKP ditulis tangan. Rincian dan batasan: `docs/13-bank-soal-v3.10.md`.
+
+## v3.10.1: Penanda verifikasi
+- 174 soal yang kuncinya dihitung program kini bertanda "kunci dihitung program" dan tidak lagi disebut draf. Soal TWK, TKP, dan induktif tetap draf sampai ditinjau.
+- Bank Soal: tombol "Tandai yang tampil sudah saya tinjau" (berlaku di akun Anda saja) dan lembar tinjau CSV untuk memeriksa soal tulis tangan.

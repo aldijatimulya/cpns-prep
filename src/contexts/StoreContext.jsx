@@ -255,6 +255,7 @@ export function StoreProvider({ children }) {
         const cur = s.skbModules?.[key]
         return cur ? { ...s, skbModules: { ...s.skbModules, [key]: { ...cur, questions: cur.questions.filter((q) => q.id !== id) } } } : s
       }),
+      verifyMany: (ids) => update((s) => ({ ...s, verified: [...new Set([...s.verified, ...ids])] })),
       toggleSkbVerified: (key, id) => update((s) => {
         const cur = s.skbModules?.[key]
         return cur ? { ...s, skbModules: { ...s.skbModules, [key]: { ...cur, questions: cur.questions.map((q) => (q.id === id ? { ...q, verified: !q.verified } : q)) } } } : s

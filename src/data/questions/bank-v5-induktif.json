@@ -1,0 +1,331 @@
+[
+  {
+    "id": "TIU-VER-INDUKTIF-H01",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 1,
+    "difficulty": 1,
+    "stem": "Pada tiga kantor cabang yang menerapkan sistem antrean daring, waktu tunggu rata-rata warga turun dalam tiga bulan pertama. Generalisasi yang paling kuat adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sistem antrean daring cenderung mempersingkat waktu tunggu warga"
+      },
+      {
+        "key": "B",
+        "text": "Warga lebih senang mengantre secara daring"
+      },
+      {
+        "key": "C",
+        "text": "Waktu tunggu tidak berkaitan dengan sistem antrean"
+      },
+      {
+        "key": "D",
+        "text": "Sistem antrean daring pasti mempersingkat waktu tunggu di semua kantor"
+      },
+      {
+        "key": "E",
+        "text": "Sistem antrean daring hanya berguna bagi kantor besar"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "Pola konsisten pada tiga kantor mendukung kecenderungan, bukan kepastian.",
+      "detailed": "1) Tiga kasus searah. 2) Generalisasi terukur memakai 'cenderung'. 3) Opsi lain terlalu mutlak atau memuat hal yang tidak ada di data."
+    },
+    "tags": [
+      "generalisasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TIU-VER-INDUKTIF-H02",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Sebuah survei menyatakan 90 persen warga puas dengan layanan, tetapi seluruh respondennya adalah teman pembuat survei. Pernyataan yang paling melemahkan kesimpulan survei adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pertanyaan survei ditulis dalam bahasa Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "Hasil survei dibulatkan"
+      },
+      {
+        "key": "C",
+        "text": "Jumlah responden genap"
+      },
+      {
+        "key": "D",
+        "text": "Responden tidak mewakili seluruh warga"
+      },
+      {
+        "key": "E",
+        "text": "Survei dilakukan pada pagi hari"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Sampel yang bias melemahkan generalisasi.",
+      "detailed": "1) Generalisasi kuat bila sampel mewakili populasi. 2) Responden yang semuanya teman pembuat survei tidak mewakili."
+    },
+    "tags": [
+      "generalisasi",
+      "sampel"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TIU-VER-INDUKTIF-H03",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 0,
+    "difficulty": 1,
+    "stem": "Penggunaan listrik sebuah kantor (kWh): Senin 120, Selasa 118, Rabu 121, Kamis 119, Jumat 122. Pola yang paling tepat adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Turun tajam tiap hari"
+      },
+      {
+        "key": "B",
+        "text": "Berubah drastis tanpa pola"
+      },
+      {
+        "key": "C",
+        "text": "Naik tajam tiap hari"
+      },
+      {
+        "key": "D",
+        "text": "Relatif stabil dengan variasi kecil"
+      },
+      {
+        "key": "E",
+        "text": "Selalu persis sama"
+      }
+    ],
+    "answer": "D",
+    "explanation": {
+      "quick": "Nilai berkisar 118-122, jadi relatif stabil.",
+      "detailed": "1) Selisih antarhari hanya 1-3 kWh. 2) Tidak ada kenaikan atau penurunan berarah. 3) Pola: stabil dengan variasi kecil."
+    },
+    "tags": [
+      "tren"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TIU-VER-INDUKTIF-H04",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Kunjungan ke taman kota (ribuan orang): Januari 40, Februari 42, Maret 45, April 50, Mei 56. Perkiraan paling mungkin untuk Juni adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "40 karena awalnya 40"
+      },
+      {
+        "key": "B",
+        "text": "sekitar 63 karena kenaikan bulanan semakin besar"
+      },
+      {
+        "key": "C",
+        "text": "sekitar 100 karena pasti melonjak"
+      },
+      {
+        "key": "D",
+        "text": "sekitar 56 karena tidak berubah"
+      },
+      {
+        "key": "E",
+        "text": "sekitar 30 karena akan turun"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Selisih bulanan 2, 3, 5, 6 semakin besar; Juni sekitar 63.",
+      "detailed": "1) Selisih: 2, 3, 5, 6. 2) Kenaikan meningkat. 3) Selisih berikutnya sekitar 7, jadi sekitar 63."
+    },
+    "tags": [
+      "tren"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TIU-VER-INDUKTIF-H05",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 2,
+    "difficulty": 2,
+    "stem": "Setiap kali ada pemadaman listrik, server ruang arsip mati, padahal tidak ada kerusakan perangkat. Penjelasan yang paling mungkin adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Server sengaja dimatikan pegawai"
+      },
+      {
+        "key": "B",
+        "text": "Server tidak memiliki sumber daya cadangan atau UPS yang memadai"
+      },
+      {
+        "key": "C",
+        "text": "Server terlalu banyak menyimpan arsip"
+      },
+      {
+        "key": "D",
+        "text": "Virus komputer menyerang tiap pemadaman"
+      },
+      {
+        "key": "E",
+        "text": "Pemadaman listrik tidak berkaitan dengan server"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Kejadian selalu bersamaan menunjukkan ketergantungan pada listrik tanpa cadangan.",
+      "detailed": "1) Dua kejadian selalu bersamaan. 2) Penjelasan paling sederhana: tidak ada cadangan daya. 3) Opsi lain menambah asumsi."
+    },
+    "tags": [
+      "penjelasan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TIU-VER-INDUKTIF-H06",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 2,
+    "difficulty": 3,
+    "stem": "Jumlah pengaduan layanan turun tajam pada bulan setelah kantor mengganti formulir cetak dengan formulir daring, tetapi jumlah kunjungan warga ke kantor tetap sama. Penjelasan yang paling berpeluang benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kantor membatalkan semua pengaduan"
+      },
+      {
+        "key": "B",
+        "text": "Sebagian warga kesulitan mengakses formulir daring sehingga tidak mengajukan pengaduan"
+      },
+      {
+        "key": "C",
+        "text": "Warga tidak lagi memiliki masalah layanan"
+      },
+      {
+        "key": "D",
+        "text": "Pengaduan memang selalu turun tiap bulan"
+      },
+      {
+        "key": "E",
+        "text": "Warga tiba-tiba menjadi puas dengan seluruh layanan"
+      }
+    ],
+    "answer": "B",
+    "explanation": {
+      "quick": "Kunjungan tetap, pengaduan turun: kemungkinan hambatan akses formulir daring.",
+      "detailed": "1) Kunjungan sama, pengaduan turun, tepat setelah perubahan formulir. 2) Penjelasan yang paling berkaitan adalah hambatan akses. 3) Opsi lain menambah asumsi atau mutlak."
+    },
+    "tags": [
+      "penjelasan"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TIU-VER-INDUKTIF-H07",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 1,
+    "difficulty": 2,
+    "stem": "Dari 20 pegawai yang mengikuti pelatihan, 17 menyatakan materinya bermanfaat. Simpulan yang paling tepat adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian besar peserta pelatihan menilai materinya bermanfaat"
+      },
+      {
+        "key": "B",
+        "text": "Pelatihan itu terbaik di instansi"
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada peserta yang menilai materi kurang bermanfaat"
+      },
+      {
+        "key": "D",
+        "text": "Materi pelatihan tidak perlu diperbaiki"
+      },
+      {
+        "key": "E",
+        "text": "Semua pegawai kantor menilai materi bermanfaat"
+      }
+    ],
+    "answer": "A",
+    "explanation": {
+      "quick": "17 dari 20 adalah 85 persen peserta, jadi 'sebagian besar peserta'.",
+      "detailed": "1) 17/20 = 85 persen. 2) Simpulan terukur: sebagian besar peserta. 3) Opsi lain melampaui data."
+    },
+    "tags": [
+      "generalisasi"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  },
+  {
+    "id": "TIU-VER-INDUKTIF-H08",
+    "category": "TIU",
+    "topic_id": "TIU-VER-INDUKTIF",
+    "indicator": 0,
+    "difficulty": 2,
+    "stem": "Antrean di loket selalu panjang pada tanggal 1 hingga 5 setiap bulan dan sepi pada tanggal 15 hingga 20. Pola yang paling tepat adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Antrean hanya dipengaruhi cuaca"
+      },
+      {
+        "key": "B",
+        "text": "Antrean selalu ramai sepanjang bulan"
+      },
+      {
+        "key": "C",
+        "text": "Antrean tidak memiliki pola"
+      },
+      {
+        "key": "D",
+        "text": "Antrean selalu sepi pada akhir bulan"
+      },
+      {
+        "key": "E",
+        "text": "Antrean cenderung ramai di awal bulan dan sepi di pertengahan bulan"
+      }
+    ],
+    "answer": "E",
+    "explanation": {
+      "quick": "Pola berulang tiap bulan: ramai awal, sepi pertengahan.",
+      "detailed": "1) Dua periode berpola jelas. 2) Pola konsisten tiap bulan. 3) Opsi lain tidak didukung data."
+    },
+    "tags": [
+      "pola"
+    ],
+    "status": "draft",
+    "source": "original",
+    "verified": false
+  }
+]

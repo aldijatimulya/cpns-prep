@@ -98,7 +98,7 @@ export default function Dashboard() {
 
       <section className="stats" aria-label="Ringkasan">
         <Link to="/learn" className="stat"><span className="ico t1"><BookOpen size={26} /></span><div><small>Total Materi</small><strong>{allTopics.length}</strong><em>Topik Pembelajaran</em></div><ChevronRight size={18} className="go" aria-hidden="true" /></Link>
-        <Link to="/bank" className="stat"><span className="ico t2"><Library size={26} /></span><div><small>Total Soal</small><strong>{questions.length}</strong><em>Soal Tersedia (draft)</em></div><ChevronRight size={18} className="go" aria-hidden="true" /></Link>
+        <Link to="/bank" className="stat"><span className="ico t2"><Library size={26} /></span><div><small>Total Soal</small><strong>{questions.length}</strong><em>{questions.filter((x) => x.verification === 'program').length} berkunci dihitung program, sisanya draf</em></div><ChevronRight size={18} className="go" aria-hidden="true" /></Link>
         <Link to="/cat" className="stat"><span className="ico t3"><ClipboardCheck size={26} /></span><div><small>Simulasi CAT</small><strong>{cats.length}</strong><em>{lastCatPts == null ? 'Belum ada simulasi' : `Skor terakhir ${lastCatPts}`}</em></div><ChevronRight size={18} className="go" aria-hidden="true" /></Link>
         <Link to="/plan" className="stat"><span className="ico t4"><CalendarClock size={26} /></span><div><small>Hari Menuju Ujian</small><strong>{left != null && left >= 0 ? left : '–'}</strong><em>{left != null && left >= 0 ? 'Hari Lagi' : 'Tanggal belum diatur'}</em></div><ChevronRight size={18} className="go" aria-hidden="true" /></Link>
       </section>
